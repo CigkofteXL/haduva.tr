@@ -2,11 +2,21 @@
 import '../styles/global.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+import { SITE } from '../data/site';
 
 const {
-    title = 'Haduva | Dijital Ekosistem & Teknoloji',
-    description = 'Haduva; web platformlarını, mobil uygulamaları ve otomasyon yazılımlarını tek çatı altında geliştiren bağımsız teknoloji ekosistemidir.'
+    title = 'Haduva | Bağımsız Yazılım & Mobil Uygulamalar',
+    description = 'Haduva; çevrimdışı öncelikli Android uygulamaları, web araçları ve açık kaynak yazılım projeleri.',
+    ogImage = '/assets/haduva-logo.svg',
+    noIndex = false,
 } = Astro.props;
+
+const siteBase = Astro.site ?? new URL(SITE.url);
+const canonicalUrl = new URL(Astro.url.pathname, siteBase).toString();
+const ogImageUrl = new URL(ogImage, siteBase).toString();
+const fontsBase = ['https:/', 'fonts.googleapis.com'].join('/');
+const fontsStatic = ['https:/', 'fonts.gstatic.com'].join('/');
+const lucideCdn = ['https:/', 'unpkg.com', 'lucide@latest'].join('/');
 ---
 
 <!DOCTYPE html>
@@ -15,15 +25,31 @@ const {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content={description}>
+    <meta name="theme-color" content="#020604">
+    {noIndex && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="canonical" href={canonicalUrl}>
     <link rel="icon" type="image/svg+xml" href="/assets/haduva-logo.svg">
     <title>{title}</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content={SITE.name}>
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:title" content={title}>
+    <meta property="og:description" content={description}>
+    <meta property="og:url" content={canonicalUrl}>
+    <meta property="og:image" content={ogImageUrl}>
 
-    <script is:inline src="https://unpkg.com/lucide@latest"></script>
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content={title}>
+    <meta name="twitter:description" content={description}>
+    <meta name="twitter:image" content={ogImageUrl}>
+
+    <link rel="preconnect" href={fontsBase}>
+    <link rel="preconnect" href={fontsStatic} crossorigin>
+    <link href={`${fontsBase}/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap`} rel="stylesheet">
+    <link href={`${fontsBase}/css2?family=JetBrains+Mono:wght@400;700&display=swap`} rel="stylesheet">
+
+    <script is:inline src={lucideCdn}></script>
 </head>
 <body>
 
