@@ -1,0 +1,43 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Hakkımızda | Haduva">
+    <section style="padding: 150px 0 100px 0; min-height: 85vh;">
+        <div class="container">
+            <div class="section-header reveal" style="max-width: 760px; margin-bottom: 50px;">
+                <p class="section-subtitle font-mono">HADUVA HAKKINDA</p>
+                <h1 class="section-title" style="font-size: 3rem; line-height: 1.15;">
+                    Bağımsız Yazılım ve <span class="text-gradient">Ürün Mühendisliği</span>
+                </h1>
+                <p style="margin-top: 20px; color: var(--text-muted); font-size: 1.1rem; line-height: 1.8;">
+                    Haduva, hazır şablonlara ve şişirilmiş bağımlılıklara yaslanmadan; uçtan uca kendi mimarisini kuran, sade ve uzun ömürlü dijital ürünler geliştirme yaklaşımının çatı markasıdır.
+                </p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px;">
+                <div class="glass-panel reveal" style="padding: 34px 28px;">
+                    <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: #f0fdf4;">Yaklaşımımız</h2>
+                    <p style="color: var(--text-muted); line-height: 1.75; font-size: 0.98rem;">
+                        Gerçek günlük problemlere odaklanıyoruz. Bir mobil araç geliştirirken kullanıcıyı abonelik duvarlarına veya reklamlara boğmak yerine, cihaz içinde çalışan güvenilir ve hızlı çözümler üretiyoruz.
+                    </p>
+                </div>
+
+                <div class="glass-panel reveal" style="padding: 34px 28px; transition-delay: 120ms;">
+                    <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: #f0fdf4;">Teknoloji Yığını</h2>
+                    <p style="color: var(--text-muted); line-height: 1.75; font-size: 0.98rem;">
+                        Backend tarafında C# ve ASP.NET Core; web tarafında Astro, React ve TypeScript; mobil tarafta Flutter ve Android native (Kotlin); altyapıda Linux ve Docker kullanıyoruz.
+                    </p>
+                </div>
+
+                <div class="glass-panel reveal" style="padding: 34px 28px; transition-delay: 240ms;">
+                    <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: #f0fdf4;">İletişim</h2>
+                    <p style="color: var(--text-muted); line-height: 1.75; font-size: 0.98rem; margin-bottom: 18px;">
+                        Projeler, açık kaynak katkıları veya iş birlikleri için doğrudan e-posta üzerinden ulaşabilirsiniz.
+                    </p>
+                    <a href="mailto:iletisim@haduva.tr" class="primary-outline">iletisim@haduva.tr</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</Layout>
