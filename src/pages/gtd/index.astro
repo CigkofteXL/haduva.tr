@@ -1,9 +1,6 @@
 ---
 import GtdLayout from '../../layouts/GtdLayout.astro';
-
-const repoUrl = ['https:/', 'github.com', 'CigkofteXL', 'get-the-discipline'].join('/');
-const apkDownloadUrl = `${repoUrl}/releases/latest/download/gtd-latest.apk`;
-const releasesUrl = `${repoUrl}/releases`;
+import { GTD } from '../../data/site';
 ---
 
 <GtdLayout
@@ -15,8 +12,8 @@ const releasesUrl = `${repoUrl}/releases`;
             <div>
                 <div class="gtd-pill">
                     <span class="gtd-dot"></span>
-                    <span class="lang-tr">ANDROID · v1.5.1+11 · %100 ÇEVRİMDIŞI &amp; AÇIK KAYNAK</span>
-                    <span class="lang-en">ANDROID · v1.5.1+11 · 100% OFFLINE &amp; OPEN SOURCE</span>
+                    <span class="lang-tr">ANDROID · v{GTD.fullVersion} · %100 ÇEVRİMDIŞI &amp; AÇIK KAYNAK</span>
+                    <span class="lang-en">ANDROID · v{GTD.fullVersion} · 100% OFFLINE &amp; OPEN SOURCE</span>
                 </div>
 
                 <h1 class="gtd-h1">
@@ -34,12 +31,12 @@ const releasesUrl = `${repoUrl}/releases`;
                 </p>
 
                 <div class="gtd-actions" id="indir">
-                    <a href={apkDownloadUrl} rel="noopener noreferrer" class="gtd-btn gtd-btn-primary">
+                    <a href={GTD.apkDownloadUrl} rel="noopener noreferrer" class="gtd-btn gtd-btn-primary">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                        <span class="lang-tr">Android APK İndir (v1.5.1)</span>
-                        <span class="lang-en">Download Android APK (v1.5.1)</span>
+                        <span class="lang-tr">Android APK İndir (v{GTD.version})</span>
+                        <span class="lang-en">Download Android APK (v{GTD.version})</span>
                     </a>
-                    <a href={repoUrl} target="_blank" rel="noopener noreferrer" class="gtd-btn gtd-btn-secondary">
+                    <a href={GTD.repoUrl} target="_blank" rel="noopener noreferrer" class="gtd-btn gtd-btn-secondary">
                         <span class="lang-tr">Kaynak Kod</span>
                         <span class="lang-en">Source Code</span>
                     </a>
@@ -50,7 +47,7 @@ const releasesUrl = `${repoUrl}/releases`;
                 </div>
 
                 <div class="gtd-meta-strip">
-                    <span><strong>Package:</strong> com.haduva.gtd</span>
+                    <span><strong>Package:</strong> {GTD.packageId}</span>
                     <span><strong>ABI:</strong> arm64-v8a</span>
                     <span><strong>Lang:</strong> TR / EN</span>
                     <span><strong>Backup:</strong> .json</span>
@@ -539,7 +536,7 @@ const releasesUrl = `${repoUrl}/releases`;
     </section>
 
     <!-- INSTALL GUIDE -->
-    <section class="gtd-section" style="padding-top: 12px;">
+    <section class="gtd-section" id="install" style="padding-top: 12px;">
         <div class="gtd-container">
             <div class="gtd-card">
                 <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px;">
@@ -553,7 +550,7 @@ const releasesUrl = `${repoUrl}/releases`;
                             <span class="lang-en">How to install the Android APK</span>
                         </h2>
                     </div>
-                    <a href={releasesUrl} target="_blank" rel="noopener noreferrer" class="gtd-btn gtd-btn-secondary" style="padding:10px 16px;font-size:12.5px;">
+                    <a href={GTD.releasesUrl} target="_blank" rel="noopener noreferrer" class="gtd-btn gtd-btn-secondary" style="padding:10px 16px;font-size:12.5px;">
                         <span class="lang-tr">Tüm Sürümler (GitHub) →</span>
                         <span class="lang-en">All Releases (GitHub) →</span>
                     </a>
