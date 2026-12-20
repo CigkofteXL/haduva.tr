@@ -6,7 +6,7 @@ Haduva resmi web sitesi (Astro 5) ve **Get The Discipline (`com.haduva.gtd`)** A
 - `/` — Haduva ana sayfa (Emerald tema)
 - `/projelerimiz` — Aktif Haduva projeleri
 - `/hakkimizda` — Hakkımızda
-- `/gtd` — Get The Discipline tanıtım, kaynak kod ve APK indirme sayfası (Obsidian/Amber tema, TR/EN)
+- `/gtd` — Get The Discipline tanıtım, kaynak kodu ve APK indirme sayfası (Obsidian/Amber tema, TR/EN)
 - `/gtd/privacy` — Get The Discipline Gizlilik ve Veri Politikası (TR/EN, Play Console uyumlu)
 
 ## Yerel Geliştirme
@@ -21,4 +21,4 @@ npm run dev
 - **Build output directory:** `dist`
 
 ## APK Yayınlama
-`/gtd` sayfasındaki indirme butonu doğrudan `CigkofteXL/get-the-discipline` reposunun son Release paketindeki `gtd-latest.apk` dosyasına gider. `get-the-discipline` içindeki GitHub Actions iş akışı her güncellemede bu dosyayı otomatik yeniler.
+`/gtd` sayfasındaki indirme butonu doğrudan `CigkofteXL/get-the-discipline` reposunun son Release paketindeki `gtd-latest.apk` dosyasına gider (`/releases/latest/download/gtd-latest.apk`). GitHub Actions her yeni derlemede bu Release dosyasını otomatik günceller.
