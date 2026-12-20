@@ -1,0 +1,36 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+    title="404 — Sayfa Bulunamadı | Haduva"
+    description="Aradığın sayfa bulunamadı veya taşınmış olabilir."
+    noIndex={true}
+>
+    <section class="page-hero" style="padding-bottom: 120px;">
+        <div class="glow-sphere cyan float-slow"></div>
+        <div class="glow-sphere pink float-slower"></div>
+        <div class="container">
+            <div class="glass-panel reveal" style="max-width: 680px; margin: 0 auto; padding: 52px 36px; text-align: center;">
+                <div class="font-mono" style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(239, 68, 68, 0.12); border: 1px solid rgba(239, 68, 68, 0.35); color: #f87171; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin-bottom: 20px;">
+                    ERR_NOT_FOUND · 404
+                </div>
+                <h1 class="section-title" style="font-size: 3rem; line-height: 1.15; margin-bottom: 16px;">
+                    Sayfa <span class="text-gradient animated-gradient">Bulunamadı</span>
+                </h1>
+                <p style="font-size: 1.05rem; color: var(--text-muted); line-height: 1.75; max-width: 480px; margin: 0 auto 32px auto;">
+                    Girdiğin adres mevcut değil veya taşınmış olabilir. Ana sayfaya dönebilir ya da doğrudan Get The Discipline sayfasına geçebilirsin.
+                </p>
+                <div class="hero-actions" style="justify-content: center;">
+                    <a href="/" class="btn btn-primary hover-scale">
+                        Ana Sayfaya Dön
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="/gtd" class="btn primary-outline hover-scale">
+                        Get The Discipline
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</Layout>
