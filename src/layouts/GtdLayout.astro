@@ -1,0 +1,130 @@
+---
+import '../styles/gtd.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Get The Discipline (GTD) | Haduva',
+  description = 'Get The Discipline — 100% offline-first, ad-free Android discipline, habit tracker, strict mode, and local site blocker by Haduva.',
+} = Astro.props;
+
+const pathname = Astro.url.pathname;
+const isPrivacy = pathname.includes('/privacy');
+---
+
+<!DOCTYPE html>
+<html lang="tr" data-lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/assets/gtd-icon.svg" />
+    <title>{title}</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" />
+
+    <script is:inline>
+        (function () {
+            try {
+                const params = new URLSearchParams(window.location.search);
+                const queryLang = params.get('lang');
+                const saved = localStorage.getItem('gtd_web_lang');
+                const browser = (navigator.language || 'tr').toLowerCase().startsWith('en') ? 'en' : 'tr';
+                const lang = (queryLang === 'tr' || queryLang === 'en')
+                    ? queryLang
+                    : (saved === 'tr' || saved === 'en' ? saved : browser);
+                document.documentElement.setAttribute('data-lang', lang);
+                document.documentElement.setAttribute('lang', lang);
+            } catch (_) {}
+        })();
+    </script>
+</head>
+<body class="gtd-body">
+    <header class="gtd-nav">
+        <div class="gtd-container gtd-nav-inner">
+            <a href="/gtd" class="gtd-brand">
+                <img src="/assets/gtd-icon.svg" alt="Get The Discipline" />
+                <div>
+                    <span class="gtd-brand-name">Get The Discipline</span>
+                    <span class="gtd-brand-sub">com.haduva.gtd</span>
+                </div>
+            </a>
+
+            <div class="gtd-nav-right">
+                <a href="/" class="gtd-nav-link gtd-nav-hide-sm">Haduva</a>
+                <a href="/gtd" class={`gtd-nav-link ${!isPrivacy ? 'active' : ''}`}>
+                    <span class="lang-tr">Uygulama</span>
+                    <span class="lang-en">App</span>
+                </a>
+                <a href="/gtd/privacy" class={`gtd-nav-link ${isPrivacy ? 'active' : ''}`}>
+                    <span class="lang-tr">Gizlilik</span>
+                    <span class="lang-en">Privacy</span>
+                </a>
+                <div class="gtd-lang-switch" role="group" aria-label="Language">
+                    <button type="button" class="gtd-lang-btn" data-set-lang="tr">TR</button>
+                    <button type="button" class="gtd-lang-btn" data-set-lang="en">EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <slot />
+    </main>
+
+    <footer class="gtd-footer">
+        <div class="gtd-container gtd-footer-inner">
+            <div>
+                <span class="lang-tr">Haduva © 2026 · Get The Discipline (%100 çevrimdışı, reklamsız)</span>
+                <span class="lang-en">Haduva © 2026 · Get The Discipline (100% offline-first, ad-free)</span>
+            </div>
+            <div class="gtd-footer-links">
+                <a href="/">Haduva</a>
+                <a href="/gtd">
+                    <span class="lang-tr">İndir</span>
+                    <span class="lang-en">Download</span>
+                </a>
+                <a href="/gtd/privacy">
+                    <span class="lang-tr">Gizlilik Politikası</span>
+                    <span class="lang-en">Privacy Policy</span>
+                </a>
+                <a href="mailto:iletisim@haduva.tr">iletisim@haduva.tr</a>
+            </div>
+        </div>
+    </footer>
+
+    <script is:inline>
+        (function () {
+            function syncButtons(lang) {
+                document.querySelectorAll('[data-set-lang]').forEach((btn) => {
+                    btn.classList.toggle('active', btn.getAttribute('data-set-lang') === lang);
+                });
+            }
+
+            function applyLang(lang) {
+                document.documentElement.setAttribute('data-lang', lang);
+                document.documentElement.setAttribute('lang', lang);
+                try {
+                    localStorage.setItem('gtd_web_lang', lang);
+                } catch (_) {}
+                syncButtons(lang);
+            }
+
+            const current = document.documentElement.getAttribute('data-lang') || 'tr';
+            syncButtons(current);
+
+            document.querySelectorAll('[data-set-lang]').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const next = btn.getAttribute('data-set-lang');
+                    if (next === 'tr' || next === 'en') applyLang(next);
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
