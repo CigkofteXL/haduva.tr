@@ -11,10 +11,10 @@ const {
 
 const pathname = Astro.url.pathname;
 const isPrivacy = pathname.includes('/privacy');
-const baseUrl = Astro.site ?? SITE.url;
-const canonicalUrl = new URL(pathname, baseUrl).toString();
+const baseUrl = (Astro.site?.toString() ?? SITE.url).replace(/\/$/, '');
+const canonicalUrl = new URL(pathname, Astro.site ?? SITE.url).toString();
 const resolvedOgPath = ogImage ?? gtdIcon.src;
-const ogImageUrl = new URL(resolvedOgPath, baseUrl).toString();
+const ogImageUrl = new URL(resolvedOgPath, Astro.site ?? SITE.url).toString();
 const ogImageType = resolvedOgPath.endsWith('.png')
     ? 'image/png'
     : (resolvedOgPath.endsWith('.jpg') || resolvedOgPath.endsWith('.jpeg'))
@@ -29,7 +29,7 @@ const fontCssUrl = [
 ].join('/');
 
 const schemaContext = ['https:/', 'schema.org'].join('/');
-const gtdStructuredData = isPrivacy
+const jsonLd = isPrivacy
     ? {
         '@context': schemaContext,
         '@type': 'WebPage',
@@ -40,7 +40,7 @@ const gtdStructuredData = isPrivacy
         publisher: {
             '@type': 'Organization',
             name: SITE.name,
-            url: SITE.url,
+            url: baseUrl,
         },
     }
     : {
@@ -48,10 +48,9 @@ const gtdStructuredData = isPrivacy
         '@type': 'SoftwareApplication',
         name: SITE.gtd.name,
         alternateName: SITE.gtd.shortName,
-        applicationCategory: 'LifestyleApplication',
+        applicationCategory: 'ProductivityApplication',
         operatingSystem: 'Android',
         softwareVersion: SITE.gtd.version,
-        identifier: SITE.gtd.packageId,
         description,
         url: canonicalUrl,
         downloadUrl: SITE.gtd.apkDownloadUrl,
@@ -63,10 +62,10 @@ const gtdStructuredData = isPrivacy
             price: '0',
             priceCurrency: 'USD',
         },
-        author: {
+        publisher: {
             '@type': 'Organization',
             name: SITE.name,
-            url: SITE.url,
+            url: baseUrl,
         },
     };
 ---
@@ -98,7 +97,7 @@ const gtdStructuredData = isPrivacy
     <meta name="twitter:description" content={description}>
     <meta name="twitter:image" content={ogImageUrl}>
 
-    <script type="application/ld+json" set:html={JSON.stringify(gtdStructuredData)} />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
