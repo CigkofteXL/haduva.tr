@@ -1,18 +1,19 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { SITE } from '../data/site';
 ---
 
-<Layout title="Projelerimiz | Haduva Ekosistem">
+<Layout title="Projeler | Haduva">
     <section class="page-hero">
         <div class="glow-sphere cyan float-slow"></div>
         <div class="container">
             <div class="reveal" style="max-width: 760px;">
-                <p class="section-subtitle">HADUVA EKOSİSTEMİ</p>
+                <p class="section-subtitle">HADUVA PROJELERİ</p>
                 <h1 class="section-title" style="font-size: 3.2rem; line-height: 1.15; margin-bottom: 18px;">
-                    Aktif <span class="text-gradient animated-gradient">Projelerimiz</span>
+                    Aktif <span class="text-gradient animated-gradient">Projeler</span>
                 </h1>
                 <p style="font-size: 1.1rem; color: var(--text-muted); line-height: 1.75;">
-                    Kendi ihtiyaçlarımızdan doğan, sıfırdan tasarlayıp canlıya aldığımız mobil, web ve otomasyon projeleri.
+                    Kendi ihtiyaçlarımdan doğan, sıfırdan tasarlayıp geliştirdiğim mobil uygulamalar ve açık kaynak yazılım araçları.
                 </p>
             </div>
         </div>
@@ -22,11 +23,11 @@ import Layout from '../layouts/Layout.astro';
         <div class="container">
             <div class="project-grid">
                 <a href="/gtd" class="project-card glass-panel reveal interactive-card card-border-amber" style="display: block;">
-                    <span class="status-badge live">AKTİF · v1.5.1</span>
+                    <span class="status-badge live">AKTİF · {SITE.gtd.versionTag}</span>
                     <div class="card-icon" style="background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.35);">
                         <img src="/assets/gtd-icon.svg" alt="GTD" style="width: 30px; height: 30px;">
                     </div>
-                    <h3 class="card-title" style="color: #fff;">Get The Discipline (GTD)</h3>
+                    <h3 class="card-title" style="color: #fff;">{SITE.gtd.name} ({SITE.gtd.shortName})</h3>
                     <p class="card-desc" style="line-height: 1.7;">
                         Çevrimdışı (offline-first) Android disiplin ve alışkanlık takip uygulaması. Çoklu temiz süre sayacı, görev zinciri, odak zamanlayıcısı, yerel VPN site engelleyici, Katı Mod ve JSON dosya yedekleme içerir.
                     </p>
@@ -41,27 +42,27 @@ import Layout from '../layouts/Layout.astro';
                     </p>
                 </a>
 
-                <a href="https://varietyshop.com.tr" target="_blank" rel="noopener noreferrer" class="project-card glass-panel reveal interactive-card card-border-cyan" style="display: block; transition-delay: 100ms;">
-                    <span class="status-badge live">YAYINDA</span>
+                <div class="project-card glass-panel reveal interactive-card card-border-cyan" style="display: block; transition-delay: 100ms;">
+                    <span class="status-badge dev">GELİŞTİRİLİYOR</span>
                     <div class="card-icon cyan-bg">
-                        <i data-lucide="shopping-bag"></i>
+                        <i data-lucide="moon"></i>
                     </div>
-                    <h3 class="card-title" style="color: #fff;">VarietyShop</h3>
+                    <h3 class="card-title" style="color: #fff;">Be Real Muslim (BRM)</h3>
                     <p class="card-desc" style="line-height: 1.7;">
-                        Kendi ASP.NET Core arka ucu ve React arayüzüyle geliştirilen dijital ürün vitrini ve portföy platformu. Modüler veritabanı mimarisi ve yasal e-ticaret modülleri içerir.
+                        Günlük ibadet düzeni, istikrar takibi ve sade hatırlatıcıları reklamsız ve dikkat dağıtmayan bir arayüzde toplayan yeni Android uygulaması.
                     </p>
                     <div class="tag-row">
-                        <span class="tech-tag">ASP.NET Core</span>
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">Tailwind CSS</span>
-                        <span class="tech-tag">EF Core</span>
+                        <span class="tech-tag">Flutter</span>
+                        <span class="tech-tag">Dart</span>
+                        <span class="tech-tag">Offline-First</span>
+                        <span class="tech-tag">Android</span>
                     </div>
                     <p class="font-mono" style="margin-top: 22px; font-size: 12px; color: var(--accent-mint);">
-                        varietyshop.com.tr →
+                        Yakında haduva.tr'de
                     </p>
-                </a>
+                </div>
 
-                <a href="https://github.com/CigkofteXL" target="_blank" rel="noopener noreferrer" class="project-card glass-panel reveal interactive-card card-border-pink" style="display: block; transition-delay: 200ms;">
+                <a href={SITE.githubProfileUrl} target="_blank" rel="noopener noreferrer" class="project-card glass-panel reveal interactive-card card-border-pink" style="display: block; transition-delay: 200ms;">
                     <span class="status-badge dev">AÇIK KAYNAK</span>
                     <div class="card-icon pink-bg">
                         <i data-lucide="cpu"></i>

@@ -2,11 +2,16 @@
 import '../styles/global.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+import { SITE } from '../data/site';
 
 const {
-    title = 'Haduva | Dijital Ekosistem & Teknoloji',
-    description = 'Haduva; web platformlarını, mobil uygulamaları ve otomasyon yazılımlarını tek çatı altında geliştiren bağımsız teknoloji ekosistemidir.'
+    title = 'Haduva | Bağımsız Yazılım & Mobil Uygulamalar',
+    description = 'Haduva; çevrimdışı öncelikli Android uygulamaları, web projeleri ve açık kaynak yazılım araçları üreten bağımsız stüdyo.',
+    ogImage = SITE.ogImage,
 } = Astro.props;
+
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? SITE.url).toString();
+const ogImageUrl = new URL(ogImage, Astro.site ?? SITE.url).toString();
 ---
 
 <!DOCTYPE html>
@@ -15,8 +20,23 @@ const {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content={description}>
+    <meta name="theme-color" content="#020604">
+    <link rel="canonical" href={canonicalUrl}>
     <link rel="icon" type="image/svg+xml" href="/assets/haduva-logo.svg">
     <title>{title}</title>
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content={SITE.name}>
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:url" content={canonicalUrl}>
+    <meta property="og:title" content={title}>
+    <meta property="og:description" content={description}>
+    <meta property="og:image" content={ogImageUrl}>
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content={title}>
+    <meta name="twitter:description" content={description}>
+    <meta name="twitter:image" content={ogImageUrl}>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

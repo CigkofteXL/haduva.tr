@@ -10,16 +10,15 @@ const pathname = Astro.url.pathname;
             </div>
             <div class="brand-text">
                 <span class="brand-title">HADUVA</span>
-                <span class="brand-subtitle">Ekosistem &amp; Ar-Ge</span>
+                <span class="brand-subtitle">Bağımsız Stüdyo</span>
             </div>
         </a>
 
         <div class="nav-links">
             <a href="/" class={`nav-item ${pathname === '/' ? 'active' : ''}`}>Ana Sayfa</a>
-            <a href="/hakkimizda" class={`nav-item ${pathname.includes('/hakkimizda') ? 'active' : ''}`}>Hakkımızda</a>
-            <a href="/projelerimiz" class={`nav-item ${pathname.includes('/projelerimiz') ? 'active' : ''}`}>Projelerimiz</a>
+            <a href="/hakkimizda" class={`nav-item ${pathname.includes('/hakkimizda') ? 'active' : ''}`}>Hakkında</a>
+            <a href="/projelerimiz" class={`nav-item ${pathname.includes('/projelerimiz') ? 'active' : ''}`}>Projeler</a>
             <a href="/gtd" class="amber-outline">Get The Discipline</a>
-            <a href="https://varietyshop.com.tr" target="_blank" rel="noopener noreferrer" class="primary-outline nav-hide-mobile">VarietyShop</a>
         </div>
     </div>
 </nav>
