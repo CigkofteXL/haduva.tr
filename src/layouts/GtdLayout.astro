@@ -1,13 +1,17 @@
 ---
 import '../styles/gtd.css';
+import { SITE } from '../data/site';
 
 const {
-    title = 'Get The Discipline (GTD) — Haduva',
+    title = `${SITE.gtd.name} (${SITE.gtd.shortName}) — ${SITE.name}`,
     description = 'Offline-first Android discipline, habit streak, focus timer, and blocker app by Haduva.',
+    ogImage = SITE.gtd.ogImage,
 } = Astro.props;
 
 const pathname = Astro.url.pathname;
 const isPrivacy = pathname.includes('/privacy');
+const canonicalUrl = new URL(pathname, Astro.site ?? SITE.url).toString();
+const ogImageUrl = new URL(ogImage, Astro.site ?? SITE.url).toString();
 const fontCssUrl = [
     'https:/',
     'fonts.googleapis.com',
@@ -22,8 +26,21 @@ const fontCssUrl = [
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content={description}>
     <meta name="theme-color" content="#030305">
+    <link rel="canonical" href={canonicalUrl}>
     <link rel="icon" type="image/svg+xml" href="/assets/gtd-icon.svg">
     <title>{title}</title>
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content={SITE.name}>
+    <meta property="og:url" content={canonicalUrl}>
+    <meta property="og:title" content={title}>
+    <meta property="og:description" content={description}>
+    <meta property="og:image" content={ogImageUrl}>
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content={title}>
+    <meta name="twitter:description" content={description}>
+    <meta name="twitter:image" content={ogImageUrl}>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,7 +69,7 @@ const fontCssUrl = [
                 <img src="/assets/gtd-icon.svg" alt="GTD Icon">
                 <div>
                     <div class="gtd-brand-name">GET THE DISCIPLINE</div>
-                    <div class="gtd-brand-sub">com.haduva.gtd · v1.5.1</div>
+                    <div class="gtd-brand-sub">{SITE.gtd.packageId} · {SITE.gtd.versionTag}</div>
                 </div>
             </a>
 
@@ -81,7 +98,7 @@ const fontCssUrl = [
     <footer class="gtd-footer">
         <div class="gtd-container gtd-footer-inner">
             <div>
-                <span class="gtd-mono">Get The Discipline (com.haduva.gtd)</span> · Haduva © 2026
+                <span class="gtd-mono">{SITE.gtd.name} ({SITE.gtd.packageId})</span> · {SITE.name} © 2026
             </div>
             <div class="gtd-footer-links">
                 <a href="/">Haduva</a>
@@ -93,7 +110,7 @@ const fontCssUrl = [
                     <span class="lang-tr">Gizlilik Politikası</span>
                     <span class="lang-en">Privacy Policy</span>
                 </a>
-                <a href="mailto:iletisim@haduva.tr">iletisim@haduva.tr</a>
+                <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
             </div>
         </div>
     </footer>
