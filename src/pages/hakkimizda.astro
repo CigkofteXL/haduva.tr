@@ -3,39 +3,59 @@ import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout title="Hakkımızda | Haduva">
-    <section style="padding: 150px 0 100px 0; min-height: 85vh;">
+    <section class="page-hero">
+        <div class="glow-sphere pink float-slower"></div>
         <div class="container">
-            <div class="section-header reveal" style="max-width: 760px; margin-bottom: 50px;">
-                <p class="section-subtitle font-mono">HADUVA HAKKINDA</p>
-                <h1 class="section-title" style="font-size: 3rem; line-height: 1.15;">
-                    Bağımsız Yazılım ve <span class="text-gradient">Ürün Mühendisliği</span>
+            <div class="reveal" style="max-width: 780px;">
+                <p class="section-subtitle">HADUVA HAKKINDA</p>
+                <h1 class="section-title" style="font-size: 3.2rem; line-height: 1.15; margin-bottom: 18px;">
+                    Bağımsız <span class="text-gradient animated-gradient">Mühendislik &amp; Ürün</span> Odağı
                 </h1>
-                <p style="margin-top: 20px; color: var(--text-muted); font-size: 1.1rem; line-height: 1.8;">
-                    Haduva, hazır şablonlara ve şişirilmiş bağımlılıklara yaslanmadan; uçtan uca kendi mimarisini kuran, sade ve uzun ömürlü dijital ürünler geliştirme yaklaşımının çatı markasıdır.
+                <p style="font-size: 1.1rem; color: var(--text-muted); line-height: 1.8;">
+                    Haduva; hazır şablonlara veya üçüncü parti kilitlenmelere bağlı kalmadan, kendi mobil uygulamalarını, web servislerini ve otomasyon altyapılarını uçtan uca geliştiren bağımsız bir teknoloji çatısıdır.
                 </p>
             </div>
+        </div>
+    </section>
 
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px;">
-                <div class="glass-panel reveal" style="padding: 34px 28px;">
-                    <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: #f0fdf4;">Yaklaşımımız</h2>
-                    <p style="color: var(--text-muted); line-height: 1.75; font-size: 0.98rem;">
-                        Gerçek günlük problemlere odaklanıyoruz. Bir mobil araç geliştirirken kullanıcıyı abonelik duvarlarına veya reklamlara boğmak yerine, cihaz içinde çalışan güvenilir ve hızlı çözümler üretiyoruz.
+    <section style="padding: 20px 0 110px 0;">
+        <div class="container">
+            <div class="project-grid" style="margin-bottom: 40px;">
+                <div class="glass-panel reveal" style="padding: 36px 28px;">
+                    <p class="font-mono text-green" style="font-size: 11px; letter-spacing: 2px; margin-bottom: 12px;">01 / YAKLAŞIM</p>
+                    <h3 style="font-size: 1.35rem; margin-bottom: 12px;">Önce Çalışan Ürün</h3>
+                    <p style="color: var(--text-muted); font-size: 14.5px; line-height: 1.75;">
+                        Gerçek bir problemi çözen, sade ve hızlı ürünler geliştiriyoruz. Gereksiz şişkinlik yerine doğrudan günlük hayatta işe yarayan özelliklere odaklanıyoruz.
                     </p>
                 </div>
 
-                <div class="glass-panel reveal" style="padding: 34px 28px; transition-delay: 120ms;">
-                    <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: #f0fdf4;">Teknoloji Yığını</h2>
-                    <p style="color: var(--text-muted); line-height: 1.75; font-size: 0.98rem;">
-                        Backend tarafında C# ve ASP.NET Core; web tarafında Astro, React ve TypeScript; mobil tarafta Flutter ve Android native (Kotlin); altyapıda Linux ve Docker kullanıyoruz.
+                <div class="glass-panel reveal" style="padding: 36px 28px; transition-delay: 100ms;">
+                    <p class="font-mono text-green" style="font-size: 11px; letter-spacing: 2px; margin-bottom: 12px;">02 / GİZLİLİK</p>
+                    <h3 style="font-size: 1.35rem; margin-bottom: 12px;">Kullanıcı Kontrollü Veri</h3>
+                    <p style="color: var(--text-muted); font-size: 14.5px; line-height: 1.75;">
+                        Başta Get The Discipline olmak üzere mobil araçlarımızda çevrimdışı-öncelikli (offline-first) mimari benimsiyor, reklam ve takip SDK'ları kullanmıyoruz.
                     </p>
                 </div>
 
-                <div class="glass-panel reveal" style="padding: 34px 28px; transition-delay: 240ms;">
-                    <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: #f0fdf4;">İletişim</h2>
-                    <p style="color: var(--text-muted); line-height: 1.75; font-size: 0.98rem; margin-bottom: 18px;">
-                        Projeler, açık kaynak katkıları veya iş birlikleri için doğrudan e-posta üzerinden ulaşabilirsiniz.
+                <div class="glass-panel reveal" style="padding: 36px 28px; transition-delay: 200ms;">
+                    <p class="font-mono text-green" style="font-size: 11px; letter-spacing: 2px; margin-bottom: 12px;">03 / TEKNOLOJİ</p>
+                    <h3 style="font-size: 1.35rem; margin-bottom: 12px;">Modern Yığın</h3>
+                    <p style="color: var(--text-muted); font-size: 14.5px; line-height: 1.75;">
+                        Backend tarafında C# / ASP.NET Core, mobilde Flutter &amp; Kotlin, web tarafında Astro &amp; React ve dağıtım süreçlerinde Docker &amp; Cloudflare altyapısı kullanıyoruz.
                     </p>
-                    <a href="mailto:iletisim@haduva.tr" class="primary-outline">iletisim@haduva.tr</a>
+                </div>
+            </div>
+
+            <div class="glass-panel reveal" style="padding: 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px;">
+                <div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 8px;">En güncel ürünümüzü inceleyin</h3>
+                    <p style="color: var(--text-muted); font-size: 14.5px;">
+                        Get The Discipline (GTD) Android uygulamasını ücretsiz indirin ve gizlilik ilkelerini okuyun.
+                    </p>
+                </div>
+                <div class="hero-actions">
+                    <a href="/gtd" class="btn btn-primary">GTD Sayfası →</a>
+                    <a href="/projelerimiz" class="btn primary-outline">Tüm Projeler</a>
                 </div>
             </div>
         </div>
