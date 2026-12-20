@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { SITE } from '../data/site';
+import gtdAppIcon from '../../app_icon.jpg';
 ---
 
 <Layout title="Haduva | Bağımsız Yazılım & Mobil Uygulamalar">
@@ -80,7 +81,7 @@ import { SITE } from '../data/site';
 
                     <div style="display: flex; flex-direction: column; gap: 12px;">
                         <div style="display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 16px; background: rgba(3, 8, 6, 0.72); border: 1px solid var(--border-glass);">
-                            <img src="/assets/gtd-icon.svg" alt="GTD Icon" style="width: 48px; height: 48px; border-radius: 12px;" />
+                            <img src={gtdAppIcon.src} alt="GTD Icon" style="width: 48px; height: 48px; border-radius: 12px; object-fit: cover;" />
                             <div>
                                 <div style="font-weight: 700; color: #f0fdf4;">{SITE.gtd.packageId}</div>
                                 <div class="font-mono" style="font-size: 12px; color: var(--accent-gold);">Offline-First · Reklamsız · TR / EN</div>
