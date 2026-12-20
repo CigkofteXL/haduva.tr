@@ -2,9 +2,8 @@ import type { APIRoute } from 'astro';
 import { SITE } from '../data/site';
 
 export const GET: APIRoute = ({ site }) => {
-  const baseUrl = site ?? new URL(SITE.url);
-  const sitemapUrl = new URL('/sitemap.xml', baseUrl).toString();
-  const body = `User-agent: *\nAllow: /\n\nSitemap: ${sitemapUrl}\n`;
+  const baseUrl = (site?.toString() ?? SITE.url).replace(/\/$/, '');
+  const body = `User-agent: *\nAllow: /\n\nSitemap: ${baseUrl}/sitemap.xml\n`;
 
   return new Response(body, {
     headers: {
