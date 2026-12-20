@@ -1,179 +1,234 @@
 ---
 import GtdLayout from '../../layouts/GtdLayout.astro';
 
-const repoUrl = ['https:/', 'github.com', 'CigkofteXL', 'haduva.tr'].join('/');
-const apkDownloadUrl = `${repoUrl}/releases/latest/download/gtd-latest.apk`;
-const releasesUrl = `${repoUrl}/releases`;
+const GH_HOST = 'https://github.com';
+const GH_OWNER = 'CigkofteXL';
+const GH_REPO = 'haduva.tr';
+const APK_URL = `${GH_HOST}/${GH_OWNER}/${GH_REPO}/releases/latest/download/gtd-latest.apk`;
+const RELEASES_URL = `${GH_HOST}/${GH_OWNER}/${GH_REPO}/releases`;
 ---
 
 <GtdLayout
-    title="Get The Discipline (GTD) — Android APK & Info"
-    description="Get The Discipline (com.haduva.gtd) — 100% offline-first Android discipline, habit streak, focus timer, local VPN blocker, and Strict Mode app."
+    title="Get The Discipline (GTD) — Android APK & Info | Haduva"
+    description="Get The Discipline: 100% offline-first, ad-free Android discipline, habit tracker, strict mode, and local VPN site blocker."
 >
+    <!-- HERO -->
     <section class="gtd-hero">
-        <div class="gtd-container">
-            <div class="gtd-pill">
-                <span class="gtd-dot"></span>
-                <span class="lang-tr">ANDROID · v1.5.1+11 · %100 ÇEVRİMDIŞI &amp; REKLAMSIZ</span>
-                <span class="lang-en">ANDROID · v1.5.1+11 · 100% OFFLINE &amp; AD-FREE</span>
+        <div class="gtd-container gtd-hero-grid">
+            <div>
+                <div class="gtd-pill">
+                    <span class="gtd-pill-dot"></span>
+                    <span class="lang-tr">ANDROID · v1.5.1+11 · %100 ÇEVRİMDIŞI</span>
+                    <span class="lang-en">ANDROID · v1.5.1+11 · 100% OFFLINE</span>
+                </div>
+
+                <h1 class="gtd-hero-title">
+                    <span class="lang-tr">Disiplini <span>cihazında</span> kur. Reklamsız, hesapsız.</span>
+                    <span class="lang-en">Build discipline <span>on-device</span>. No ads, no accounts.</span>
+                </h1>
+
+                <p class="gtd-hero-desc">
+                    <span class="lang-tr">
+                        Alışkanlık bırakma sayaçları, görev zinciri, aylık ısı haritası, odak zamanlayıcı, Kriz Modu, Katı Mod ve yerel VPN site engelleyici — tek bir sade Android uygulamasında.
+                    </span>
+                    <span class="lang-en">
+                        Quit-habit trackers, daily task streaks, monthly heatmap, focus timer, Panic Mode, Strict Mode, and a local VPN site blocker — unified in one clean Android app.
+                    </span>
+                </p>
+
+                <div class="gtd-cta-row">
+                    <a href={APK_URL} class="gtd-btn gtd-btn-primary">
+                        <span class="lang-tr">↓ APK İndir (v1.5.1)</span>
+                        <span class="lang-en">↓ Download APK (v1.5.1)</span>
+                    </a>
+                    <a href={RELEASES_URL} target="_blank" rel="noopener noreferrer" class="gtd-btn gtd-btn-secondary">
+                        <span class="lang-tr">Tüm Sürümler</span>
+                        <span class="lang-en">All Releases</span>
+                    </a>
+                    <a href="/gtd/privacy" class="gtd-btn gtd-btn-secondary">
+                        <span class="lang-tr">Gizlilik Politikası</span>
+                        <span class="lang-en">Privacy Policy</span>
+                    </a>
+                </div>
+
+                <div class="gtd-meta-strip">
+                    <span>com.haduva.gtd</span>
+                    <span>•</span>
+                    <span>Android 7.0+ (arm64)</span>
+                    <span>•</span>
+                    <span>TR / EN</span>
+                    <span>•</span>
+                    <span class="lang-tr">Sunucu yok · Takip yok</span>
+                    <span class="lang-en">No servers · No trackers</span>
+                </div>
             </div>
 
-            <h1 class="gtd-h1">
-                <span class="lang-tr">Disiplinini <span>cihazında</span> kur.</span>
-                <span class="lang-en">Build discipline <span>on-device</span>.</span>
-            </h1>
+            <!-- App UI Mock Preview -->
+            <div class="gtd-preview" aria-hidden="true">
+                <div class="gtd-preview-top">
+                    <span class="gtd-preview-label">
+                        <span class="lang-tr">TEMİZ SÜRE</span>
+                        <span class="lang-en">CLEAN STREAK</span>
+                    </span>
+                    <span class="gtd-preview-badge">
+                        <span class="lang-tr">KATI MOD AKTİF</span>
+                        <span class="lang-en">STRICT MODE ON</span>
+                    </span>
+                </div>
 
-            <p class="gtd-lead">
-                <span class="lang-tr">
-                    Get The Discipline (GTD); çoklu temiz süre sayacı, görev zinciri, odak zamanlayıcısı, Kriz Modu, yerel VPN site engelleyici ve Katı Mod korumasını tek uygulamada birleştirir. Hesap yok, bulut yok, reklam yok.
-                </span>
-                <span class="lang-en">
-                    Get The Discipline (GTD) combines multi-habit clean streak counters, task chains, a focus timer, Panic Mode, a local DNS VPN site blocker, and Strict Mode in one app. No account, no cloud, no ads.
-                </span>
-            </p>
+                <div class="gtd-counter-box">
+                    <div class="gtd-counter-num">42g 14s 08d</div>
+                    <div class="gtd-counter-sub">
+                        <span class="lang-tr">Haftalık Disiplin Skoru: 92 / 100</span>
+                        <span class="lang-en">Weekly Discipline Score: 92 / 100</span>
+                    </div>
+                </div>
 
-            <div class="gtd-actions" id="indir">
-                <a href={apkDownloadUrl} class="gtd-btn gtd-btn-primary">
-                    <span class="lang-tr">⬇ Android APK İndir (v1.5.1)</span>
-                    <span class="lang-en">⬇ Download Android APK (v1.5.1)</span>
-                </a>
-                <a href="/gtd/privacy" class="gtd-btn gtd-btn-secondary">
-                    <span class="lang-tr">Gizlilik Politikası</span>
-                    <span class="lang-en">Privacy Policy</span>
-                </a>
-                <a href={releasesUrl} target="_blank" rel="noopener noreferrer" class="gtd-btn gtd-btn-secondary">
-                    <span class="lang-tr">Tüm Sürümler</span>
-                    <span class="lang-en">All Releases</span>
-                </a>
-            </div>
+                <div class="gtd-mini-grid">
+                    <div class="gtd-mini-stat">
+                        <strong>14 <span class="lang-tr">gün</span><span class="lang-en">days</span></strong>
+                        <span class="lang-tr">Görev Zinciri</span>
+                        <span class="lang-en">Task Streak</span>
+                    </div>
+                    <div class="gtd-mini-stat">
+                        <strong>50 <span class="lang-tr">dk</span><span class="lang-en">min</span></strong>
+                        <span class="lang-tr">Odak Bloğu</span>
+                        <span class="lang-en">Focus Block</span>
+                    </div>
+                </div>
 
-            <div class="gtd-meta-strip">
-                <span><strong>Package:</strong> com.haduva.gtd</span>
-                <span><strong>ABI:</strong> arm64-v8a</span>
-                <span><strong>Lang:</strong> TR / EN</span>
-                <span><strong>Backup:</strong> .json</span>
+                <div class="gtd-panic-bar">
+                    <span>
+                        <span class="lang-tr">● KRİZ MODU HAZIR</span>
+                        <span class="lang-en">● PANIC MODE READY</span>
+                    </span>
+                    <span class="gtd-mono">QS TILE</span>
+                </div>
             </div>
         </div>
     </section>
 
+    <!-- FEATURES -->
     <section class="gtd-section">
         <div class="gtd-container">
             <div class="gtd-section-label">
-                <span class="lang-tr">TEMEL ÖZELLİKLER</span>
-                <span class="lang-en">CORE FEATURES</span>
+                <span class="lang-tr">ÖZELLİKLER</span>
+                <span class="lang-en">FEATURES</span>
             </div>
             <h2 class="gtd-section-title">
-                <span class="lang-tr">Sade arayüz, ciddi koruma katmanları.</span>
-                <span class="lang-en">Minimal interface, real guardrails.</span>
+                <span class="lang-tr">Tek uygulamada tam disiplin altyapısı</span>
+                <span class="lang-en">A complete discipline toolkit in one app</span>
             </h2>
 
-            <div class="gtd-grid">
-                <article class="gtd-card gtd-card-highlight">
-                    <div class="gtd-card-icon">01</div>
+            <div class="gtd-feature-grid">
+                <div class="gtd-card gtd-card-hover gtd-feature-card">
+                    <div class="gtd-feature-icon">01</div>
                     <h3>
-                        <span class="lang-tr">Çoklu Alışkanlık &amp; Temiz Süre Sayacı</span>
-                        <span class="lang-en">Multi-Habit Clean Streak Counters</span>
+                        <span class="lang-tr">Çoklu Alışkanlık Sayaçları</span>
+                        <span class="lang-en">Multi-Habit Counters</span>
                     </h3>
                     <p>
-                        <span class="lang-tr">Aynı anda birden fazla alışkanlığı takip et. Canlı süre sayacı, en iyi seri, günlük takvim işaretlemesi, tasarruf edilen para/zaman ve en riskli saat analizi.</span>
-                        <span class="lang-en">Track multiple habits at once with live timers, best streaks, daily calendar logs, saved money/time stats, and high-risk hour detection.</span>
+                        <span class="lang-tr">Aynı anda birden fazla alışkanlığı takip et; temiz gün takvimi, para/zaman tasarrufu ve en riskli saat analiziyle gidişatı gör.</span>
+                        <span class="lang-en">Track multiple habits simultaneously with clean-day calendars, money/time saved estimates, and high-risk hour analytics.</span>
                     </p>
-                </article>
+                </div>
 
-                <article class="gtd-card">
-                    <div class="gtd-card-icon danger">!</div>
+                <div class="gtd-card gtd-card-hover gtd-feature-card">
+                    <div class="gtd-feature-icon">02</div>
                     <h3>
-                        <span class="lang-tr">Kriz Modu &amp; Hızlı Ayarlar Kutucuğu</span>
-                        <span class="lang-en">Panic Mode &amp; Quick Settings Tile</span>
+                        <span class="lang-tr">Görev Zinciri &amp; Isı Haritası</span>
+                        <span class="lang-en">Task Streaks &amp; Heatmap</span>
                     </h3>
                     <p>
-                        <span class="lang-tr">Zor anlarda tek dokunuşla (üst bildirim panelinden bile) nefes rehberi, kişisel bırakma sebeplerin ve özelleştirilebilir acil eylem listesi açılır.</span>
-                        <span class="lang-en">Launch a guided breathing reset, your personal reasons, and custom emergency steps with one tap — even from Android Quick Settings.</span>
+                        <span class="lang-tr">Günlük görevlerini kategorile, 5 haftalık ısı haritasında yoğunluğunu izle ve haftalık 0–100 disiplin skorunu yükselt.</span>
+                        <span class="lang-en">Organize daily tasks by category, visualize momentum on a 5-week heatmap, and grow your weekly 0–100 discipline score.</span>
                     </p>
-                </article>
+                </div>
 
-                <article class="gtd-card">
-                    <div class="gtd-card-icon">02</div>
+                <div class="gtd-card gtd-card-hover gtd-feature-card">
+                    <div class="gtd-feature-icon">03</div>
                     <h3>
-                        <span class="lang-tr">Yerel VPN Site Engelleyici</span>
-                        <span class="lang-en">On-Device VPN Site Blocker</span>
+                        <span class="lang-tr">Kriz Modu &amp; Hızlı Kutucuk</span>
+                        <span class="lang-en">Panic Mode &amp; Quick Tile</span>
                     </h3>
                     <p>
-                        <span class="lang-tr">Trafiği hiçbir uzak sunucuya göndermeden yalnızca cihaz içi DNS sorgularını filtreler. Hazır engelleme paketleri ve özel alan adı listesi destekler.</span>
-                        <span class="lang-en">Filters blocked domain DNS queries strictly on-device without routing traffic to any external server. Supports preset packs and custom domains.</span>
+                        <span class="lang-tr">Zorlandığın anda üst bildirim panelinden tek dokunuşla nefes rehberi, bırakma sebeplerin ve özel kriz adımlarını aç.</span>
+                        <span class="lang-en">Launch breathing exercises, your personal reasons, and custom panic steps in one tap from Android Quick Settings.</span>
                     </p>
-                </article>
+                </div>
 
-                <article class="gtd-card">
-                    <div class="gtd-card-icon">03</div>
+                <div class="gtd-card gtd-card-hover gtd-feature-card">
+                    <div class="gtd-feature-icon">04</div>
                     <h3>
                         <span class="lang-tr">Katı Mod &amp; Planlı Kilit</span>
-                        <span class="lang-en">Strict Mode &amp; Scheduled Lock</span>
+                        <span class="lang-en">Strict Mode &amp; Schedules</span>
                     </h3>
                     <p>
-                        <span class="lang-tr">Seçili uygulamaları engeller, soğuma süresi bitmeden veya planlı saat aralığı dolmadan korumanın kapatılmasını ve uygulamanın kaldırılmasını zorlaştırır.</span>
-                        <span class="lang-en">Blocks selected apps and prevents bypassing protection or uninstalling early during manual cooldowns or recurring scheduled lock windows.</span>
+                        <span class="lang-tr">Erişilebilirlik ve Cihaz Yöneticisi ile seçtiğin uygulamaları kilitle, ders/uyku saatlerine otomatik kilit tanımla ve soğuma süresi koy.</span>
+                        <span class="lang-en">Block distracting apps via Accessibility &amp; Device Admin, set automated study/sleep schedules, and enforce unlock cooldowns.</span>
                     </p>
-                </article>
+                </div>
 
-                <article class="gtd-card">
-                    <div class="gtd-card-icon">04</div>
+                <div class="gtd-card gtd-card-hover gtd-feature-card">
+                    <div class="gtd-feature-icon">05</div>
                     <h3>
-                        <span class="lang-tr">Görev Zinciri, Isı Haritası &amp; Odak</span>
-                        <span class="lang-en">Task Chains, Heatmap &amp; Focus Timer</span>
+                        <span class="lang-tr">Yerel VPN Site Engelleyici</span>
+                        <span class="lang-en">Local VPN Site Blocker</span>
                     </h3>
                     <p>
-                        <span class="lang-tr">Günlük görevlerini kategorize et, aylık ısı haritasında düzenini gör, haftalık 0–100 disiplin skorunu takip et ve ekran kilitlense de şaşmayan odak sayacı kullan.</span>
-                        <span class="lang-en">Organize daily tasks, visualize consistency on a monthly heatmap, track your 0–100 weekly discipline score, and run a wall-clock focus timer.</span>
+                        <span class="lang-tr">Trafiğini dış sunucuya göndermeden cihaz içi DNS filtresiyle özel domain listeni ve hazır paketleri anında engelle.</span>
+                        <span class="lang-en">Block custom domains and preset packs locally via on-device DNS filtering without routing traffic to any remote server.</span>
                     </p>
-                </article>
+                </div>
 
-                <article class="gtd-card">
-                    <div class="gtd-card-icon">05</div>
+                <div class="gtd-card gtd-card-hover gtd-feature-card">
+                    <div class="gtd-feature-icon">06</div>
                     <h3>
-                        <span class="lang-tr">Gizlilik, PIN &amp; .json Dosya Yedeği</span>
-                        <span class="lang-en">Privacy, PIN &amp; .json File Backup</span>
+                        <span class="lang-tr">PIN, Gizli Mod &amp; .json Yedek</span>
+                        <span class="lang-en">PIN, Discreet Mode &amp; .json</span>
                     </h3>
                     <p>
-                        <span class="lang-tr">4 haneli uygulama PIN kilidi, Gizli Görünüm ve tek dokunuşla telefona .json yedek dosyası kaydetme / geri yükleme. Tüm veriler yalnızca sende kalır.</span>
-                        <span class="lang-en">4-digit app PIN lock, Discreet Mode, and one-tap .json file export/restore. Your data stays 100% under your control.</span>
+                        <span class="lang-tr">4 haneli PIN ve Gizli Görünüm ile gizliliğini koru; tüm verilerini tek tıkla .json dosyası olarak kaydet veya geri yükle.</span>
+                        <span class="lang-en">Protect privacy with a 4-digit PIN and Discreet Mode; export or restore all your data anytime as a portable .json file.</span>
                     </p>
-                </article>
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="gtd-section">
+    <!-- INSTALL STEPS -->
+    <section class="gtd-section" id="install">
         <div class="gtd-container">
             <div class="gtd-card">
                 <div class="gtd-section-label">
-                    <span class="lang-tr">KURULUM NOTU</span>
-                    <span class="lang-en">INSTALL GUIDE</span>
+                    <span class="lang-tr">KURULUM</span>
+                    <span class="lang-en">INSTALLATION</span>
                 </div>
                 <h2 class="gtd-section-title" style="margin-bottom: 18px;">
-                    <span class="lang-tr">APK nasıl kurulur?</span>
-                    <span class="lang-en">How to install the APK</span>
+                    <span class="lang-tr">Android’e 3 adımda kur</span>
+                    <span class="lang-en">Install on Android in 3 steps</span>
                 </h2>
+
                 <div class="gtd-steps">
-                    <div class="gtd-step">
-                        <div class="gtd-step-num">STEP 01</div>
-                        <p>
-                            <span class="lang-tr">Yukarıdaki butondan <code>gtd-latest.apk</code> dosyasını Android cihazına indir.</span>
-                            <span class="lang-en">Download <code>gtd-latest.apk</code> to your Android device using the button above.</span>
+                    <div>
+                        <div class="gtd-step-num">01 / APK</div>
+                        <p style="font-size: 0.92rem; color: var(--gtd-text-secondary);">
+                            <span class="lang-tr">Yukarıdaki <strong>APK İndir</strong> butonuna dokunarak <code>gtd-latest.apk</code> dosyasını telefonuna indir.</span>
+                            <span class="lang-en">Tap <strong>Download APK</strong> above to download <code>gtd-latest.apk</code> onto your Android device.</span>
                         </p>
                     </div>
-                    <div class="gtd-step">
-                        <div class="gtd-step-num">STEP 02</div>
-                        <p>
-                            <span class="lang-tr">Dosyayı aç ve gerekirse tarayıcın için "Bilinmeyen kaynaklardan uygulama yükle" iznini onayla.</span>
-                            <span class="lang-en">Open the file and allow "Install unknown apps" for your browser if prompted.</span>
+                    <div>
+                        <div class="gtd-step-num">02 / <span class="lang-tr">İZİN</span><span class="lang-en">ALLOW</span></div>
+                        <p style="font-size: 0.92rem; color: var(--gtd-text-secondary);">
+                            <span class="lang-tr">Dosyayı aç. Android sorarsa tarayıcın için <strong>Bilinmeyen uygulamalara izin ver</strong> seçeneğini onayla.</span>
+                            <span class="lang-en">Open the downloaded file. If prompted, allow installing unknown apps for your browser or file manager.</span>
                         </p>
                     </div>
-                    <div class="gtd-step">
-                        <div class="gtd-step-num">STEP 03</div>
-                        <p>
-                            <span class="lang-tr">Güncellemelerde eski uygulamayı silmeden üstüne kurabilirsin; verilerin korunur.</span>
-                            <span class="lang-en">For future updates, install directly over the existing app to keep all local data.</span>
+                    <div>
+                        <div class="gtd-step-num">03 / <span class="lang-tr">BAŞLA</span><span class="lang-en">START</span></div>
+                        <p style="font-size: 0.92rem; color: var(--gtd-text-secondary);">
+                            <span class="lang-tr">Uygulamayı açıp ilk sayacını kur. Hesap oluşturma veya internet bağlantısı gerekmez.</span>
+                            <span class="lang-en">Launch the app and set up your first counter. No account creation or internet connection required.</span>
                         </p>
                     </div>
                 </div>
