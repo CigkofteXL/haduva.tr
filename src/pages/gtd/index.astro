@@ -1,6 +1,7 @@
 ---
 import GtdLayout from '../../layouts/GtdLayout.astro';
 
+// Direct APK & release links from public get-the-discipline repository
 const repoUrl = ['https:/', 'github.com', 'CigkofteXL', 'get-the-discipline'].join('/');
 const apkDownloadUrl = `${repoUrl}/releases/latest/download/gtd-latest.apk`;
 const releasesUrl = `${repoUrl}/releases`;
@@ -33,7 +34,7 @@ const releasesUrl = `${repoUrl}/releases`;
             </p>
 
             <div class="gtd-actions" id="indir">
-                <a href={apkDownloadUrl} rel="noopener noreferrer" class="gtd-btn gtd-btn-primary">
+                <a href={apkDownloadUrl} class="gtd-btn gtd-btn-primary">
                     <span class="lang-tr">⬇ Android APK İndir (v1.5.1)</span>
                     <span class="lang-en">⬇ Download Android APK (v1.5.1)</span>
                 </a>
