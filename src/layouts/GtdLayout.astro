@@ -11,9 +11,10 @@ const {
 
 const pathname = Astro.url.pathname;
 const isPrivacy = pathname.includes('/privacy');
-const canonicalUrl = new URL(pathname, Astro.site ?? SITE.url).toString();
+const baseUrl = Astro.site ?? SITE.url;
+const canonicalUrl = new URL(pathname, baseUrl).toString();
 const resolvedOgPath = ogImage ?? gtdIcon.src;
-const ogImageUrl = new URL(resolvedOgPath, Astro.site ?? SITE.url).toString();
+const ogImageUrl = new URL(resolvedOgPath, baseUrl).toString();
 const ogImageType = resolvedOgPath.endsWith('.png')
     ? 'image/png'
     : (resolvedOgPath.endsWith('.jpg') || resolvedOgPath.endsWith('.jpeg'))
@@ -26,6 +27,48 @@ const fontCssUrl = [
     'fonts.googleapis.com',
     'css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap',
 ].join('/');
+
+const schemaContext = ['https:/', 'schema.org'].join('/');
+const gtdStructuredData = isPrivacy
+    ? {
+        '@context': schemaContext,
+        '@type': 'WebPage',
+        name: title,
+        description,
+        url: canonicalUrl,
+        inLanguage: ['tr-TR', 'en-US'],
+        publisher: {
+            '@type': 'Organization',
+            name: SITE.name,
+            url: SITE.url,
+        },
+    }
+    : {
+        '@context': schemaContext,
+        '@type': 'SoftwareApplication',
+        name: SITE.gtd.name,
+        alternateName: SITE.gtd.shortName,
+        applicationCategory: 'LifestyleApplication',
+        operatingSystem: 'Android',
+        softwareVersion: SITE.gtd.version,
+        identifier: SITE.gtd.packageId,
+        description,
+        url: canonicalUrl,
+        downloadUrl: SITE.gtd.apkDownloadUrl,
+        image: ogImageUrl,
+        inLanguage: ['tr', 'en'],
+        isAccessibleForFree: true,
+        offers: {
+            '@type': 'Offer',
+            price: '0',
+            priceCurrency: 'USD',
+        },
+        author: {
+            '@type': 'Organization',
+            name: SITE.name,
+            url: SITE.url,
+        },
+    };
 ---
 
 <!DOCTYPE html>
@@ -54,6 +97,8 @@ const fontCssUrl = [
     <meta name="twitter:title" content={title}>
     <meta name="twitter:description" content={description}>
     <meta name="twitter:image" content={ogImageUrl}>
+
+    <script type="application/ld+json" set:html={JSON.stringify(gtdStructuredData)} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
