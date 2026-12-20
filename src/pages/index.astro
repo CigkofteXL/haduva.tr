@@ -4,21 +4,21 @@ import Layout from '../layouts/Layout.astro';
 
 <Layout title="Haduva | Dijital Ekosistem & Teknoloji">
     <header class="hero" id="home">
-        <div class="glow-sphere cyan float-slow"></div>
-        <div class="glow-sphere pink float-slower"></div>
+        <div class="glow-sphere cyan"></div>
+        <div class="glow-sphere pink"></div>
 
         <div class="container hero-content">
             <div class="hero-text reveal">
                 <div class="badge pulse-border">
                     <i data-lucide="terminal"></i>
-                    <span>Haduva Teknoloji & Otomasyon</span>
+                    <span>Haduva Teknoloji &amp; Otomasyon</span>
                 </div>
                 <h1 class="hero-title">
-                    Fikirleri Güçlü Sistemlere<br>
+                    Fikirleri Güçlü Sistemlere<br />
                     <span class="text-gradient animated-gradient">Dönüştürüyoruz.</span>
                 </h1>
                 <p class="hero-desc">
-                    Haduva; web platformlarını, mobil uygulamaları ve otomasyon yazılımlarını tek bir şemsiye altında geliştiren bağımsız teknoloji ekosistemidir.
+                    Haduva; çevrimdışı öncelikli mobil uygulamaları, modern web platformlarını ve açık kaynaklı yazılım araçlarını tek bir çatı altında geliştiren bağımsız teknoloji ekosistemidir.
                 </p>
                 <div class="hero-actions">
                     <a href="/gtd" class="btn btn-primary hover-scale">
@@ -41,90 +41,101 @@ import Layout from '../layouts/Layout.astro';
                     <span class="terminal-title">haduva.core — ecosystem status</span>
                 </div>
                 <div class="terminal-body font-mono" id="terminal-lines">
-                    <p class="terminal-line text-comment">// Haduva Core Ecosystem Initialized (2026)...</p>
-                    <p class="terminal-line"><span class="text-cyan">[MOBILE]</span> Get The Discipline (com.haduva.gtd) v1.5.1 aktif.</p>
-                    <p class="terminal-line"><span class="text-green">[API]</span> C# .NET Web API & modüler servis mimarisi kararlı.</p>
-                    <p class="terminal-line"><span class="text-pink">[WEB]</span> Varietyshop & Astro vitrin servisleri yayında<span class="blink">...</span></p>
-                    <p class="terminal-line text-comment mt-2">// Hedef: Hızlı, bağımsız ve tamamen kontrollü yazılım ürünleri.</p>
+                    <p class="terminal-line text-comment">// Haduva Core Ecosystem Initialized...</p>
+                    <p class="terminal-line"><span class="text-green">[LIVE]</span> Get The Discipline (Android · v1.5.1+11 · offline-first)</p>
+                    <p class="terminal-line"><span class="text-cyan">[WEB]</span> VarietyShop · ASP.NET Core &amp; React platformu</p>
+                    <p class="terminal-line"><span class="text-yellow">[STACK]</span> C# .NET · Flutter · TypeScript · Docker · Linux</p>
+                    <p class="terminal-line text-comment mt-2">// Hedef: Hızlı, bağımsız ve gerçek sorun çözen yazılımlar<span class="blink">_</span></p>
                 </div>
             </div>
         </div>
     </header>
 
-    <section class="features" style="padding: 100px 0; background: rgba(16, 185, 129, 0.02);">
-        <div class="container text-center reveal">
-            <h2 class="section-title" style="margin-bottom: 20px;">Neden Haduva?</h2>
-            <p class="text-muted" style="max-width: 900px; margin: 0 auto 60px auto; font-size: 1.1rem; color: var(--text-muted);">
-                Fikirleri bekletmiyor; modern araçlarla hızla geliştirip kendi ekosistemimizin bir parçası haline getiriyoruz.
-            </p>
+    <!-- One Cikan Urun: Get The Discipline -->
+    <section style="padding: 40px 0 90px 0;">
+        <div class="container">
+            <div class="glass-panel reveal" style="padding: 42px 36px; border-color: rgba(251, 191, 36, 0.3); background: linear-gradient(135deg, rgba(16, 185, 129, 0.06) 0%, rgba(251, 191, 36, 0.06) 100%);">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 36px; align-items: center;">
+                    <div>
+                        <div style="display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 999px; background: rgba(251, 191, 36, 0.12); border: 1px solid rgba(251, 191, 36, 0.35); color: #fbbf24; font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: 1px; margin-bottom: 16px;">
+                            ÖNE ÇIKAN MOBİL UYGULAMA · v1.5.1+11
+                        </div>
+                        <h2 style="font-size: 2.1rem; font-weight: 700; margin-bottom: 14px; color: #f0fdf4;">
+                            Get The Discipline (GTD)
+                        </h2>
+                        <p style="color: var(--text-muted); line-height: 1.75; margin-bottom: 24px;">
+                            Alışkanlık takibi, günlük görev zinciri, odak zamanlayıcı, Kriz Modu, Katı Mod ve yerel VPN site engelleyiciyi tek uygulamada birleştiren; %100 cihaz içi, reklamsız ve TR/EN destekli Android disiplin aracı.
+                        </p>
+                        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                            <a href="/gtd" class="btn btn-primary" style="padding: 13px 24px; font-size: 12.5px;">
+                                Uygulama Sayfası &amp; APK
+                                <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>
+                            </a>
+                            <a href="/gtd/privacy" class="primary-outline" style="display: inline-flex; align-items: center;">
+                                Gizlilik Politikası
+                            </a>
+                        </div>
+                    </div>
 
-            <div class="feature-grid" style="border-top: none; padding-top: 0;">
-                <div class="feature-item glass-panel reveal magnetic-card" style="padding: 40px 20px; transition-delay: 100ms;">
-                    <div class="icon-wrapper">
-                        <i data-lucide="zap" class="text-cyan" style="width: 40px; height: 40px;"></i>
+                    <div style="display: flex; flex-direction: column; gap: 12px;">
+                        <div style="display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 16px; background: rgba(3, 8, 6, 0.72); border: 1px solid var(--border-glass);">
+                            <img src="/assets/gtd-icon.svg" alt="GTD Icon" style="width: 48px; height: 48px; border-radius: 12px;" />
+                            <div>
+                                <div style="font-weight: 700; color: #f0fdf4;">com.haduva.gtd</div>
+                                <div class="font-mono" style="font-size: 12px; color: var(--accent-gold);">Offline-First · Reklamsız · TR / EN</div>
+                            </div>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                            <div style="padding: 14px 16px; border-radius: 14px; background: rgba(3, 8, 6, 0.72); border: 1px solid var(--border-glass);">
+                                <div class="font-mono" style="font-size: 12px; color: var(--accent-mint); font-weight: 700;">KATI MOD</div>
+                                <div style="font-size: 12.5px; color: var(--text-muted); margin-top: 4px;">Planlı kilit + uygulama &amp; site engeli</div>
+                            </div>
+                            <div style="padding: 14px 16px; border-radius: 14px; background: rgba(3, 8, 6, 0.72); border: 1px solid var(--border-glass);">
+                                <div class="font-mono" style="font-size: 12px; color: var(--accent-mint); font-weight: 700;">JSON YEDEK</div>
+                                <div style="font-size: 12.5px; color: var(--text-muted); margin-top: 4px;">Doğrudan .json dışa aktar &amp; yükle</div>
+                            </div>
+                        </div>
                     </div>
-                    <h5 style="font-size: 1.25rem; margin-top: 20px;">Maksimum Hız</h5>
-                    <p>Fikir aşamasından çalışan ürüne en kısa yoldan geçiyor, gereksiz süreçlerle vakit kaybetmiyoruz.</p>
-                </div>
-                <div class="feature-item glass-panel reveal magnetic-card" style="padding: 40px 20px; transition-delay: 200ms;">
-                    <div class="icon-wrapper">
-                        <i data-lucide="shield" class="text-pink" style="width: 40px; height: 40px;"></i>
-                    </div>
-                    <h5 style="font-size: 1.25rem; margin-top: 20px;">Güvenli Altyapı</h5>
-                    <p>Web'den mobile tüm projelerimizde gizliliği merkeze alan, kararlı ve kendi kontrolümüzde sistemler kuruyoruz.</p>
-                </div>
-                <div class="feature-item glass-panel reveal magnetic-card" style="padding: 40px 20px; transition-delay: 300ms;">
-                    <div class="icon-wrapper">
-                        <i data-lucide="code" class="text-yellow" style="width: 40px; height: 40px;"></i>
-                    </div>
-                    <h5 style="font-size: 1.25rem; margin-top: 20px;">Ölçeklenebilir Yapı</h5>
-                    <p>Küçük bir araçtan tam teşekküllü ürünlere kadar temiz, modüler ve bakımı kolay mimariler inşa ediyoruz.</p>
-                </div>
-                <div class="feature-item glass-panel reveal magnetic-card" style="padding: 40px 20px; transition-delay: 400ms;">
-                    <div class="icon-wrapper">
-                        <i data-lucide="layers" class="text-green" style="width: 40px; height: 40px;"></i>
-                    </div>
-                    <h5 style="font-size: 1.25rem; margin-top: 20px;">Güçlü Ekosistem</h5>
-                    <p>Mobil uygulamaları, web platformlarını ve otomasyon araçlarını Haduva çatısı altında düzenli şekilde büyütüyoruz.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section style="padding: 120px 0;">
-        <div class="container">
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 60px; align-items: center;">
-                <div class="reveal">
-                    <p class="section-subtitle">ÖNE ÇIKAN MOBİL UYGULAMA</p>
-                    <h2 class="section-title" style="margin-bottom: 20px; font-size: 2.5rem; line-height: 1.2;">
-                        Get The Discipline<br>
-                        <span class="text-cyan">Çevrimdışı Disiplin Aracı</span>
-                    </h2>
-                    <p style="font-size: 1.05rem; color: var(--text-muted); margin-bottom: 20px; line-height: 1.8;">
-                        Alışkanlık takibi, çoklu temiz süre sayacı, odaklanma zamanlayıcısı, yerel VPN site engelleyici ve Katı Mod koruması — tamamen cihaz içinde, reklamsız ve hesapsız.
-                    </p>
-                    <p style="font-size: 1.05rem; color: var(--text-muted); margin-bottom: 30px; line-height: 1.8;">
-                        Android APK sürümünü doğrudan indirebilir veya detaylı gizlilik politikasını inceleyebilirsiniz.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="/gtd" class="btn btn-primary hover-scale">
-                            GTD Sayfasına Git <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>
-                        </a>
-                        <a href="/gtd/privacy" class="btn primary-outline hover-scale">
-                            Gizlilik Politikası
-                        </a>
-                    </div>
-                </div>
+    <section class="features" style="padding: 90px 0; background: rgba(16, 185, 129, 0.02);">
+        <div class="container text-center reveal">
+            <h2 class="section-title" style="margin-bottom: 20px;">Neden Haduva?</h2>
+            <p class="text-muted" style="max-width: 820px; margin: 0 auto 56px auto; font-size: 1.08rem; color: var(--text-muted);">
+                Fikirleri bekletmiyor; modern açık kaynak araçlarla hızla geliştirip kendi ekosistemimizin bir parçası haline getiriyoruz.
+            </p>
 
-                <div class="glass-panel reveal hologram-container" style="position: relative; height: 100%; min-height: 360px; overflow: hidden; border-radius: 30px; display: flex; align-items: center; justify-content: center; transition-delay: 200ms;">
-                    <div class="scanner-line"></div>
-                    <div style="position: absolute; width: 300px; height: 300px; background: var(--accent-emerald); filter: blur(100px); opacity: 0.18; top: -50px; right: -50px;"></div>
-                    <div style="position: absolute; width: 250px; height: 250px; background: var(--accent-mint); filter: blur(90px); opacity: 0.15; bottom: -50px; left: -50px;"></div>
-                    <div style="text-align: center; position: relative; z-index: 10; padding: 24px;">
-                        <img src="/assets/haduva-logo.svg" alt="Haduva Core" style="width: 96px; height: 96px; margin-bottom: 20px; border-radius: 22px; filter: drop-shadow(0 0 20px rgba(16, 185, 129, 0.5));">
-                        <p class="font-mono text-cyan" style="font-size: 13px; letter-spacing: 3px; font-weight: 700;">HADUVA_CORE_ENGINE</p>
-                        <p class="font-mono" style="font-size: 11px; color: var(--text-muted); margin-top: 8px;">Web · Android · .NET · Automation</p>
+            <div class="feature-grid" style="border-top: none; padding-top: 0;">
+                <div class="feature-item glass-panel reveal magnetic-card" style="padding: 36px 22px; transition-delay: 100ms;">
+                    <div class="icon-wrapper">
+                        <i data-lucide="zap" class="text-cyan" style="width: 38px; height: 38px;"></i>
                     </div>
+                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Maksimum Hız</h5>
+                    <p>Fikir aşamasından çalışan ürüne en kısa yoldan geçiyor, gereksiz süreçlerle vakit kaybetmiyoruz.</p>
+                </div>
+                <div class="feature-item glass-panel reveal magnetic-card" style="padding: 36px 22px; transition-delay: 200ms;">
+                    <div class="icon-wrapper">
+                        <i data-lucide="shield" class="text-pink" style="width: 38px; height: 38px;"></i>
+                    </div>
+                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Gizlilik &amp; Güvenlik</h5>
+                    <p>Özellikle kişisel araçlarda verinin cihazda kalmasını, gereksiz takip ve dışa bağımlılığın olmamasını önceliklendiriyoruz.</p>
+                </div>
+                <div class="feature-item glass-panel reveal magnetic-card" style="padding: 36px 22px; transition-delay: 300ms;">
+                    <div class="icon-wrapper">
+                        <i data-lucide="code" class="text-yellow" style="width: 38px; height: 38px;"></i>
+                    </div>
+                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Özel Mimari</h5>
+                    <p>Hazır şablonlar yerine kendi ihtiyacımıza ve büyüme planımıza uygun modüler backend ve istemci mimarileri kuruyoruz.</p>
+                </div>
+                <div class="feature-item glass-panel reveal magnetic-card" style="padding: 36px 22px; transition-delay: 400ms;">
+                    <div class="icon-wrapper">
+                        <i data-lucide="layers" class="text-green" style="width: 38px; height: 38px;"></i>
+                    </div>
+                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Bağımsız Ekosistem</h5>
+                    <p>Mobil uygulamalardan web platformlarına kadar tüm projeleri Haduva çatısı altında sürdürülebilir biçimde yönetiyoruz.</p>
                 </div>
             </div>
         </div>
@@ -134,44 +145,44 @@ import Layout from '../layouts/Layout.astro';
         <div class="container">
             <div class="section-header text-center reveal" style="margin-bottom: 60px;">
                 <h3 class="section-title">Odak ve Ar-Ge Alanlarımız</h3>
-                <p class="text-muted" style="margin-top: 20px; font-size: 1.1rem; color: var(--text-muted); max-width: 700px; margin-left: auto; margin-right: auto;">
-                    Haduva şemsiyesi altında dijital dünyada katma değer sağlamak amacıyla kendimizi üç ana disipline odaklıyoruz.
+                <p class="text-muted" style="margin-top: 16px; font-size: 1.08rem; color: var(--text-muted); max-width: 700px; margin-left: auto; margin-right: auto;">
+                    Haduva şemsiyesi altında gerçek problemlere çözüm üreten üç ana disipline odaklanıyoruz.
                 </p>
             </div>
 
             <div class="project-grid">
-                <div class="project-card glass-panel reveal interactive-card card-border-cyan" style="transition-delay: 100ms; padding: 40px 30px;">
-                    <h4 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 16px; color: #f0fdf4;">Web & Mobil Platformlar</h4>
+                <div class="project-card glass-panel reveal interactive-card card-border-yellow" style="transition-delay: 100ms;">
+                    <h4 style="font-size: 1.45rem; font-weight: 700; margin-bottom: 14px; color: #f0fdf4;">Mobil &amp; Kişisel Disiplin</h4>
                     <p style="color: var(--text-muted); line-height: 1.8;">
-                        Kullanıcıların doğrudan temas ettiği modern web platformlarını ve Flutter tabanlı Android uygulamalarını hız, sadelik ve gizlilik odaklı geliştiriyoruz.
+                        Flutter ve Android native entegrasyonlarıyla çevrimdışı çalışan, hızlı ve sade mobil araçlar geliştiriyoruz.
                     </p>
                 </div>
 
-                <div class="project-card glass-panel reveal interactive-card card-border-pink" style="transition-delay: 200ms; padding: 40px 30px;">
-                    <h4 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 16px; color: #f0fdf4;">Sistem & Süreç Otomasyonları</h4>
+                <div class="project-card glass-panel reveal interactive-card card-border-cyan" style="transition-delay: 200ms;">
+                    <h4 style="font-size: 1.45rem; font-weight: 700; margin-bottom: 14px; color: #f0fdf4;">Web &amp; Backend Mimarisi</h4>
                     <p style="color: var(--text-muted); line-height: 1.8;">
-                        Tekrarlayan manuel işleri ortadan kaldıran API servisleri, lisans/teslimat otomasyonları ve kesintisiz çalışan arka plan mimarileri kuruyoruz.
+                        ASP.NET Core, React, Astro ve Docker tabanlı; ölçeklenebilir API servisleri ve yüksek hızlı web arayüzleri inşa ediyoruz.
                     </p>
                 </div>
 
-                <div class="project-card glass-panel reveal interactive-card card-border-yellow" style="transition-delay: 300ms; padding: 40px 30px;">
-                    <h4 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 16px; color: #f0fdf4;">E-Ticaret & Dijital Markalar</h4>
+                <div class="project-card glass-panel reveal interactive-card card-border-pink" style="transition-delay: 300ms;">
+                    <h4 style="font-size: 1.45rem; font-weight: 700; margin-bottom: 14px; color: #f0fdf4;">Otomasyon &amp; Açık Kaynak</h4>
                     <p style="color: var(--text-muted); line-height: 1.8;">
-                        Varietyshop çatısı altında dijital ürün vitrini, yasal e-ticaret modülleri ve kendi geliştirdiğimiz ASP.NET Core tabanlı mağaza altyapısını geliştiriyoruz.
+                        Tekrarlayan manuel işleri ortadan kaldıran tarayıcı eklentileri, otomasyon düğümleri ve geliştirici araçları üretiyoruz.
                     </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="iletisim" style="padding: 120px 0; text-align: center; background: radial-gradient(circle at center, rgba(16, 185, 129, 0.1) 0%, transparent 70%);">
+    <section id="iletisim" style="padding: 110px 0; text-align: center; background: radial-gradient(circle at center, rgba(16, 185, 129, 0.1) 0%, transparent 70%);">
         <div class="container reveal">
-            <h2 style="font-size: 3rem; font-weight: 700; margin-bottom: 24px; color: #f0fdf4;">Bizimle İletişime Geçin</h2>
-            <p style="font-size: 1.2rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 40px auto; line-height: 1.6;">
+            <h2 style="font-size: 2.8rem; font-weight: 700; margin-bottom: 20px; color: #f0fdf4;">Bizimle İletişime Geçin</h2>
+            <p style="font-size: 1.15rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 36px auto; line-height: 1.6;">
                 Haduva projeleri, Get The Discipline geri bildirimleri veya iş birliği fırsatları için bize doğrudan ulaşabilirsiniz.
             </p>
-            <a href="mailto:iletisim@haduva.tr" class="btn btn-primary pulse-glow" style="padding: 20px 40px; font-size: 16px; font-weight: 800;">
-                İletişime Geç <i data-lucide="arrow-right" style="margin-left: 8px;"></i>
+            <a href="mailto:iletisim@haduva.tr" class="btn btn-primary pulse-glow" style="padding: 18px 36px; font-size: 15px; font-weight: 800;">
+                iletisim@haduva.tr <i data-lucide="arrow-right" style="margin-left: 8px;"></i>
             </a>
         </div>
     </section>
