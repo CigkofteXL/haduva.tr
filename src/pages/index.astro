@@ -1,8 +1,9 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { SITE } from '../data/site';
 ---
 
-<Layout title="Haduva | Dijital Ekosistem & Teknoloji">
+<Layout title="Haduva | Bağımsız Yazılım & Mobil Uygulamalar">
     <header class="hero" id="home">
         <div class="glow-sphere cyan"></div>
         <div class="glow-sphere pink"></div>
@@ -11,14 +12,14 @@ import Layout from '../layouts/Layout.astro';
             <div class="hero-text reveal">
                 <div class="badge pulse-border">
                     <i data-lucide="terminal"></i>
-                    <span>Haduva Teknoloji &amp; Otomasyon</span>
+                    <span>Haduva · Bağımsız Stüdyo</span>
                 </div>
                 <h1 class="hero-title">
-                    Fikirleri Güçlü Sistemlere<br />
-                    <span class="text-gradient animated-gradient">Dönüştürüyoruz.</span>
+                    Sade, Hızlı ve İşe Yarayan<br />
+                    <span class="text-gradient animated-gradient">Dijital Ürünler.</span>
                 </h1>
                 <p class="hero-desc">
-                    Haduva; çevrimdışı öncelikli mobil uygulamaları, modern web platformlarını ve açık kaynaklı yazılım araçlarını tek bir çatı altında geliştiren bağımsız teknoloji ekosistemidir.
+                    Haduva; çevrimdışı öncelikli Android uygulamaları, web projeleri ve açık kaynak yazılım araçlarını tek çatı altında toplayan bağımsız bir stüdyo.
                 </p>
                 <div class="hero-actions">
                     <a href="/gtd" class="btn btn-primary hover-scale">
@@ -26,7 +27,7 @@ import Layout from '../layouts/Layout.astro';
                         <i data-lucide="arrow-right"></i>
                     </a>
                     <a href="/projelerimiz" class="btn primary-outline hover-scale">
-                        Ekosistemi Keşfet
+                        Projeleri İncele
                     </a>
                 </div>
             </div>
@@ -38,14 +39,14 @@ import Layout from '../layouts/Layout.astro';
                         <span class="dot yellow hover-glow-yellow"></span>
                         <span class="dot green hover-glow-green"></span>
                     </div>
-                    <span class="terminal-title">haduva.core — ecosystem status</span>
+                    <span class="terminal-title">haduva — status</span>
                 </div>
                 <div class="terminal-body font-mono" id="terminal-lines">
-                    <p class="terminal-line text-comment">// Haduva Core Ecosystem Initialized...</p>
-                    <p class="terminal-line"><span class="text-green">[LIVE]</span> Get The Discipline (Android · v1.5.1+11 · offline-first)</p>
-                    <p class="terminal-line"><span class="text-cyan">[WEB]</span> VarietyShop · ASP.NET Core &amp; React platformu</p>
-                    <p class="terminal-line"><span class="text-yellow">[STACK]</span> C# .NET · Flutter · TypeScript · Docker · Linux</p>
-                    <p class="terminal-line text-comment mt-2">// Hedef: Hızlı, bağımsız ve gerçek sorun çözen yazılımlar<span class="blink">_</span></p>
+                    <p class="terminal-line text-comment">// Haduva Studio Initialized...</p>
+                    <p class="terminal-line"><span class="text-green">[LIVE]</span> Get The Discipline (Android · {SITE.gtd.fullVersionTag} · offline-first)</p>
+                    <p class="terminal-line"><span class="text-cyan">[DEV]</span> Be Real Muslim (BRM) · yeni mobil uygulama</p>
+                    <p class="terminal-line"><span class="text-yellow">[STACK]</span> C# .NET · Flutter · TypeScript · Astro · Linux</p>
+                    <p class="terminal-line text-comment mt-2">// Gereksiz şişkinlik yok, doğrudan çalışan ürün<span class="blink">_</span></p>
                 </div>
             </div>
         </div>
@@ -58,10 +59,10 @@ import Layout from '../layouts/Layout.astro';
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 36px; align-items: center;">
                     <div>
                         <div style="display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 999px; background: rgba(251, 191, 36, 0.12); border: 1px solid rgba(251, 191, 36, 0.35); color: #fbbf24; font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: 1px; margin-bottom: 16px;">
-                            ÖNE ÇIKAN MOBİL UYGULAMA · v1.5.1+11
+                            ÖNE ÇIKAN MOBİL UYGULAMA · {SITE.gtd.fullVersionTag}
                         </div>
                         <h2 style="font-size: 2.1rem; font-weight: 700; margin-bottom: 14px; color: #f0fdf4;">
-                            Get The Discipline (GTD)
+                            {SITE.gtd.name} ({SITE.gtd.shortName})
                         </h2>
                         <p style="color: var(--text-muted); line-height: 1.75; margin-bottom: 24px;">
                             Alışkanlık takibi, günlük görev zinciri, odak zamanlayıcı, Kriz Modu, Katı Mod ve yerel VPN site engelleyiciyi tek uygulamada birleştiren; %100 cihaz içi, reklamsız ve TR/EN destekli Android disiplin aracı.
@@ -81,7 +82,7 @@ import Layout from '../layouts/Layout.astro';
                         <div style="display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 16px; background: rgba(3, 8, 6, 0.72); border: 1px solid var(--border-glass);">
                             <img src="/assets/gtd-icon.svg" alt="GTD Icon" style="width: 48px; height: 48px; border-radius: 12px;" />
                             <div>
-                                <div style="font-weight: 700; color: #f0fdf4;">com.haduva.gtd</div>
+                                <div style="font-weight: 700; color: #f0fdf4;">{SITE.gtd.packageId}</div>
                                 <div class="font-mono" style="font-size: 12px; color: var(--accent-gold);">Offline-First · Reklamsız · TR / EN</div>
                             </div>
                         </div>
@@ -103,9 +104,9 @@ import Layout from '../layouts/Layout.astro';
 
     <section class="features" style="padding: 90px 0; background: rgba(16, 185, 129, 0.02);">
         <div class="container text-center reveal">
-            <h2 class="section-title" style="margin-bottom: 20px;">Neden Haduva?</h2>
+            <h2 class="section-title" style="margin-bottom: 20px;">Üretim Prensipleri</h2>
             <p class="text-muted" style="max-width: 820px; margin: 0 auto 56px auto; font-size: 1.08rem; color: var(--text-muted);">
-                Fikirleri bekletmiyor; modern açık kaynak araçlarla hızla geliştirip kendi ekosistemimizin bir parçası haline getiriyoruz.
+                Kendi gündelik ihtiyacından doğan, şişkinlikten uzak ve doğrudan çalışan yazılımlar.
             </p>
 
             <div class="feature-grid" style="border-top: none; padding-top: 0;">
@@ -113,29 +114,29 @@ import Layout from '../layouts/Layout.astro';
                     <div class="icon-wrapper">
                         <i data-lucide="zap" class="text-cyan" style="width: 38px; height: 38px;"></i>
                     </div>
-                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Maksimum Hız</h5>
-                    <p>Fikir aşamasından çalışan ürüne en kısa yoldan geçiyor, gereksiz süreçlerle vakit kaybetmiyoruz.</p>
+                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Hafif ve Hızlı</h5>
+                    <p>Gereksiz paketler ve karmaşık ekranlar yerine doğrudan işe odaklanan, gecikmesiz arayüzler.</p>
                 </div>
                 <div class="feature-item glass-panel reveal magnetic-card" style="padding: 36px 22px; transition-delay: 200ms;">
                     <div class="icon-wrapper">
                         <i data-lucide="shield" class="text-pink" style="width: 38px; height: 38px;"></i>
                     </div>
-                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Gizlilik &amp; Güvenlik</h5>
-                    <p>Özellikle kişisel araçlarda verinin cihazda kalmasını, gereksiz takip ve dışa bağımlılığın olmamasını önceliklendiriyoruz.</p>
+                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Önce Gizlilik</h5>
+                    <p>Kişisel araçlarda veri cihazda kalır; zorunlu hesap, reklam ağı ve izleme SDK'sı bulunmaz.</p>
                 </div>
                 <div class="feature-item glass-panel reveal magnetic-card" style="padding: 36px 22px; transition-delay: 300ms;">
                     <div class="icon-wrapper">
                         <i data-lucide="code" class="text-yellow" style="width: 38px; height: 38px;"></i>
                     </div>
-                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Özel Mimari</h5>
-                    <p>Hazır şablonlar yerine kendi ihtiyacımıza ve büyüme planımıza uygun modüler backend ve istemci mimarileri kuruyoruz.</p>
+                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Temiz Mimari</h5>
+                    <p>Hazır kalıplara yaslanmadan, ihtiyaca göre şekillenen modüler ve okunabilir kod tabanları.</p>
                 </div>
                 <div class="feature-item glass-panel reveal magnetic-card" style="padding: 36px 22px; transition-delay: 400ms;">
                     <div class="icon-wrapper">
                         <i data-lucide="layers" class="text-green" style="width: 38px; height: 38px;"></i>
                     </div>
-                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Bağımsız Ekosistem</h5>
-                    <p>Mobil uygulamalardan web platformlarına kadar tüm projeleri Haduva çatısı altında sürdürülebilir biçimde yönetiyoruz.</p>
+                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Bağımsız Yapı</h5>
+                    <p>Üçüncü parti platform kısıtlamalarına bağımlı olmadan, uçtan uca kendi kontrolümde geliştirme.</p>
                 </div>
             </div>
         </div>
@@ -144,31 +145,31 @@ import Layout from '../layouts/Layout.astro';
     <section class="projects" id="odak" style="padding: 100px 0; background: rgba(16, 185, 129, 0.015); border-top: 1px solid var(--border-glass);">
         <div class="container">
             <div class="section-header text-center reveal" style="margin-bottom: 60px;">
-                <h3 class="section-title">Odak ve Ar-Ge Alanlarımız</h3>
+                <h3 class="section-title">Çalışma Alanları</h3>
                 <p class="text-muted" style="margin-top: 16px; font-size: 1.08rem; color: var(--text-muted); max-width: 700px; margin-left: auto; margin-right: auto;">
-                    Haduva şemsiyesi altında gerçek problemlere çözüm üreten üç ana disipline odaklanıyoruz.
+                    Haduva altında geliştirilen projelerin toplandığı üç ana başlık.
                 </p>
             </div>
 
             <div class="project-grid">
                 <div class="project-card glass-panel reveal interactive-card card-border-yellow" style="transition-delay: 100ms;">
-                    <h4 style="font-size: 1.45rem; font-weight: 700; margin-bottom: 14px; color: #f0fdf4;">Mobil &amp; Kişisel Disiplin</h4>
+                    <h4 style="font-size: 1.45rem; font-weight: 700; margin-bottom: 14px; color: #f0fdf4;">Mobil Uygulamalar</h4>
                     <p style="color: var(--text-muted); line-height: 1.8;">
-                        Flutter ve Android native entegrasyonlarıyla çevrimdışı çalışan, hızlı ve sade mobil araçlar geliştiriyoruz.
+                        Flutter ve Android native entegrasyonlarıyla çevrimdışı çalışan, sade ve yüksek performanslı disiplin ve günlük yaşam araçları.
                     </p>
                 </div>
 
                 <div class="project-card glass-panel reveal interactive-card card-border-cyan" style="transition-delay: 200ms;">
-                    <h4 style="font-size: 1.45rem; font-weight: 700; margin-bottom: 14px; color: #f0fdf4;">Web &amp; Backend Mimarisi</h4>
+                    <h4 style="font-size: 1.45rem; font-weight: 700; margin-bottom: 14px; color: #f0fdf4;">Web &amp; Backend</h4>
                     <p style="color: var(--text-muted); line-height: 1.8;">
-                        ASP.NET Core, React, Astro ve Docker tabanlı; ölçeklenebilir API servisleri ve yüksek hızlı web arayüzleri inşa ediyoruz.
+                        ASP.NET Core, Astro, React ve Docker ile kurulan hızlı statik siteler, özel API servisleri ve hafif web arayüzleri.
                     </p>
                 </div>
 
                 <div class="project-card glass-panel reveal interactive-card card-border-pink" style="transition-delay: 300ms;">
                     <h4 style="font-size: 1.45rem; font-weight: 700; margin-bottom: 14px; color: #f0fdf4;">Otomasyon &amp; Açık Kaynak</h4>
                     <p style="color: var(--text-muted); line-height: 1.8;">
-                        Tekrarlayan manuel işleri ortadan kaldıran tarayıcı eklentileri, otomasyon düğümleri ve geliştirici araçları üretiyoruz.
+                        Tekrarlayan işleri kısaltan tarayıcı uzantıları, Linux tabanlı araçlar ve GitHub üzerinde paylaşılan açık kaynak projeler.
                     </p>
                 </div>
             </div>
@@ -177,12 +178,12 @@ import Layout from '../layouts/Layout.astro';
 
     <section id="iletisim" style="padding: 110px 0; text-align: center; background: radial-gradient(circle at center, rgba(16, 185, 129, 0.1) 0%, transparent 70%);">
         <div class="container reveal">
-            <h2 style="font-size: 2.8rem; font-weight: 700; margin-bottom: 20px; color: #f0fdf4;">Bizimle İletişime Geçin</h2>
+            <h2 style="font-size: 2.8rem; font-weight: 700; margin-bottom: 20px; color: #f0fdf4;">İletişim</h2>
             <p style="font-size: 1.15rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 36px auto; line-height: 1.6;">
-                Haduva projeleri, Get The Discipline geri bildirimleri veya iş birliği fırsatları için bize doğrudan ulaşabilirsiniz.
+                Get The Discipline geri bildirimleri, hata raporları veya proje fikirleri için doğrudan e-posta gönderebilirsin.
             </p>
-            <a href="mailto:iletisim@haduva.tr" class="btn btn-primary pulse-glow" style="padding: 18px 36px; font-size: 15px; font-weight: 800;">
-                iletisim@haduva.tr <i data-lucide="arrow-right" style="margin-left: 8px;"></i>
+            <a href={`mailto:${SITE.contactEmail}`} class="btn btn-primary pulse-glow" style="padding: 18px 36px; font-size: 15px; font-weight: 800;">
+                {SITE.contactEmail} <i data-lucide="arrow-right" style="margin-left: 8px;"></i>
             </a>
         </div>
     </section>
