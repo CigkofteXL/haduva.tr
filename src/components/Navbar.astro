@@ -20,5 +20,61 @@ const pathname = Astro.url.pathname;
             <a href="/projelerimiz" class={`nav-item ${pathname.includes('/projelerimiz') ? 'active' : ''}`}>Projeler</a>
             <a href="/gtd" class="amber-outline">Get The Discipline</a>
         </div>
+
+        <button
+            type="button"
+            class="nav-toggle"
+            id="navToggle"
+            aria-label="Menüyü aç veya kapat"
+            aria-expanded="false"
+            aria-controls="mobileNavMenu"
+        >
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+        </button>
+    </div>
+
+    <div class="mobile-nav-menu glass-panel" id="mobileNavMenu" aria-hidden="true">
+        <a href="/" class={`mobile-nav-item ${pathname === '/' ? 'active' : ''}`}>Ana Sayfa</a>
+        <a href="/hakkimizda" class={`mobile-nav-item ${pathname.includes('/hakkimizda') ? 'active' : ''}`}>Hakkında</a>
+        <a href="/projelerimiz" class={`mobile-nav-item ${pathname.includes('/projelerimiz') ? 'active' : ''}`}>Projeler</a>
+        <a href="/gtd" class="mobile-nav-cta amber-outline">Get The Discipline</a>
     </div>
 </nav>
+
+<script is:inline>
+    (function () {
+        const toggle = document.getElementById('navToggle');
+        const menu = document.getElementById('mobileNavMenu');
+        if (!toggle || !menu) return;
+
+        function setOpen(open) {
+            toggle.setAttribute('aria-expanded', String(open));
+            toggle.classList.toggle('is-open', open);
+            menu.classList.toggle('is-open', open);
+            menu.setAttribute('aria-hidden', String(!open));
+        }
+
+        toggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            setOpen(!menu.classList.contains('is-open'));
+        });
+
+        menu.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => setOpen(false));
+        });
+
+        document.addEventListener('click', (e) => {
+            if (menu.classList.contains('is-open') && !menu.contains(e.target) && !toggle.contains(e.target)) {
+                setOpen(false);
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && menu.classList.contains('is-open')) {
+                setOpen(false);
+            }
+        });
+    })();
+</script>
