@@ -11,11 +11,11 @@ const {
     ogImage,
 } = Astro.props;
 
-const baseUrl = Astro.site ?? SITE.url;
-const canonicalUrl = new URL(Astro.url.pathname, baseUrl).toString();
+const baseUrl = (Astro.site?.toString() ?? SITE.url).replace(/\/$/, '');
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? SITE.url).toString();
 const resolvedOgPath = ogImage ?? haduvaBanner.src;
-const ogImageUrl = new URL(resolvedOgPath, baseUrl).toString();
-const logoUrl = new URL(SITE.logo, baseUrl).toString();
+const ogImageUrl = new URL(resolvedOgPath, Astro.site ?? SITE.url).toString();
+const logoUrl = new URL(SITE.logo, Astro.site ?? SITE.url).toString();
 const ogImageType = resolvedOgPath.endsWith('.png')
     ? 'image/png'
     : (resolvedOgPath.endsWith('.jpg') || resolvedOgPath.endsWith('.jpeg'))
@@ -25,34 +25,32 @@ const ogImageWidth = ogImage ? undefined : String(haduvaBanner.width);
 const ogImageHeight = ogImage ? undefined : String(haduvaBanner.height);
 
 const schemaContext = ['https:/', 'schema.org'].join('/');
-const structuredData = {
+const jsonLd = {
     '@context': schemaContext,
     '@graph': [
         {
             '@type': 'Organization',
-            '@id': `${SITE.url}/#organization`,
+            '@id': `${baseUrl}/#organization`,
             name: SITE.name,
-            url: SITE.url,
+            url: baseUrl,
             logo: logoUrl,
             email: SITE.contactEmail,
             founder: {
                 '@type': 'Person',
                 name: 'Harun Durmuş',
                 alternateName: 'CigkofteXL',
-                url: SITE.githubProfileUrl,
+                sameAs: [SITE.githubProfileUrl],
             },
             sameAs: [SITE.githubProfileUrl],
         },
         {
             '@type': 'WebSite',
-            '@id': `${SITE.url}/#website`,
-            url: SITE.url,
+            '@id': `${baseUrl}/#website`,
+            url: baseUrl,
             name: SITE.name,
             description,
             inLanguage: 'tr-TR',
-            publisher: {
-                '@id': `${SITE.url}/#organization`,
-            },
+            publisher: { '@id': `${baseUrl}/#organization` },
         },
     ],
 };
@@ -86,7 +84,7 @@ const structuredData = {
     <meta name="twitter:description" content={description}>
     <meta name="twitter:image" content={ogImageUrl}>
 
-    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
