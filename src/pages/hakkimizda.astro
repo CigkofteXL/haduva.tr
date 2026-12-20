@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { SITE } from '../data/site';
 ---
 
 <Layout title="Hakkında | Haduva">
@@ -20,6 +21,37 @@ import Layout from '../layouts/Layout.astro';
 
     <section style="padding: 20px 0 110px 0;">
         <div class="container">
+            <!-- Gelistirici Imzasi -->
+            <div class="glass-panel reveal" style="padding: 36px 32px; margin-bottom: 36px; border-color: rgba(52, 211, 153, 0.22);">
+                <div style="display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 28px;">
+                    <div style="max-width: 680px;">
+                        <p class="font-mono text-green" style="font-size: 11px; letter-spacing: 2px; margin-bottom: 10px;">
+                            ARKASINDAKİ GELİŞTİRİCİ
+                        </p>
+                        <h2 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 12px; color: #f0fdf4;">
+                            Harun Durmuş <span class="font-mono" style="font-size: 0.95rem; font-weight: 500; color: var(--accent-mint);">/ CigkofteXL</span>
+                        </h2>
+                        <p style="color: var(--text-muted); font-size: 15px; line-height: 1.8; margin-bottom: 14px;">
+                            Haduva bir şirket ya da ajans değil; doğrudan kendi gündelik ihtiyaçlarımdan yola çıkarak kodladığım araçları herkesin kullanabileceği sade ürünlere dönüştürdüğüm kişisel atölyem.
+                        </p>
+                        <p style="color: var(--text-muted); font-size: 15px; line-height: 1.8;">
+                            Reklam duvarları ve gereksiz abonelikler yerine, gerçekten iş gören ve veriyi kullanıcının cihazında tutan yazılımlar üretmeye odaklanıyorum. Tüm geliştirme sürecimi Fedora KDE üzerinde, açık kaynak araçlarla yürütüyorum.
+                        </p>
+                    </div>
+
+                    <div style="display: flex; flex-direction: column; gap: 10px; min-width: 200px;">
+                        <a href={SITE.githubProfileUrl} target="_blank" rel="noopener noreferrer" class="primary-outline" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px;">
+                            <i data-lucide="github" style="width: 15px; height: 15px;"></i>
+                            GitHub · CigkofteXL
+                        </a>
+                        <a href={`mailto:${SITE.contactEmail}`} class="primary-outline" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px;">
+                            <i data-lucide="mail" style="width: 15px; height: 15px;"></i>
+                            {SITE.contactEmail}
+                        </a>
+                    </div>
+                </div>
+            </div>
+
             <div class="project-grid" style="margin-bottom: 40px;">
                 <div class="glass-panel reveal" style="padding: 36px 28px;">
                     <p class="font-mono text-green" style="font-size: 11px; letter-spacing: 2px; margin-bottom: 12px;">01 / YAKLAŞIM</p>
