@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { SITE } from '../data/site';
+import gtdAppIcon from '../../app_icon.jpg';
 ---
 
 <Layout title="Projeler | Haduva">
@@ -24,8 +25,8 @@ import { SITE } from '../data/site';
             <div class="project-grid">
                 <a href="/gtd" class="project-card glass-panel reveal interactive-card card-border-amber" style="display: block;">
                     <span class="status-badge live">AKTİF · {SITE.gtd.versionTag}</span>
-                    <div class="card-icon" style="background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.35);">
-                        <img src="/assets/gtd-icon.svg" alt="GTD" style="width: 30px; height: 30px;">
+                    <div class="card-icon" style="padding: 0; overflow: hidden; background: transparent; border: 1px solid rgba(245, 158, 11, 0.35);">
+                        <img src={gtdAppIcon.src} alt="GTD" style="width: 100%; height: 100%; object-fit: cover; display: block;">
                     </div>
                     <h3 class="card-title" style="color: #fff;">{SITE.gtd.name} ({SITE.gtd.shortName})</h3>
                     <p class="card-desc" style="line-height: 1.7;">
