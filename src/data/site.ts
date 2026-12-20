@@ -20,5 +20,6 @@ export const SITE = {
     releasesUrl: `${gtdRepoUrl}/releases`,
     apkDownloadUrl: `${gtdRepoUrl}/releases/latest/download/gtd-latest.apk`,
     icon: '/assets/gtd_icon.jpg',
+    ogImage: '/assets/gtd_icon.jpg',
   },
 } as const;
