@@ -11,345 +11,434 @@ const releasesUrl = `${repoUrl}/releases`;
     description="Get The Discipline (com.haduva.gtd) — 100% offline-first Android discipline, habit streak, focus timer, local VPN blocker, and Strict Mode app."
 >
     <section class="gtd-hero">
-        <div class="gtd-container">
-            <div class="gtd-hero-split">
-                <div>
-                    <div class="gtd-pill">
-                        <span class="gtd-dot"></span>
-                        <span class="lang-tr">ANDROID · v1.5.1+11 · %100 ÇEVRİMDIŞI &amp; AÇIK KAYNAK</span>
-                        <span class="lang-en">ANDROID · v1.5.1+11 · 100% OFFLINE &amp; OPEN SOURCE</span>
-                    </div>
-
-                    <h1 class="gtd-h1">
-                        <span class="lang-tr">Disiplinini <span>cihazında</span> kur.</span>
-                        <span class="lang-en">Build discipline <span>on-device</span>.</span>
-                    </h1>
-
-                    <p class="gtd-lead">
-                        <span class="lang-tr">
-                            Get The Discipline (GTD); çoklu temiz süre sayacı, görev zinciri, odak zamanlayıcısı, Kriz Modu, yerel VPN site engelleyici ve Katı Mod korumasını tek uygulamada birleştirir. Hesap yok, bulut yok, reklam yok.
-                        </span>
-                        <span class="lang-en">
-                            Get The Discipline (GTD) combines multi-habit clean streak counters, task chains, a focus timer, Panic Mode, a local DNS VPN site blocker, and Strict Mode in one app. No account, no cloud, no ads.
-                        </span>
-                    </p>
-
-                    <div class="gtd-actions" id="indir">
-                        <a href={apkDownloadUrl} rel="noopener noreferrer" class="gtd-btn gtd-btn-primary">
-                            <span class="lang-tr">⬇ Android APK İndir (v1.5.1)</span>
-                            <span class="lang-en">⬇ Download Android APK (v1.5.1)</span>
-                        </a>
-                        <a href="/gtd/privacy" class="gtd-btn gtd-btn-secondary">
-                            <span class="lang-tr">Gizlilik Politikası</span>
-                            <span class="lang-en">Privacy Policy</span>
-                        </a>
-                        <a href={releasesUrl} target="_blank" rel="noopener noreferrer" class="gtd-btn gtd-btn-secondary">
-                            <span class="lang-tr">Tüm Sürümler</span>
-                            <span class="lang-en">All Releases</span>
-                        </a>
-                        <a href={repoUrl} target="_blank" rel="noopener noreferrer" class="gtd-btn gtd-btn-secondary">
-                            <span class="lang-tr">Kaynak Kod</span>
-                            <span class="lang-en">Source Code</span>
-                        </a>
-                    </div>
-
-                    <div class="gtd-meta-strip">
-                        <span><strong>Package:</strong> com.haduva.gtd</span>
-                        <span><strong>ABI:</strong> arm64-v8a</span>
-                        <span><strong>Lang:</strong> TR / EN</span>
-                        <span><strong>Backup:</strong> .json</span>
-                    </div>
+        <div class="gtd-container gtd-hero-grid">
+            <div>
+                <div class="gtd-pill">
+                    <span class="gtd-dot"></span>
+                    <span class="lang-tr">ANDROID · v1.5.1+11 · %100 ÇEVRİMDIŞI &amp; AÇIK KAYNAK</span>
+                    <span class="lang-en">ANDROID · v1.5.1+11 · 100% OFFLINE &amp; OPEN SOURCE</span>
                 </div>
 
-                <!-- Interactive Android Phone Preview -->
-                <div class="gtd-phone-stage">
-                    <div class="gtd-phone-frame">
-                        <div class="gtd-phone-screen">
-                            <div class="gtd-phone-glow" aria-hidden="true"></div>
+                <h1 class="gtd-h1">
+                    <span class="lang-tr">Disiplinini <span>cihazında</span> kur.</span>
+                    <span class="lang-en">Build discipline <span>on-device</span>.</span>
+                </h1>
 
-                            <div class="gtd-phone-statusbar">
-                                <span>09:41</span>
-                                <span class="gtd-phone-notch" aria-hidden="true"></span>
-                                <span>5G · 94%</span>
-                            </div>
+                <p class="gtd-lead">
+                    <span class="lang-tr">
+                        Get The Discipline (GTD); çoklu temiz süre sayacı, görev zinciri, odak zamanlayıcısı, Kriz Modu, yerel VPN site engelleyici ve Katı Mod korumasını tek bir sade arayüzde toplar. Hesap yok, reklam yok, veri toplama yok.
+                    </span>
+                    <span class="lang-en">
+                        Get The Discipline (GTD) combines multi-habit clean streak counters, task chains, a focus timer, Panic Mode, a local DNS VPN blocker, and Strict Mode in one minimal interface. No account, no ads, no tracking.
+                    </span>
+                </p>
 
-                            <div class="gtd-appbar">
-                                <div class="gtd-appbar-left">
-                                    <div class="gtd-appbar-icon">
-                                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                                        </svg>
-                                    </div>
-                                    <span class="gtd-appbar-title">GET THE DISCIPLINE</span>
+                <div class="gtd-actions" id="indir">
+                    <a href={apkDownloadUrl} rel="noopener noreferrer" class="gtd-btn gtd-btn-primary">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        <span class="lang-tr">Android APK İndir (v1.5.1)</span>
+                        <span class="lang-en">Download Android APK (v1.5.1)</span>
+                    </a>
+                    <a href={repoUrl} target="_blank" rel="noopener noreferrer" class="gtd-btn gtd-btn-secondary">
+                        <span class="lang-tr">Kaynak Kod</span>
+                        <span class="lang-en">Source Code</span>
+                    </a>
+                    <a href="/gtd/privacy" class="gtd-btn gtd-btn-secondary">
+                        <span class="lang-tr">Gizlilik</span>
+                        <span class="lang-en">Privacy</span>
+                    </a>
+                </div>
+
+                <div class="gtd-meta-strip">
+                    <span><strong>Package:</strong> com.haduva.gtd</span>
+                    <span><strong>ABI:</strong> arm64-v8a</span>
+                    <span><strong>Lang:</strong> TR / EN</span>
+                    <span><strong>Backup:</strong> .json</span>
+                </div>
+
+                <div class="gtd-preview-chips" aria-label="Screen preview">
+                    <button type="button" class="gtd-preview-chip active" data-gtd-tab="home">
+                        <span class="lang-tr">Ana Sayfa</span>
+                        <span class="lang-en">Home</span>
+                    </button>
+                    <button type="button" class="gtd-preview-chip" data-gtd-tab="calendar">
+                        <span class="lang-tr">Isı Haritası</span>
+                        <span class="lang-en">Heatmap</span>
+                    </button>
+                    <button type="button" class="gtd-preview-chip" data-gtd-tab="tasks">
+                        <span class="lang-tr">Görev Zinciri</span>
+                        <span class="lang-en">Task Chain</span>
+                    </button>
+                    <button type="button" class="gtd-preview-chip" data-gtd-tab="shield">
+                        <span class="lang-tr">VPN &amp; Katı Mod</span>
+                        <span class="lang-en">VPN &amp; Strict</span>
+                    </button>
+                    <button type="button" class="gtd-preview-chip panic-chip" data-gtd-panic="open">
+                        <span class="lang-tr">Kriz Modu</span>
+                        <span class="lang-en">Panic Mode</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- INTERACTIVE ANDROID PHONE MOCKUP -->
+            <div class="gtd-phone-stage">
+                <div class="gtd-phone-glow" aria-hidden="true"></div>
+
+                <div class="gtd-phone-frame">
+                    <div class="gtd-phone-screen">
+                        <div class="gtd-phone-camera" aria-hidden="true"></div>
+
+                        <div class="gtd-phone-statusbar">
+                            <span>09:25</span>
+                            <span>5G · 94%</span>
+                        </div>
+
+                        <!-- Authentic GTD AppBar -->
+                        <div class="gtd-appbar">
+                            <div class="gtd-appbar-left">
+                                <div class="gtd-appbar-shield">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/></svg>
                                 </div>
-                                <button type="button" class="gtd-panic-btn" id="gtdOpenPanic">
-                                    <span>⚠</span>
-                                    <span class="lang-tr">KRİZ</span>
-                                    <span class="lang-en">PANIC</span>
-                                </button>
+                                <span class="gtd-appbar-title">GET THE DISCIPLINE</span>
                             </div>
+                            <button type="button" class="gtd-panic-btn" data-gtd-panic="open">
+                                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                                <span class="lang-tr">KRİZ</span>
+                                <span class="lang-en">PANIC</span>
+                            </button>
+                        </div>
 
-                            <div class="gtd-phone-body">
-                                <!-- Pane 1: Home / Dashboard -->
-                                <div class="gtd-screen-pane active" data-pane="home">
-                                    <div class="gtd-habit-pill">
-                                        <span class="gtd-habit-dot"></span>
-                                        <span class="lang-tr">Ana Seri · Sosyal Medya</span>
-                                        <span class="lang-en">Main Streak · Social Media</span>
+                        <!-- Phone Tab Viewports -->
+                        <div class="gtd-phone-body">
+                            <!-- TAB 1: HOME / DASHBOARD -->
+                            <div class="gtd-tab-pane active" data-pane="home">
+                                <div class="gtd-habit-pills">
+                                    <span class="gtd-habit-pill active">
+                                        <span class="lang-tr">Sosyal Medya</span>
+                                        <span class="lang-en">Social Media</span>
+                                    </span>
+                                    <span class="gtd-habit-pill">
+                                        <span class="lang-tr">Şeker</span>
+                                        <span class="lang-en">Sugar</span>
+                                    </span>
+                                    <span class="gtd-habit-pill">+</span>
+                                </div>
+
+                                <div class="gtd-m-card highlight">
+                                    <div class="gtd-m-label">
+                                        <span class="lang-tr">TEMİZ SÜRE SAYACI</span>
+                                        <span class="lang-en">CLEAN STREAK TIMER</span>
                                     </div>
+                                    <div>
+                                        <span class="gtd-streak-num">42</span>
+                                        <span class="gtd-streak-unit lang-tr">GÜN</span>
+                                        <span class="gtd-streak-unit lang-en">DAYS</span>
+                                    </div>
+                                    <div class="gtd-streak-clock" id="gtd-live-clock">14:28:09</div>
+                                    <div class="gtd-progress-track">
+                                        <div class="gtd-progress-fill"></div>
+                                    </div>
+                                    <div style="display:flex;justify-content:space-between;margin-top:6px;font-size:9.5px;color:var(--gtd-muted);">
+                                        <span class="lang-tr">Sonraki hedef: 60 Gün</span>
+                                        <span class="lang-en">Next milestone: 60 Days</span>
+                                        <span style="color:var(--gtd-accent);font-weight:700;">70%</span>
+                                    </div>
+                                </div>
 
-                                    <div class="gtd-mcard highlight">
-                                        <div class="gtd-mlabel">
-                                            <span class="lang-tr">TEMİZ SÜRE</span>
-                                            <span class="lang-en">CLEAN STREAK</span>
+                                <div class="gtd-m-stat-grid">
+                                    <div class="gtd-m-card">
+                                        <div class="gtd-m-label">
+                                            <span class="lang-tr">DİSİPLİN SKORU</span>
+                                            <span class="lang-en">DISCIPLINE</span>
                                         </div>
-                                        <div style="display: flex; align-items: baseline;">
-                                            <span class="gtd-streak-num">24</span>
-                                            <span class="gtd-streak-unit">
-                                                <span class="lang-tr">GÜN</span>
-                                                <span class="lang-en">DAYS</span>
-                                            </span>
-                                        </div>
-                                        <div class="gtd-streak-clock" id="gtdLiveClock">08:42:19</div>
-                                        <div class="gtd-progress-track">
-                                            <div class="gtd-progress-fill"></div>
-                                        </div>
-                                        <div class="gtd-mrow" style="margin-top: 7px; font-size: 10px; color: var(--gtd-secondary);">
-                                            <span class="lang-tr">Sonraki hedef: 30 Gün</span>
-                                            <span class="lang-en">Next milestone: 30 Days</span>
-                                            <span class="gtd-mono" style="color: var(--gtd-accent);">80%</span>
+                                        <div class="gtd-m-stat-val">92<span style="font-size:11px;color:var(--gtd-muted);">/100</span></div>
+                                        <div class="gtd-m-stat-sub">
+                                            <span class="lang-tr">Bu hafta +8</span>
+                                            <span class="lang-en">This week +8</span>
                                         </div>
                                     </div>
-
-                                    <div class="gtd-mgrid-2">
-                                        <div class="gtd-mcard">
-                                            <div class="gtd-mlabel">
-                                                <span class="lang-tr">EN İYİ SERİ</span>
-                                                <span class="lang-en">BEST STREAK</span>
-                                            </div>
-                                            <div class="gtd-mval">41 <span><span class="lang-tr">gün</span><span class="lang-en">days</span></span></div>
+                                    <div class="gtd-m-card">
+                                        <div class="gtd-m-label">
+                                            <span class="lang-tr">KAZANILAN</span>
+                                            <span class="lang-en">SAVED</span>
                                         </div>
-                                        <div class="gtd-mcard">
-                                            <div class="gtd-mlabel">
-                                                <span class="lang-tr">HAFTALIK SKOR</span>
-                                                <span class="lang-en">WEEKLY SCORE</span>
-                                            </div>
-                                            <div class="gtd-mval" style="color: var(--gtd-accent);">92 <span>/100</span></div>
+                                        <div class="gtd-m-stat-val">63<span style="font-size:11px;color:var(--gtd-accent);">s</span></div>
+                                        <div class="gtd-m-stat-sub">
+                                            <span class="lang-tr">Odak zamanı</span>
+                                            <span class="lang-en">Focus time</span>
                                         </div>
                                     </div>
+                                </div>
 
-                                    <div class="gtd-mcard">
-                                        <div class="gtd-mrow" style="margin-bottom: 6px;">
-                                            <div class="gtd-mlabel" style="margin-bottom: 0;">
+                                <div class="gtd-m-card">
+                                    <div class="gtd-shield-row">
+                                        <div>
+                                            <div class="gtd-m-label" style="margin-bottom:2px;">
                                                 <span class="lang-tr">ODAK ZAMANLAYICI</span>
                                                 <span class="lang-en">FOCUS TIMER</span>
                                             </div>
-                                            <span class="gtd-chip-gold">25:00</span>
+                                            <div style="font-size:12px;font-weight:700;color:var(--gtd-text);">
+                                                <span class="lang-tr">45 dk Derin Çalışma</span>
+                                                <span class="lang-en">45 min Deep Work</span>
+                                            </div>
                                         </div>
-                                        <p style="font-size: 11px; color: var(--gtd-secondary); line-height: 1.45;">
-                                            <span class="lang-tr">Ekran kilitlense de arka planda şaşmadan çalışır.</span>
-                                            <span class="lang-en">Wall-clock accurate even while screen is locked.</span>
-                                        </p>
+                                        <span class="gtd-badge-on">READY</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- TAB 2: CALENDAR / HEATMAP -->
+                            <div class="gtd-tab-pane" data-pane="calendar">
+                                <div class="gtd-m-card highlight">
+                                    <div class="gtd-shield-row">
+                                        <div class="gtd-m-label" style="margin-bottom:0;">
+                                            <span class="lang-tr">ARALIK 2026 · ISI HARİTASI</span>
+                                            <span class="lang-en">DEC 2026 · HEATMAP</span>
+                                        </div>
+                                        <span class="gtd-badge-on">95%</span>
+                                    </div>
+                                    <div class="gtd-heatmap" aria-hidden="true">
+                                        <span class="gtd-hm-cell l2"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l1"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l2"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l2"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l2"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l2"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l3"></span>
+                                        <span class="gtd-hm-cell l3 today"></span>
+                                        <span class="gtd-hm-cell"></span>
                                     </div>
                                 </div>
 
-                                <!-- Pane 2: Tasks & Heatmap -->
-                                <div class="gtd-screen-pane" data-pane="tasks">
-                                    <div class="gtd-mcard highlight">
-                                        <div class="gtd-mrow">
-                                            <div>
-                                                <div class="gtd-mlabel">
-                                                    <span class="lang-tr">GÜNLÜK ZİNCİR</span>
-                                                    <span class="lang-en">DAILY PROTOCOL</span>
-                                                </div>
-                                                <div class="gtd-mval">3 <span>/ 4</span></div>
-                                            </div>
-                                            <span class="gtd-chip-gold">75%</span>
+                                <div class="gtd-m-stat-grid">
+                                    <div class="gtd-m-card">
+                                        <div class="gtd-m-label">
+                                            <span class="lang-tr">EN İYİ SERİ</span>
+                                            <span class="lang-en">BEST STREAK</span>
                                         </div>
+                                        <div class="gtd-m-stat-val">42 <span style="font-size:11px;color:var(--gtd-accent);">d</span></div>
                                     </div>
-
-                                    <div class="gtd-task-item done">
-                                        <span class="gtd-task-check">✓</span>
-                                        <span class="gtd-task-text">
-                                            <span class="lang-tr">Sabah 05:30 uyanış &amp; plan</span>
-                                            <span class="lang-en">05:30 wake-up &amp; daily plan</span>
-                                        </span>
-                                    </div>
-                                    <div class="gtd-task-item done">
-                                        <span class="gtd-task-check">✓</span>
-                                        <span class="gtd-task-text">
-                                            <span class="lang-tr">90 dk derin çalışma bloğu</span>
-                                            <span class="lang-en">90 min deep focus block</span>
-                                        </span>
-                                    </div>
-                                    <div class="gtd-task-item done">
-                                        <span class="gtd-task-check">✓</span>
-                                        <span class="gtd-task-text">
-                                            <span class="lang-tr">Antrenman / esneme</span>
-                                            <span class="lang-en">Workout / mobility</span>
-                                        </span>
-                                    </div>
-                                    <div class="gtd-task-item">
-                                        <span class="gtd-task-check"></span>
-                                        <span class="gtd-task-text">
-                                            <span class="lang-tr">21:30 ekran kapatma</span>
-                                            <span class="lang-en">21:30 screen curfew</span>
-                                        </span>
-                                    </div>
-
-                                    <div class="gtd-mcard">
-                                        <div class="gtd-mlabel">
-                                            <span class="lang-tr">AYLIK ISI HARİTASI</span>
-                                            <span class="lang-en">MONTHLY HEATMAP</span>
+                                    <div class="gtd-m-card">
+                                        <div class="gtd-m-label">
+                                            <span class="lang-tr">RİSKLİ SAAT</span>
+                                            <span class="lang-en">RISK HOUR</span>
                                         </div>
-                                        <div class="gtd-heatmap" aria-hidden="true">
-                                            <span class="gtd-hm-cell l2"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l1"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l2"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l2"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l2"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l1"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell l2"></span>
-                                            <span class="gtd-hm-cell l3"></span>
-                                            <span class="gtd-hm-cell"></span>
-                                        </div>
+                                        <div class="gtd-m-stat-val">23:00</div>
                                     </div>
                                 </div>
 
-                                <!-- Pane 3: Shield / Strict Mode -->
-                                <div class="gtd-screen-pane" data-pane="shield">
-                                    <div class="gtd-mcard highlight">
-                                        <div class="gtd-mrow" style="margin-bottom: 6px;">
-                                            <div class="gtd-mlabel" style="margin-bottom: 0;">
-                                                <span class="lang-tr">YEREL VPN ENGELLEYİCİ</span>
-                                                <span class="lang-en">LOCAL VPN BLOCKER</span>
-                                            </div>
-                                            <span class="gtd-chip-gold">
-                                                <span class="lang-tr">AKTİF</span>
-                                                <span class="lang-en">ACTIVE</span>
+                                <div class="gtd-m-card">
+                                    <div class="gtd-m-label">
+                                        <span class="lang-tr">GÜNLÜK DURUM</span>
+                                        <span class="lang-en">DAILY LOG</span>
+                                    </div>
+                                    <div style="font-size:11.5px;color:var(--gtd-secondary);line-height:1.5;">
+                                        <span class="lang-tr">Son 20 gün kesintisiz temiz. Kriz butonuna gerek kalmadan haftayı tamamladın.</span>
+                                        <span class="lang-en">20 consecutive clean days logged. Week completed with zero relapses.</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- TAB 3: TASKS / PROTOCOL -->
+                            <div class="gtd-tab-pane" data-pane="tasks">
+                                <div class="gtd-m-card">
+                                    <div class="gtd-shield-row" style="margin-bottom:10px;">
+                                        <div class="gtd-m-label" style="margin-bottom:0;">
+                                            <span class="lang-tr">GÜNLÜK ZİNCİR (DOKUN &amp; DENE)</span>
+                                            <span class="lang-en">DAILY CHAIN (TAP TO TOGGLE)</span>
+                                        </div>
+                                        <span class="gtd-badge-on" id="gtd-task-count">2/4</span>
+                                    </div>
+
+                                    <div style="display:flex;flex-direction:column;gap:7px;">
+                                        <div class="gtd-task-item done" data-gtd-task>
+                                            <span class="gtd-task-box">✓</span>
+                                            <span class="gtd-task-text">
+                                                <span class="lang-tr">05:30 erken kalkış</span>
+                                                <span class="lang-en">05:30 wake up on time</span>
                                             </span>
                                         </div>
-                                        <p style="font-size: 11px; color: var(--gtd-secondary); line-height: 1.45;">
-                                            <span class="lang-tr">Yalnızca cihaz içi DNS filtresi. Trafik dış sunucuya gitmez.</span>
-                                            <span class="lang-en">On-device DNS filter only. Zero traffic sent externally.</span>
-                                        </p>
-                                    </div>
-
-                                    <div class="gtd-mcard">
-                                        <div class="gtd-mrow" style="margin-bottom: 6px;">
-                                            <div class="gtd-mlabel" style="margin-bottom: 0;">
-                                                <span class="lang-tr">KATI MOD &amp; PLANLI KİLİT</span>
-                                                <span class="lang-en">STRICT MODE LOCK</span>
-                                            </div>
-                                            <span class="gtd-chip-red">04s 18dk</span>
+                                        <div class="gtd-task-item done" data-gtd-task>
+                                            <span class="gtd-task-box">✓</span>
+                                            <span class="gtd-task-text">
+                                                <span class="lang-tr">45 dk telefonsuz odak</span>
+                                                <span class="lang-en">45 min phone-free focus</span>
+                                            </span>
                                         </div>
-                                        <p style="font-size: 11px; color: var(--gtd-secondary); line-height: 1.45;">
-                                            <span class="lang-tr">6 dikkat dağıtıcı uygulama kilitli. Soğuma süresi bitmeden kapatılamaz.</span>
-                                            <span class="lang-en">6 distraction apps locked until cooldown expires.</span>
-                                        </p>
-                                    </div>
-
-                                    <div class="gtd-mcard">
-                                        <div class="gtd-mrow">
-                                            <div>
-                                                <div class="gtd-mlabel">
-                                                    <span class="lang-tr">YEDEKLEME &amp; GİZLİLİK</span>
-                                                    <span class="lang-en">BACKUP &amp; PRIVACY</span>
-                                                </div>
-                                                <div style="font-size: 11.5px; color: var(--gtd-text); font-weight: 600;">
-                                                    <span class="lang-tr">4 Haneli PIN · .json Yedek</span>
-                                                    <span class="lang-en">4-Digit PIN · .json Backup</span>
-                                                </div>
-                                            </div>
-                                            <span class="gtd-chip-gold">SAF</span>
+                                        <div class="gtd-task-item" data-gtd-task>
+                                            <span class="gtd-task-box"></span>
+                                            <span class="gtd-task-text">
+                                                <span class="lang-tr">Antrenman / yürüyüş</span>
+                                                <span class="lang-en">Workout / calisthenics</span>
+                                            </span>
+                                        </div>
+                                        <div class="gtd-task-item" data-gtd-task>
+                                            <span class="gtd-task-box"></span>
+                                            <span class="gtd-task-text">
+                                                <span class="lang-tr">21:30 ekran kilidi</span>
+                                                <span class="lang-en">21:30 screen lock</span>
+                                            </span>
                                         </div>
                                     </div>
                                 </div>
                             </div>
 
-                            <!-- Panic Mode Interactive Overlay -->
-                            <div class="gtd-panic-overlay" id="gtdPanicOverlay">
-                                <div class="gtd-chip-red">
-                                    <span class="lang-tr">KRİZ MODU AKTİF</span>
-                                    <span class="lang-en">PANIC MODE ACTIVE</span>
+                            <!-- TAB 4: SHIELD & SETTINGS -->
+                            <div class="gtd-tab-pane" data-pane="shield">
+                                <div class="gtd-m-card highlight">
+                                    <div class="gtd-shield-row">
+                                        <div>
+                                            <div class="gtd-m-label" style="margin-bottom:3px;">LOCAL VPN DNS</div>
+                                            <div style="font-size:12px;font-weight:700;">
+                                                <span class="lang-tr">Yerel Site Engelleyici</span>
+                                                <span class="lang-en">On-Device Site Blocker</span>
+                                            </div>
+                                            <div style="font-size:10px;color:var(--gtd-secondary);margin-top:2px;">
+                                                <span class="lang-tr">0 uzak sunucu · cihaz içi DNS</span>
+                                                <span class="lang-en">0 remote servers · local DNS</span>
+                                            </div>
+                                        </div>
+                                        <span class="gtd-badge-on">ACTIVE</span>
+                                    </div>
                                 </div>
 
-                                <div class="gtd-breath-ring">
-                                    <span class="gtd-mono" style="font-size: 10px; color: var(--gtd-danger); letter-spacing: 1.4px;">4 · 4 · 4</span>
-                                    <strong style="font-size: 13px; margin-top: 4px;">
-                                        <span class="lang-tr">Nefes Al</span>
-                                        <span class="lang-en">Breathe</span>
-                                    </strong>
+                                <div class="gtd-m-card">
+                                    <div class="gtd-shield-row">
+                                        <div>
+                                            <div class="gtd-m-label" style="margin-bottom:3px;">STRICT MODE</div>
+                                            <div style="font-size:12px;font-weight:700;">
+                                                <span class="lang-tr">Katı Mod &amp; Planlı Kilit</span>
+                                                <span class="lang-en">Strict Mode &amp; Schedule</span>
+                                            </div>
+                                            <div style="font-size:10px;color:var(--gtd-secondary);margin-top:2px;">
+                                                <span class="lang-tr">Kalan soğuma: 14s 20dk</span>
+                                                <span class="lang-en">Cooldown left: 14h 20m</span>
+                                            </div>
+                                        </div>
+                                        <span class="gtd-badge-lock">LOCKED</span>
+                                    </div>
                                 </div>
 
-                                <div style="max-width: 240px;">
-                                    <p style="font-size: 12px; color: var(--gtd-text); font-weight: 700; margin-bottom: 6px;">
-                                        <span class="lang-tr">Anlık dürtü geçicidir, pişmanlık kalıcı.</span>
-                                        <span class="lang-en">The urge fades in minutes. Regret stays.</span>
-                                    </p>
-                                    <p style="font-size: 11px; color: var(--gtd-secondary);">
-                                        <span class="lang-tr">Telefonu bırak, ayağa kalk ve bir bardak su iç.</span>
-                                        <span class="lang-en">Put the phone down, stand up, and drink water.</span>
-                                    </p>
-                                </div>
-
-                                <button type="button" class="gtd-panic-exit" id="gtdClosePanic">
-                                    <span class="lang-tr">Dürtüyü Yendim (+25 XP)</span>
-                                    <span class="lang-en">Urge Conquered (+25 XP)</span>
-                                </button>
-                            </div>
-
-                            <!-- Floating Glass Bottom Navigation -->
-                            <div class="gtd-phone-nav-wrap">
-                                <div class="gtd-phone-nav" role="tablist" aria-label="App Screens">
-                                    <button type="button" class="gtd-phone-tab active" data-tab="home">
-                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-                                            <polyline points="9 22 9 12 15 12 15 22"/>
-                                        </svg>
-                                        <span class="lang-tr">Ana Sayfa</span>
-                                        <span class="lang-en">Home</span>
-                                    </button>
-                                    <button type="button" class="gtd-phone-tab" data-tab="tasks">
-                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-                                            <polyline points="22 4 12 14.01 9 11.01"/>
-                                        </svg>
-                                        <span class="lang-tr">Görevler</span>
-                                        <span class="lang-en">Tasks</span>
-                                    </button>
-                                    <button type="button" class="gtd-phone-tab" data-tab="shield">
-                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                                        </svg>
-                                        <span class="lang-tr">Kalkan</span>
-                                        <span class="lang-en">Shield</span>
-                                    </button>
+                                <div class="gtd-m-card">
+                                    <div class="gtd-shield-row">
+                                        <div>
+                                            <div class="gtd-m-label" style="margin-bottom:3px;">PRIVACY &amp; BACKUP</div>
+                                            <div style="font-size:12px;font-weight:700;">
+                                                <span class="lang-tr">PIN Kilidi + .json Yedek</span>
+                                                <span class="lang-en">PIN Lock + .json Backup</span>
+                                            </div>
+                                        </div>
+                                        <span class="gtd-badge-on">LOCAL</span>
+                                    </div>
                                 </div>
                             </div>
                         </div>
+
+                        <!-- Panic Mode Interactive Overlay -->
+                        <div class="gtd-panic-overlay" id="gtd-panic-overlay">
+                            <div style="font-family:var(--gtd-font-mono);font-size:10px;letter-spacing:2px;color:var(--gtd-danger);font-weight:700;">
+                                <span class="lang-tr">KRİZ MODU AKTİF</span>
+                                <span class="lang-en">PANIC MODE ACTIVE</span>
+                            </div>
+
+                            <div class="gtd-breath-ring">
+                                <span class="lang-tr">4-4-4 NEFES</span>
+                                <span class="lang-en">4-4-4 BREATH</span>
+                            </div>
+
+                            <div style="font-size:12px;color:var(--gtd-text);line-height:1.55;max-width:230px;">
+                                <span class="lang-tr">“Anlık dürtü 15 dakikada geçer. 42 günlük emeğini bozma, telefonu bırak ve ayağa kalk.”</span>
+                                <span class="lang-en">“An urge fades in 15 minutes. Don't trade your 42-day streak for a weak moment.”</span>
+                            </div>
+
+                            <button type="button" class="gtd-panic-close" data-gtd-panic="close">
+                                <span class="lang-tr">Dürtüyü Yendim (+25 XP)</span>
+                                <span class="lang-en">Urge Conquered (+25 XP)</span>
+                            </button>
+                        </div>
+
+                        <!-- Floating Glass Bottom Navigation -->
+                        <div class="gtd-phone-nav-wrap" role="tablist">
+                            <button type="button" class="gtd-phone-nav-btn active" data-gtd-tab="home">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                                <span class="lang-tr">Ana Sayfa</span>
+                                <span class="lang-en">Home</span>
+                            </button>
+                            <button type="button" class="gtd-phone-nav-btn" data-gtd-tab="calendar">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                                <span class="lang-tr">Takvim</span>
+                                <span class="lang-en">Calendar</span>
+                            </button>
+                            <button type="button" class="gtd-phone-nav-btn" data-gtd-tab="tasks">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                                <span class="lang-tr">Görevler</span>
+                                <span class="lang-en">Tasks</span>
+                            </button>
+                            <button type="button" class="gtd-phone-nav-btn" data-gtd-tab="shield">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                <span class="lang-tr">Ayarlar</span>
+                                <span class="lang-en">Settings</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="gtd-phone-hint">
-                        <span class="lang-tr">↑ Telefon içindeki sekmelere veya KRİZ butonuna dokun</span>
-                        <span class="lang-en">↑ Tap tabs or the PANIC button inside the preview</span>
+                </div>
+
+                <div class="gtd-phone-caption">
+                    <span class="lang-tr">↑ Sekmelere ve KRİZ butonuna tıklayarak önizle</span>
+                    <span class="lang-en">↑ Tap tabs &amp; PANIC button to preview live</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROOF STRIP -->
+    <section class="gtd-section" style="padding-top: 8px; padding-bottom: 24px;">
+        <div class="gtd-container">
+            <div class="gtd-proof-strip">
+                <div class="gtd-proof-item">
+                    <div class="gtd-proof-num">0</div>
+                    <div class="gtd-proof-text">
+                        <strong class="lang-tr">Sunucu &amp; Hesap</strong>
+                        <strong class="lang-en">Servers &amp; Accounts</strong>
+                        <span class="lang-tr">Tüm kayıtlar yalnızca cihazında</span>
+                        <span class="lang-en">All data stays strictly on-device</span>
+                    </div>
+                </div>
+                <div class="gtd-proof-item">
+                    <div class="gtd-proof-num">100%</div>
+                    <div class="gtd-proof-text">
+                        <strong class="lang-tr">Ücretsiz &amp; Reklamsız</strong>
+                        <strong class="lang-en">Free &amp; Ad-Free</strong>
+                        <span class="lang-tr">Abonelik duvarı ve izleme SDK'sı yok</span>
+                        <span class="lang-en">No paywalls, no tracking SDKs</span>
+                    </div>
+                </div>
+                <div class="gtd-proof-item">
+                    <div class="gtd-proof-num">OSS</div>
+                    <div class="gtd-proof-text">
+                        <strong class="lang-tr">Açık Kaynak Kod</strong>
+                        <strong class="lang-en">Open Source</strong>
+                        <span class="lang-tr">Flutter + Kotlin kaynak kodu GitHub'da</span>
+                        <span class="lang-en">Auditable Flutter + Kotlin codebase</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- FEATURES BENTO -->
     <section class="gtd-section">
         <div class="gtd-container">
             <div class="gtd-section-label">
@@ -363,31 +452,37 @@ const releasesUrl = `${repoUrl}/releases`;
 
             <div class="gtd-grid">
                 <article class="gtd-card gtd-card-highlight">
-                    <div class="gtd-card-icon">01</div>
+                    <div class="gtd-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
                     <h3>
                         <span class="lang-tr">Çoklu Alışkanlık &amp; Temiz Süre Sayacı</span>
                         <span class="lang-en">Multi-Habit Clean Streak Counters</span>
                     </h3>
                     <p>
-                        <span class="lang-tr">Aynı anda birden fazla alışkanlığı takip et. Canlı süre sayacı, en iyi seri, günlük takvim işaretlemesi, tasarruf edilen para/zaman ve en riskli saat analizi.</span>
-                        <span class="lang-en">Track multiple habits at once with live timers, best streaks, daily calendar logs, saved money/time stats, and high-risk hour detection.</span>
+                        <span class="lang-tr">Aynı anda birden fazla alışkanlığı takip et. Canlı süre sayacı, en iyi seri, günlük takvim işaretlemesi, tasarruf edilen zaman/para ve en riskli saat analizi.</span>
+                        <span class="lang-en">Track multiple habits at once with live timers, best streaks, daily calendar logs, saved time/money stats, and high-risk hour detection.</span>
                     </p>
                 </article>
 
                 <article class="gtd-card">
-                    <div class="gtd-card-icon danger">!</div>
+                    <div class="gtd-card-icon danger">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    </div>
                     <h3>
                         <span class="lang-tr">Kriz Modu &amp; Hızlı Ayarlar Kutucuğu</span>
                         <span class="lang-en">Panic Mode &amp; Quick Settings Tile</span>
                     </h3>
                     <p>
-                        <span class="lang-tr">Zor anlarda tek dokunuşla (üst bildirim panelinden bile) nefes rehberi, kişisel bırakma sebeplerin ve özelleştirilebilir acil eylem listesi açılır.</span>
-                        <span class="lang-en">Launch a guided breathing reset, your personal reasons, and custom emergency steps with one tap — even from Android Quick Settings.</span>
+                        <span class="lang-tr">Zor anlarda tek dokunuşla (üst bildirim panelinden bile) 4-4-4 nefes rehberi, kişisel bırakma sebeplerin ve özelleştirilebilir acil eylem listesi açılır.</span>
+                        <span class="lang-en">Launch a guided breathing reset, personal reasons, and custom emergency actions in one tap — even from Android Quick Settings.</span>
                     </p>
                 </article>
 
                 <article class="gtd-card">
-                    <div class="gtd-card-icon">02</div>
+                    <div class="gtd-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
                     <h3>
                         <span class="lang-tr">Yerel VPN Site Engelleyici</span>
                         <span class="lang-en">On-Device VPN Site Blocker</span>
@@ -399,7 +494,9 @@ const releasesUrl = `${repoUrl}/releases`;
                 </article>
 
                 <article class="gtd-card">
-                    <div class="gtd-card-icon">03</div>
+                    <div class="gtd-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    </div>
                     <h3>
                         <span class="lang-tr">Katı Mod &amp; Planlı Kilit</span>
                         <span class="lang-en">Strict Mode &amp; Scheduled Lock</span>
@@ -411,7 +508,9 @@ const releasesUrl = `${repoUrl}/releases`;
                 </article>
 
                 <article class="gtd-card">
-                    <div class="gtd-card-icon">04</div>
+                    <div class="gtd-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                    </div>
                     <h3>
                         <span class="lang-tr">Görev Zinciri, Isı Haritası &amp; Odak</span>
                         <span class="lang-en">Task Chains, Heatmap &amp; Focus Timer</span>
@@ -423,31 +522,43 @@ const releasesUrl = `${repoUrl}/releases`;
                 </article>
 
                 <article class="gtd-card">
-                    <div class="gtd-card-icon">05</div>
+                    <div class="gtd-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+                    </div>
                     <h3>
-                        <span class="lang-tr">Gizlilik, PIN &amp; .json Dosya Yedeği</span>
-                        <span class="lang-en">Privacy, PIN &amp; .json File Backup</span>
+                        <span class="lang-tr">PIN Kilidi, Gizli Mod &amp; .json Yedek</span>
+                        <span class="lang-en">PIN Lock, Discreet Mode &amp; .json Backup</span>
                     </h3>
                     <p>
-                        <span class="lang-tr">4 haneli uygulama PIN kilidi, Gizli Görünüm ve tek dokunuşla telefona .json yedek dosyası kaydetme / geri yükleme. Tüm veriler yalnızca sende kalır.</span>
-                        <span class="lang-en">4-digit app PIN lock, Discreet Mode, and one-tap .json file export/restore. Your data stays 100% under your control.</span>
+                        <span class="lang-tr">4 haneli uygulama PIN kilidi, Gizli Görünüm ve tek dokunuşla Android dosya seçicisiyle .json yedek kaydetme / geri yükleme.</span>
+                        <span class="lang-en">4-digit app PIN lock, Discreet Mode, and one-tap .json file export/restore through Android's system file picker.</span>
                     </p>
                 </article>
             </div>
         </div>
     </section>
 
-    <section class="gtd-section">
+    <!-- INSTALL GUIDE -->
+    <section class="gtd-section" style="padding-top: 12px;">
         <div class="gtd-container">
             <div class="gtd-card">
-                <div class="gtd-section-label">
-                    <span class="lang-tr">KURULUM NOTU</span>
-                    <span class="lang-en">INSTALL GUIDE</span>
+                <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px;">
+                    <div>
+                        <div class="gtd-section-label" style="margin-bottom:6px;">
+                            <span class="lang-tr">KURULUM REHBERİ</span>
+                            <span class="lang-en">INSTALL GUIDE</span>
+                        </div>
+                        <h2 class="gtd-section-title" style="margin-bottom:0;font-size:1.5rem;">
+                            <span class="lang-tr">Android APK nasıl kurulur?</span>
+                            <span class="lang-en">How to install the Android APK</span>
+                        </h2>
+                    </div>
+                    <a href={releasesUrl} target="_blank" rel="noopener noreferrer" class="gtd-btn gtd-btn-secondary" style="padding:10px 16px;font-size:12.5px;">
+                        <span class="lang-tr">Tüm Sürümler (GitHub) →</span>
+                        <span class="lang-en">All Releases (GitHub) →</span>
+                    </a>
                 </div>
-                <h2 class="gtd-section-title" style="margin-bottom: 18px;">
-                    <span class="lang-tr">APK nasıl kurulur?</span>
-                    <span class="lang-en">How to install the APK</span>
-                </h2>
+
                 <div class="gtd-steps">
                     <div class="gtd-step">
                         <div class="gtd-step-num">STEP 01</div>
@@ -466,8 +577,8 @@ const releasesUrl = `${repoUrl}/releases`;
                     <div class="gtd-step">
                         <div class="gtd-step-num">STEP 03</div>
                         <p>
-                            <span class="lang-tr">Güncellemelerde eski uygulamayı silmeden üstüne kurabilirsin; verilerin korunur.</span>
-                            <span class="lang-en">For future updates, install directly over the existing app to keep all local data.</span>
+                            <span class="lang-tr">Güncellemelerde eski uygulamayı silmeden üstüne kurabilirsin; tüm yerel verilerin korunur.</span>
+                            <span class="lang-en">For updates, install directly over the existing app to preserve all local data.</span>
                         </p>
                     </div>
                 </div>
@@ -477,42 +588,61 @@ const releasesUrl = `${repoUrl}/releases`;
 
     <script is:inline>
         (function () {
-            const tabs = document.querySelectorAll('[data-tab]');
+            const tabButtons = document.querySelectorAll('[data-gtd-tab]');
             const panes = document.querySelectorAll('[data-pane]');
-            const panicOverlay = document.getElementById('gtdPanicOverlay');
-            const openPanic = document.getElementById('gtdOpenPanic');
-            const closePanic = document.getElementById('gtdClosePanic');
+            const panicOverlay = document.getElementById('gtd-panic-overlay');
+            const panicTriggers = document.querySelectorAll('[data-gtd-panic]');
 
-            tabs.forEach(function (tab) {
-                tab.addEventListener('click', function () {
-                    const target = tab.getAttribute('data-tab');
-                    tabs.forEach(function (t) { t.classList.toggle('active', t === tab); });
-                    panes.forEach(function (p) {
-                        p.classList.toggle('active', p.getAttribute('data-pane') === target);
-                    });
-                    if (panicOverlay) panicOverlay.classList.remove('open');
+            function activateTab(tabName) {
+                if (panicOverlay) panicOverlay.classList.remove('open');
+                tabButtons.forEach(function (btn) {
+                    btn.classList.toggle('active', btn.getAttribute('data-gtd-tab') === tabName);
+                });
+                panes.forEach(function (pane) {
+                    pane.classList.toggle('active', pane.getAttribute('data-pane') === tabName);
+                });
+            }
+
+            tabButtons.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    activateTab(btn.getAttribute('data-gtd-tab') || 'home');
                 });
             });
 
-            if (openPanic && panicOverlay) {
-                openPanic.addEventListener('click', function () {
-                    panicOverlay.classList.add('open');
+            panicTriggers.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    if (!panicOverlay) return;
+                    const mode = btn.getAttribute('data-gtd-panic');
+                    panicOverlay.classList.toggle('open', mode === 'open');
                 });
-            }
-            if (closePanic && panicOverlay) {
-                closePanic.addEventListener('click', function () {
-                    panicOverlay.classList.remove('open');
-                });
-            }
+            });
 
-            const clockEl = document.getElementById('gtdLiveClock');
+            // Interactive tasks inside phone preview
+            const taskItems = document.querySelectorAll('[data-gtd-task]');
+            const taskCountEl = document.getElementById('gtd-task-count');
+            function syncTaskCount() {
+                if (!taskCountEl) return;
+                const done = document.querySelectorAll('[data-gtd-task].done').length;
+                taskCountEl.textContent = done + '/' + taskItems.length;
+            }
+            taskItems.forEach(function (item) {
+                item.addEventListener('click', function () {
+                    item.classList.toggle('done');
+                    const box = item.querySelector('.gtd-task-box');
+                    if (box) box.textContent = item.classList.contains('done') ? '✓' : '';
+                    syncTaskCount();
+                });
+            });
+
+            // Live ticking streak clock inside phone mockup
+            const clockEl = document.getElementById('gtd-live-clock');
             if (clockEl) {
-                let sec = 8 * 3600 + 42 * 60 + 19;
+                let totalSec = 14 * 3600 + 28 * 60 + 9;
                 setInterval(function () {
-                    sec += 1;
-                    const h = String(Math.floor(sec / 3600) % 24).padStart(2, '0');
-                    const m = String(Math.floor((sec % 3600) / 60)).padStart(2, '0');
-                    const s = String(sec % 60).padStart(2, '0');
+                    totalSec += 1;
+                    const h = String(Math.floor(totalSec / 3600) % 24).padStart(2, '0');
+                    const m = String(Math.floor((totalSec % 3600) / 60)).padStart(2, '0');
+                    const s = String(totalSec % 60).padStart(2, '0');
                     clockEl.textContent = h + ':' + m + ':' + s;
                 }, 1000);
             }
