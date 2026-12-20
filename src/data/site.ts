@@ -7,6 +7,7 @@ export const SITE = {
   contactEmail: 'iletisim@haduva.tr',
   githubProfileUrl,
   logo: '/assets/haduva-logo.svg',
+  ogImage: '/assets/haduvabanner.jpeg',
   gtd: {
     name: 'Get The Discipline',
     shortName: 'GTD',
@@ -18,5 +19,6 @@ export const SITE = {
     repoUrl: gtdRepoUrl,
     releasesUrl: `${gtdRepoUrl}/releases`,
     apkDownloadUrl: `${gtdRepoUrl}/releases/latest/download/gtd-latest.apk`,
+    icon: '/assets/gtd_icon.jpg',
   },
 } as const;
