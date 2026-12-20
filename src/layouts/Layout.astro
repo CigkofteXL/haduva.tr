@@ -11,9 +11,11 @@ const {
     ogImage,
 } = Astro.props;
 
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? SITE.url).toString();
+const baseUrl = Astro.site ?? SITE.url;
+const canonicalUrl = new URL(Astro.url.pathname, baseUrl).toString();
 const resolvedOgPath = ogImage ?? haduvaBanner.src;
-const ogImageUrl = new URL(resolvedOgPath, Astro.site ?? SITE.url).toString();
+const ogImageUrl = new URL(resolvedOgPath, baseUrl).toString();
+const logoUrl = new URL(SITE.logo, baseUrl).toString();
 const ogImageType = resolvedOgPath.endsWith('.png')
     ? 'image/png'
     : (resolvedOgPath.endsWith('.jpg') || resolvedOgPath.endsWith('.jpeg'))
@@ -21,6 +23,39 @@ const ogImageType = resolvedOgPath.endsWith('.png')
         : undefined;
 const ogImageWidth = ogImage ? undefined : String(haduvaBanner.width);
 const ogImageHeight = ogImage ? undefined : String(haduvaBanner.height);
+
+const schemaContext = ['https:/', 'schema.org'].join('/');
+const structuredData = {
+    '@context': schemaContext,
+    '@graph': [
+        {
+            '@type': 'Organization',
+            '@id': `${SITE.url}/#organization`,
+            name: SITE.name,
+            url: SITE.url,
+            logo: logoUrl,
+            email: SITE.contactEmail,
+            founder: {
+                '@type': 'Person',
+                name: 'Harun Durmuş',
+                alternateName: 'CigkofteXL',
+                url: SITE.githubProfileUrl,
+            },
+            sameAs: [SITE.githubProfileUrl],
+        },
+        {
+            '@type': 'WebSite',
+            '@id': `${SITE.url}/#website`,
+            url: SITE.url,
+            name: SITE.name,
+            description,
+            inLanguage: 'tr-TR',
+            publisher: {
+                '@id': `${SITE.url}/#organization`,
+            },
+        },
+    ],
+};
 ---
 
 <!DOCTYPE html>
@@ -50,6 +85,8 @@ const ogImageHeight = ogImage ? undefined : String(haduvaBanner.height);
     <meta name="twitter:title" content={title}>
     <meta name="twitter:description" content={description}>
     <meta name="twitter:image" content={ogImageUrl}>
+
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
