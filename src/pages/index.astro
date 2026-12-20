@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
 import { SITE } from '../data/site';
 ---
 
@@ -11,7 +12,7 @@ import { SITE } from '../data/site';
         <div class="container hero-content">
             <div class="hero-text reveal">
                 <div class="badge pulse-border">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--accent-mint); flex-shrink: 0;"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+                    <Icon name="terminal" size={14} style="color: var(--accent-mint);" />
                     <span>Haduva · Bağımsız Stüdyo</span>
                 </div>
                 <h1 class="hero-title">
@@ -24,7 +25,7 @@ import { SITE } from '../data/site';
                 <div class="hero-actions">
                     <a href="/gtd" class="btn btn-primary hover-scale">
                         Get The Discipline
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        <Icon name="arrow-right" size={18} />
                     </a>
                     <a href="/projelerimiz" class="btn primary-outline hover-scale">
                         Projeleri İncele
@@ -70,7 +71,7 @@ import { SITE } from '../data/site';
                         <div style="display: flex; flex-wrap: wrap; gap: 12px;">
                             <a href="/gtd" class="btn btn-primary" style="padding: 13px 24px; font-size: 12.5px;">
                                 Uygulama Sayfası &amp; APK
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                                <Icon name="arrow-right" size={16} />
                             </a>
                             <a href="/gtd/privacy" class="primary-outline" style="display: inline-flex; align-items: center;">
                                 Gizlilik Politikası
@@ -112,30 +113,30 @@ import { SITE } from '../data/site';
             <div class="feature-grid" style="border-top: none; padding-top: 0;">
                 <div class="feature-item glass-panel reveal magnetic-card" style="padding: 36px 22px; transition-delay: 100ms;">
                     <div class="icon-wrapper">
-                        <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-cyan"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+                        <Icon name="zap" size={38} class="text-cyan" style="margin-bottom: 12px;" />
                     </div>
-                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Hafif ve Hızlı</h5>
+                    <h5 style="font-size: 1.2rem; margin-top: 4px;">Hafif ve Hızlı</h5>
                     <p>Gereksiz paketler ve karmaşık ekranlar yerine doğrudan işe odaklanan, gecikmesiz arayüzler.</p>
                 </div>
                 <div class="feature-item glass-panel reveal magnetic-card" style="padding: 36px 22px; transition-delay: 200ms;">
                     <div class="icon-wrapper">
-                        <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-pink"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                        <Icon name="shield" size={38} class="text-pink" style="margin-bottom: 12px;" />
                     </div>
-                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Önce Gizlilik</h5>
+                    <h5 style="font-size: 1.2rem; margin-top: 4px;">Önce Gizlilik</h5>
                     <p>Kişisel araçlarda veri cihazda kalır; zorunlu hesap, reklam ağı ve izleme SDK'sı bulunmaz.</p>
                 </div>
                 <div class="feature-item glass-panel reveal magnetic-card" style="padding: 36px 22px; transition-delay: 300ms;">
                     <div class="icon-wrapper">
-                        <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-yellow"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        <Icon name="code" size={38} class="text-yellow" style="margin-bottom: 12px;" />
                     </div>
-                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Temiz Mimari</h5>
+                    <h5 style="font-size: 1.2rem; margin-top: 4px;">Temiz Mimari</h5>
                     <p>Hazır kalıplara yaslanmadan, ihtiyaca göre şekillenen modüler ve okunabilir kod tabanları.</p>
                 </div>
                 <div class="feature-item glass-panel reveal magnetic-card" style="padding: 36px 22px; transition-delay: 400ms;">
                     <div class="icon-wrapper">
-                        <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-green"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg>
+                        <Icon name="layers" size={38} class="text-green" style="margin-bottom: 12px;" />
                     </div>
-                    <h5 style="font-size: 1.2rem; margin-top: 16px;">Bağımsız Yapı</h5>
+                    <h5 style="font-size: 1.2rem; margin-top: 4px;">Bağımsız Yapı</h5>
                     <p>Üçüncü parti platform kısıtlamalarına bağımlı olmadan, uçtan uca kendi kontrolümde geliştirme.</p>
                 </div>
             </div>
@@ -183,8 +184,7 @@ import { SITE } from '../data/site';
                 Get The Discipline geri bildirimleri, hata raporları veya proje fikirleri için doğrudan e-posta gönderebilirsin.
             </p>
             <a href={`mailto:${SITE.contactEmail}`} class="btn btn-primary pulse-glow" style="padding: 18px 36px; font-size: 15px; font-weight: 800;">
-                {SITE.contactEmail}
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left: 8px; flex-shrink: 0;"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                {SITE.contactEmail} <Icon name="arrow-right" size={18} style="margin-left: 4px;" />
             </a>
         </div>
     </section>
