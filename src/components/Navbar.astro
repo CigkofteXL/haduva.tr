@@ -14,67 +14,65 @@ const pathname = Astro.url.pathname;
             </div>
         </a>
 
-        <div class="nav-links">
-            <a href="/" class={`nav-item ${pathname === '/' ? 'active' : ''}`}>Ana Sayfa</a>
-            <a href="/hakkimizda" class={`nav-item ${pathname.includes('/hakkimizda') ? 'active' : ''}`}>Hakkında</a>
-            <a href="/projelerimiz" class={`nav-item ${pathname.includes('/projelerimiz') ? 'active' : ''}`}>Projeler</a>
-            <a href="/gtd" class="amber-outline">Get The Discipline</a>
-        </div>
-
         <button
             type="button"
             class="nav-toggle"
             id="navToggle"
             aria-label="Menüyü aç veya kapat"
             aria-expanded="false"
-            aria-controls="mobileNavMenu"
+            aria-controls="navLinks"
         >
-            <span class="nav-toggle-bar"></span>
-            <span class="nav-toggle-bar"></span>
-            <span class="nav-toggle-bar"></span>
+            <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" y1="6" x2="20" y2="6"></line>
+                <line x1="4" y1="12" x2="20" y2="12"></line>
+                <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+            <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
         </button>
-    </div>
 
-    <div class="mobile-nav-menu glass-panel" id="mobileNavMenu" aria-hidden="true">
-        <a href="/" class={`mobile-nav-item ${pathname === '/' ? 'active' : ''}`}>Ana Sayfa</a>
-        <a href="/hakkimizda" class={`mobile-nav-item ${pathname.includes('/hakkimizda') ? 'active' : ''}`}>Hakkında</a>
-        <a href="/projelerimiz" class={`mobile-nav-item ${pathname.includes('/projelerimiz') ? 'active' : ''}`}>Projeler</a>
-        <a href="/gtd" class="mobile-nav-cta amber-outline">Get The Discipline</a>
+        <div class="nav-links" id="navLinks">
+            <a href="/" class={`nav-item ${pathname === '/' ? 'active' : ''}`}>Ana Sayfa</a>
+            <a href="/hakkimizda" class={`nav-item ${pathname.includes('/hakkimizda') ? 'active' : ''}`}>Hakkında</a>
+            <a href="/projelerimiz" class={`nav-item ${pathname.includes('/projelerimiz') ? 'active' : ''}`}>Projeler</a>
+            <a href="/gtd" class="amber-outline">Get The Discipline</a>
+        </div>
     </div>
 </nav>
 
 <script is:inline>
     (function () {
         const toggle = document.getElementById('navToggle');
-        const menu = document.getElementById('mobileNavMenu');
-        if (!toggle || !menu) return;
+        const links = document.getElementById('navLinks');
+        if (!toggle || !links) return;
 
-        function setOpen(open) {
-            toggle.setAttribute('aria-expanded', String(open));
-            toggle.classList.toggle('is-open', open);
-            menu.classList.toggle('is-open', open);
-            menu.setAttribute('aria-hidden', String(!open));
+        function closeMenu() {
+            links.classList.remove('open');
+            toggle.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
         }
 
-        toggle.addEventListener('click', (e) => {
+        toggle.addEventListener('click', function (e) {
             e.stopPropagation();
-            setOpen(!menu.classList.contains('is-open'));
+            const isOpen = links.classList.toggle('open');
+            toggle.classList.toggle('open', isOpen);
+            toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         });
 
-        menu.querySelectorAll('a').forEach((link) => {
-            link.addEventListener('click', () => setOpen(false));
+        links.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', closeMenu);
         });
 
-        document.addEventListener('click', (e) => {
-            if (menu.classList.contains('is-open') && !menu.contains(e.target) && !toggle.contains(e.target)) {
-                setOpen(false);
+        document.addEventListener('click', function (e) {
+            if (!links.contains(e.target) && !toggle.contains(e.target)) {
+                closeMenu();
             }
         });
 
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && menu.classList.contains('is-open')) {
-                setOpen(false);
-            }
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') closeMenu();
         });
     })();
 </script>
