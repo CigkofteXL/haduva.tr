@@ -6,7 +6,7 @@ export const SITE = {
   url: 'https://haduva.tr',
   contactEmail: 'iletisim@haduva.tr',
   githubProfileUrl,
-  ogImage: '/assets/haduva-logo.svg',
+  ogImage: '/assets/og-image.png',
   gtd: {
     name: 'Get The Discipline',
     shortName: 'GTD',
