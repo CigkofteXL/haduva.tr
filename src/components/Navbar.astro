@@ -1,0 +1,25 @@
+---
+const pathname = Astro.url.pathname;
+---
+
+<nav class="navbar">
+    <div class="nav-container glass-panel">
+        <a href="/" class="nav-brand">
+            <div class="brand-icon">
+                <img src="/assets/haduva-logo.svg" alt="Haduva Logo" style="width: 28px; height: 28px; object-fit: contain;">
+            </div>
+            <div class="brand-text">
+                <span class="brand-title">HADUVA</span>
+                <span class="brand-subtitle">Ekosistem & Ar-Ge</span>
+            </div>
+        </a>
+
+        <div class="nav-links">
+            <a href="/" class={`nav-item ${pathname === '/' ? 'active' : ''}`}>Ana Sayfa</a>
+            <a href="/projelerimiz" class={`nav-item ${pathname.startsWith('/projelerimiz') ? 'active' : ''}`}>Projelerimiz</a>
+            <a href="/gtd" class={`nav-item ${pathname.startsWith('/gtd') ? 'active' : ''}`}>GTD</a>
+            <a href="/hakkimizda" class={`nav-item ${pathname.startsWith('/hakkimizda') ? 'active' : ''}`}>Hakkımızda</a>
+            <a href="https://varietyshop.com.tr" target="_blank" rel="noopener noreferrer" class="nav-btn primary-outline">Varietyshop</a>
+        </div>
+    </div>
+</nav>
