@@ -1,27 +1,23 @@
 ---
 import '../styles/gtd.css';
 import { SITE } from '../data/site';
-import gtdIcon from '../../app_icon.jpg';
 
 const {
     title = `${SITE.gtd.name} (${SITE.gtd.shortName}) — ${SITE.name}`,
     description = 'Offline-first Android discipline, habit streak, focus timer, and blocker app by Haduva.',
-    ogImage,
+    ogImage = SITE.gtd.icon,
 } = Astro.props;
 
 const pathname = Astro.url.pathname;
 const isPrivacy = pathname.includes('/privacy');
 const baseUrl = (Astro.site?.toString() ?? SITE.url).replace(/\/$/, '');
 const canonicalUrl = new URL(pathname, Astro.site ?? SITE.url).toString();
-const resolvedOgPath = ogImage ?? gtdIcon.src;
-const ogImageUrl = new URL(resolvedOgPath, Astro.site ?? SITE.url).toString();
-const ogImageType = resolvedOgPath.endsWith('.png')
+const ogImageUrl = new URL(ogImage, Astro.site ?? SITE.url).toString();
+const ogImageType = ogImage.endsWith('.png')
     ? 'image/png'
-    : (resolvedOgPath.endsWith('.jpg') || resolvedOgPath.endsWith('.jpeg'))
+    : (ogImage.endsWith('.jpg') || ogImage.endsWith('.jpeg'))
         ? 'image/jpeg'
         : undefined;
-const ogImageWidth = ogImage ? undefined : String(gtdIcon.width);
-const ogImageHeight = ogImage ? undefined : String(gtdIcon.height);
 const fontCssUrl = [
     'https:/',
     'fonts.googleapis.com',
@@ -78,7 +74,7 @@ const jsonLd = isPrivacy
     <meta name="description" content={description}>
     <meta name="theme-color" content="#030305">
     <link rel="canonical" href={canonicalUrl}>
-    <link rel="icon" type="image/jpeg" href={gtdIcon.src}>
+    <link rel="icon" type="image/jpeg" href={SITE.gtd.icon}>
     <title>{title}</title>
 
     <meta property="og:type" content="website">
@@ -88,8 +84,6 @@ const jsonLd = isPrivacy
     <meta property="og:description" content={description}>
     <meta property="og:image" content={ogImageUrl}>
     {ogImageType && <meta property="og:image:type" content={ogImageType} />}
-    {ogImageWidth && <meta property="og:image:width" content={ogImageWidth} />}
-    {ogImageHeight && <meta property="og:image:height" content={ogImageHeight} />}
     <meta property="og:image:alt" content={title}>
 
     <meta name="twitter:card" content="summary_large_image">
@@ -123,7 +117,7 @@ const jsonLd = isPrivacy
     <nav class="gtd-nav">
         <div class="gtd-container gtd-nav-inner">
             <a href="/gtd" class="gtd-brand">
-                <img src={gtdIcon.src} alt="GTD Icon" style="border-radius: 10px; object-fit: cover;">
+                <img src={SITE.gtd.icon} alt="GTD Icon" style="border-radius: 10px; object-fit: cover;">
                 <div>
                     <div class="gtd-brand-name">GET THE DISCIPLINE</div>
                     <div class="gtd-brand-sub">{SITE.gtd.packageId} · {SITE.gtd.versionTag}</div>
