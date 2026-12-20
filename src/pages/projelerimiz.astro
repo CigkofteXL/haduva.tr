@@ -2,76 +2,84 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Projelerimiz | Haduva">
-    <section class="projects" style="padding-top: 150px; min-height: 85vh;">
+<Layout title="Projelerimiz | Haduva Ekosistem">
+    <section class="page-hero">
+        <div class="glow-sphere cyan float-slow"></div>
         <div class="container">
-            <div class="section-header text-center reveal" style="margin-bottom: 64px;">
-                <p class="section-subtitle font-mono">HADUVA EKOSİSTEMİ</p>
-                <h1 class="section-title" style="font-size: 3rem;">Güncel Projelerimiz</h1>
-                <p style="margin-top: 16px; color: var(--text-muted); max-width: 680px; margin-left: auto; margin-right: auto; font-size: 1.08rem;">
-                    Aktif olarak geliştirdiğimiz mobil uygulamalar, web platformları ve açık kaynaklı araçlar.
+            <div class="reveal" style="max-width: 760px;">
+                <p class="section-subtitle">HADUVA EKOSİSTEMİ</p>
+                <h1 class="section-title" style="font-size: 3.2rem; line-height: 1.15; margin-bottom: 18px;">
+                    Aktif <span class="text-gradient animated-gradient">Projelerimiz</span>
+                </h1>
+                <p style="font-size: 1.1rem; color: var(--text-muted); line-height: 1.75;">
+                    Kendi ihtiyaçlarımızdan doğan, sıfırdan tasarlayıp canlıya aldığımız mobil, web ve otomasyon projeleri.
                 </p>
             </div>
+        </div>
+    </section>
 
+    <section style="padding: 20px 0 110px 0;">
+        <div class="container">
             <div class="project-grid">
-                <!-- Get The Discipline -->
-                <article class="project-card glass-panel reveal interactive-card card-border-yellow">
-                    <span class="status-badge amber">Aktif · v1.5.1+11</span>
-                    <img src="/assets/gtd-icon.svg" alt="Get The Discipline" style="width: 52px; height: 52px; border-radius: 14px; margin-bottom: 22px;" />
-                    <h2 class="card-title" style="color: #f0fdf4;">Get The Discipline (GTD)</h2>
-                    <p class="card-desc" style="line-height: 1.75;">
-                        %100 çevrimdışı, reklamsız Android disiplin ve alışkanlık bırakma uygulaması. Çoklu sayaç, görev zinciri, aylık ısı haritası, Kriz Modu, Katı Mod, yerel VPN site engelleyici ve .json yedekleme içerir.
+                <a href="/gtd" class="project-card glass-panel reveal interactive-card card-border-amber" style="display: block;">
+                    <span class="status-badge live">AKTİF · v1.5.1</span>
+                    <div class="card-icon" style="background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.35);">
+                        <img src="/assets/gtd-icon.svg" alt="GTD" style="width: 30px; height: 30px;">
+                    </div>
+                    <h3 class="card-title" style="color: #fff;">Get The Discipline (GTD)</h3>
+                    <p class="card-desc" style="line-height: 1.7;">
+                        Çevrimdışı (offline-first) Android disiplin ve alışkanlık takip uygulaması. Çoklu temiz süre sayacı, görev zinciri, odak zamanlayıcısı, yerel VPN site engelleyici, Katı Mod ve JSON dosya yedekleme içerir.
                     </p>
-                    <div class="tag-list">
-                        <span class="tag-chip">Flutter</span>
-                        <span class="tag-chip">Kotlin</span>
-                        <span class="tag-chip">Android Native</span>
+                    <div class="tag-row">
+                        <span class="tech-tag">Flutter</span>
+                        <span class="tech-tag">Kotlin</span>
+                        <span class="tech-tag">Android VPN</span>
+                        <span class="tech-tag">Offline-First</span>
                     </div>
-                    <div style="margin-top: 24px; display: flex; gap: 10px; flex-wrap: wrap;">
-                        <a href="/gtd" class="amber-outline">İncele &amp; APK İndir</a>
-                        <a href="/gtd/privacy" class="primary-outline">Gizlilik</a>
-                    </div>
-                </article>
+                    <p class="font-mono" style="margin-top: 22px; font-size: 12px; color: #fbbf24;">
+                        İncele &amp; APK İndir →
+                    </p>
+                </a>
 
-                <!-- VarietyShop -->
-                <article class="project-card glass-panel reveal interactive-card card-border-cyan" style="transition-delay: 120ms;">
-                    <span class="status-badge live">Yayında</span>
+                <a href="https://varietyshop.com.tr" target="_blank" rel="noopener noreferrer" class="project-card glass-panel reveal interactive-card card-border-cyan" style="display: block; transition-delay: 100ms;">
+                    <span class="status-badge live">YAYINDA</span>
                     <div class="card-icon cyan-bg">
-                        <i data-lucide="shopping-bag" style="width: 24px; height: 24px;"></i>
+                        <i data-lucide="shopping-bag"></i>
                     </div>
-                    <h2 class="card-title" style="color: #f0fdf4;">VarietyShop</h2>
-                    <p class="card-desc" style="line-height: 1.75;">
-                        ASP.NET Core backend ve React/Vite arayüzü ile geliştirilmiş dijital ürün ve portföy platformu. Modüler veritabanı mimarisi, yasal e-ticaret modülleri ve tam kontrol sağlayan özel yönetim altyapısı.
+                    <h3 class="card-title" style="color: #fff;">VarietyShop</h3>
+                    <p class="card-desc" style="line-height: 1.7;">
+                        Kendi ASP.NET Core arka ucu ve React arayüzüyle geliştirilen dijital ürün vitrini ve portföy platformu. Modüler veritabanı mimarisi ve yasal e-ticaret modülleri içerir.
                     </p>
-                    <div class="tag-list">
-                        <span class="tag-chip">ASP.NET Core</span>
-                        <span class="tag-chip">React</span>
-                        <span class="tag-chip">TypeScript</span>
+                    <div class="tag-row">
+                        <span class="tech-tag">ASP.NET Core</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                        <span class="tech-tag">EF Core</span>
                     </div>
-                    <div style="margin-top: 24px;">
-                        <a href="https://varietyshop.com.tr" target="_blank" rel="noopener noreferrer" class="primary-outline">Siteyi Aç</a>
-                    </div>
-                </article>
+                    <p class="font-mono" style="margin-top: 22px; font-size: 12px; color: var(--accent-mint);">
+                        varietyshop.com.tr →
+                    </p>
+                </a>
 
-                <!-- Acik Kaynak Otomasyon -->
-                <article class="project-card glass-panel reveal interactive-card card-border-pink" style="transition-delay: 240ms;">
-                    <span class="status-badge dev">Açık Kaynak</span>
+                <a href="https://github.com/CigkofteXL" target="_blank" rel="noopener noreferrer" class="project-card glass-panel reveal interactive-card card-border-pink" style="display: block; transition-delay: 200ms;">
+                    <span class="status-badge dev">AÇIK KAYNAK</span>
                     <div class="card-icon pink-bg">
-                        <i data-lucide="cpu" style="width: 24px; height: 24px;"></i>
+                        <i data-lucide="cpu"></i>
                     </div>
-                    <h2 class="card-title" style="color: #f0fdf4;">Otomasyon &amp; Tarayıcı Araçları</h2>
-                    <p class="card-desc" style="line-height: 1.75;">
-                        Docker tabanlı dağıtık tarayıcı otomasyon düğümleri, durum makinesi (FSM) orkestrasyonu ve Manifest V3 / Firefox P2P tarayıcı eklentileri üzerine açık kaynaklı deneysel çalışmalar.
+                    <h3 class="card-title" style="color: #fff;">Otomasyon &amp; Tarayıcı Araçları</h3>
+                    <p class="card-desc" style="line-height: 1.7;">
+                        Docker tabanlı dağıtık tarayıcı otomasyon düğümleri, Chrome Manifest V3 &amp; Firefox uzantıları ve C# / TypeScript yardımcı araçları.
                     </p>
-                    <div class="tag-list">
-                        <span class="tag-chip">Docker</span>
-                        <span class="tag-chip">Manifest V3</span>
-                        <span class="tag-chip">Playwright</span>
+                    <div class="tag-row">
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Manifest V3</span>
+                        <span class="tech-tag">Linux</span>
                     </div>
-                    <div style="margin-top: 24px;">
-                        <a href="https://github.com/CigkofteXL" target="_blank" rel="noopener noreferrer" class="primary-outline">GitHub Profilleri</a>
-                    </div>
-                </article>
+                    <p class="font-mono" style="margin-top: 22px; font-size: 12px; color: var(--accent-mint);">
+                        GitHub Repoları →
+                    </p>
+                </a>
             </div>
         </div>
     </section>
