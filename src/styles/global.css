@@ -279,8 +279,9 @@ a {
 
 .page-hero {
     position: relative;
-    padding: 148px 0 48px 0;
     overflow: hidden;
+    padding-top: 148px;
+    padding-bottom: 52px;
 }
 
 .hero-actions {
@@ -623,8 +624,7 @@ a {
 }
 .card-border-cyan:hover { border-color: #10b981; box-shadow: 0 10px 30px rgba(16, 185, 129, 0.18); transform: translateY(-6px); }
 .card-border-pink:hover { border-color: #34d399; box-shadow: 0 10px 30px rgba(52, 211, 153, 0.18); transform: translateY(-6px); }
-.card-border-yellow:hover,
-.card-border-amber:hover { border-color: #fbbf24; box-shadow: 0 10px 30px rgba(251, 191, 36, 0.18); transform: translateY(-6px); }
+.card-border-yellow:hover, .card-border-amber:hover { border-color: #fbbf24; box-shadow: 0 10px 30px rgba(251, 191, 36, 0.18); transform: translateY(-6px); }
 .card-border-green:hover { border-color: #059669; box-shadow: 0 10px 30px rgba(5, 150, 105, 0.22); transform: translateY(-6px); }
 
 .terminal-line {
@@ -725,7 +725,7 @@ a {
     .nav-links { gap: 14px; }
     .nav-item { font-size: 11px; letter-spacing: 0.8px; }
     .nav-hide-mobile { display: none; }
-    .page-hero { padding: 124px 0 36px 0; }
+    .page-hero { padding-top: 120px; padding-bottom: 36px; }
 }
 
 @media (max-width: 560px) {
