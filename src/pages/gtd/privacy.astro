@@ -3,139 +3,171 @@ import GtdLayout from '../../layouts/GtdLayout.astro';
 ---
 
 <GtdLayout
-    title="Privacy Policy / Gizlilik Politikası — Get The Discipline | Haduva"
-    description="Official Privacy & Data Policy for Get The Discipline (com.haduva.gtd) by Haduva."
+    title="Get The Discipline (GTD) — Privacy Policy / Gizlilik Politikası"
+    description="Privacy Policy for Get The Discipline (com.haduva.gtd). 100% offline-first, no accounts, no analytics, no remote servers."
 >
-    <div class="gtd-container gtd-doc">
-        <div class="gtd-pill" style="margin-bottom: 16px;">
-            <span class="gtd-pill-dot"></span>
-            <span>com.haduva.gtd</span>
-            <span>·</span>
-            <span class="lang-tr">Son Güncelleme: 20 Aralık 2026</span>
-            <span class="lang-en">Last Updated: December 20, 2026</span>
+    <section class="gtd-hero" style="padding-bottom: 28px;">
+        <div class="gtd-container">
+            <div class="gtd-pill">
+                <span class="gtd-dot"></span>
+                <span class="lang-tr">GİZLİLİK VE VERİ POLİTİKASI · SON GÜNCELLEME: ARALIK 2026</span>
+                <span class="lang-en">PRIVACY &amp; DATA POLICY · LAST UPDATED: DECEMBER 2026</span>
+            </div>
+
+            <h1 class="gtd-h1">
+                <span class="lang-tr">Verilerin <span>yalnızca cihazında</span> kalır.</span>
+                <span class="lang-en">Your data stays <span>on your device</span>.</span>
+            </h1>
+
+            <p class="gtd-lead">
+                <span class="lang-tr">
+                    Get The Discipline (<code>com.haduva.gtd</code>), Haduva tarafından geliştirilen tamamen çevrimdışı (offline-first) bir Android disiplin ve alışkanlık takip uygulamasıdır. Hesap oluşturma, uzak sunucu, reklam ağı veya üçüncü taraf izleme aracı içermez.
+                </span>
+                <span class="lang-en">
+                    Get The Discipline (<code>com.haduva.gtd</code>) is a 100% offline-first Android discipline and habit-tracking application developed by Haduva. It contains no user accounts, no remote backend servers, no ad networks, and no third-party tracking SDKs.
+                </span>
+            </p>
         </div>
+    </section>
 
-        <h1 class="gtd-hero-title" style="font-size: clamp(1.9rem, 4vw, 2.7rem); margin-top: 8px;">
-            <span class="lang-tr">Gizlilik ve <span>Veri Politikası</span></span>
-            <span class="lang-en">Privacy &amp; <span>Data Policy</span></span>
-        </h1>
+    <section class="gtd-section" style="padding-top: 8px;">
+        <div class="gtd-container">
+            <div class="gtd-policy-wrap">
+                <article class="gtd-policy-card">
+                    <h2>
+                        <span class="lang-tr">1. Toplanan ve Saklanan Veriler</span>
+                        <span class="lang-en">1. Data Stored Locally</span>
+                    </h2>
+                    <p>
+                        <span class="lang-tr">
+                            Haduva, kullanıcılarına ait hiçbir kişisel veriyi kendi sunucularında toplamaz, saklamaz veya üçüncü taraflarla paylaşmaz. Uygulama içinde oluşturduğunuz tüm kayıtlar yalnızca cihazınızın yerel depolama alanında (<code>SharedPreferences</code>) tutulur:
+                        </span>
+                        <span class="lang-en">
+                            Haduva does not collect, transmit, store, or share any personal data on external servers. All records you create inside the app remain exclusively in your device's local storage (<code>SharedPreferences</code>):
+                        </span>
+                    </p>
+                    <ul>
+                        <li>
+                            <span class="lang-tr">Alışkanlık sayaçları, başlangıç tarihleri, en iyi seriler, takvim işaretlemeleri ve sıfırlama notları</span>
+                            <span class="lang-en">Habit counters, start dates, best streaks, calendar logs, and reset notes</span>
+                        </li>
+                        <li>
+                            <span class="lang-tr">Günlük görevler, alışkanlık zinciri geçmişi, odaklanma süreleri ve haftalık disiplin skoru</span>
+                            <span class="lang-en">Daily tasks, task chain history, focus minutes, and weekly discipline scores</span>
+                        </li>
+                        <li>
+                            <span class="lang-tr">Kişisel bırakma sebepleri, Kriz Modu adımları, hatırlatıcı saatleri, özel engelli alan adı listesi ve planlı Katı Mod aralıkları</span>
+                            <span class="lang-en">Personal reasons, Panic Mode steps, reminder schedules, custom blocked domains, and Strict Mode schedules</span>
+                        </li>
+                        <li>
+                            <span class="lang-tr">Tercih ettiğiniz uygulama dili, Gizli Görünüm ve isteğe bağlı 4 haneli uygulama PIN kodu</span>
+                            <span class="lang-en">Preferred app language, Discreet Mode setting, and optional 4-digit app PIN</span>
+                        </li>
+                    </ul>
+                </article>
 
-        <p style="color: var(--gtd-text-secondary); margin-bottom: 28px; font-size: 0.98rem;">
-            <span class="lang-tr">
-                Get The Discipline (<code>com.haduva.gtd</code>), Haduva tarafından geliştirilen tamamen çevrimdışı (offline-first) ve reklamsız bir disiplin uygulamasıdır. Uygulama hiçbir kişisel veriyi toplamaz, uzak sunuculara göndermez veya üçüncü taraflarla paylaşmaz.
-            </span>
-            <span class="lang-en">
-                Get The Discipline (<code>com.haduva.gtd</code>) is a 100% offline-first, ad-free discipline application developed by Haduva. The app does not collect, transmit, sell, or share any personal data with remote servers or third parties.
-            </span>
-        </p>
+                <article class="gtd-policy-card">
+                    <h2>
+                        <span class="lang-tr">2. Android İzinleri ve Kullanım Amaçları</span>
+                        <span class="lang-en">2. Android Permissions &amp; Sensitive APIs</span>
+                    </h2>
+                    <p>
+                        <span class="lang-tr">
+                            Uygulamadaki koruma katmanları tamamen isteğe bağlıdır ve yalnızca siz etkinleştirdiğinizde ilgili Android izinlerini ister:
+                        </span>
+                        <span class="lang-en">
+                            All protection layers in the app are strictly opt-in and only request Android system permissions when you choose to enable them:
+                        </span>
+                    </p>
+                    <ul>
+                        <li>
+                            <span class="lang-tr"><strong>Yerel VPN Servisi (<code>VpnService</code>):</strong> Yalnızca sizin belirlediğiniz engelli alan adlarının DNS sorgularını cihaz içinde durdurmak için kullanılır. İnternet trafiğiniz hiçbir uzak VPN sunucusuna yönlendirilmez, kaydedilmez veya analiz edilmez.</span>
+                            <span class="lang-en"><strong>Local VPN Service (<code>VpnService</code>):</strong> Used solely on-device to filter DNS queries for domains in your personal blocklist. Your internet traffic is never routed through any remote VPN server, logged, or inspected externally.</span>
+                        </li>
+                        <li>
+                            <span class="lang-tr"><strong>Erişilebilirlik Servisi (<code>AccessibilityService</code>):</strong> Yalnızca Katı Mod veya Planlı Kilit aktifken, seçtiğiniz dikkat dağıtıcı uygulamaların açılmasını engellemek ve kilidin erken aşılmasını (uygulama ayarları/saat değişimi) önlemek için ön plandaki paket adını kontrol eder. Ekran içeriği, mesajlar, şifreler veya tuş vuruşları kesinlikle okunmaz ve kaydedilmez.</span>
+                            <span class="lang-en"><strong>Accessibility Service (<code>AccessibilityService</code>):</strong> Used exclusively while Strict Mode or Scheduled Lock is active to detect foreground package names, block apps you selected, and prevent early lock tampering (app settings/clock changes). Screen text, messages, passwords, or keystrokes are never read or logged.</span>
+                        </li>
+                        <li>
+                            <span class="lang-tr"><strong>Cihaz Yöneticisi (<code>DeviceAdminReceiver</code>):</strong> İsteğe bağlı kaldırma koruması içindir; Katı Mod aktifken uygulamanın dürtüsel olarak tek dokunuşla silinmesini zorlaştırır. Başka hiçbir cihaz yönetim yetkisi kullanılmaz.</span>
+                            <span class="lang-en"><strong>Device Administrator (<code>DeviceAdminReceiver</code>):</strong> Optional uninstall protection that prevents impulsive one-tap removal while Strict Mode is active. No other device administration policies are used.</span>
+                        </li>
+                        <li>
+                            <span class="lang-tr"><strong>Yüklü Uygulamaları Listeleme (<code>QUERY_ALL_PACKAGES</code>):</strong> Katı Mod ekranında hangi uygulamaları engellemek istediğinizi seçebilmeniz için cihazda yüklü uygulamaların adını ve paket kimliğini yalnızca yerel olarak listeler; bu liste cihaz dışına çıkmaz.</span>
+                            <span class="lang-en"><strong>Installed Apps List (<code>QUERY_ALL_PACKAGES</code>):</strong> Used locally inside Strict Mode settings so you can choose which installed apps to block. This list never leaves your device.</span>
+                        </li>
+                        <li>
+                            <span class="lang-tr"><strong>Bildirimler ve Alarmlar (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> Günlük hatırlatıcılar ve odaklanma sayacı bitiş bildirimlerini zamanlamak için kullanılır.</span>
+                            <span class="lang-en"><strong>Notifications &amp; Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> Used to schedule your daily reminders and focus timer completion alerts.</span>
+                        </li>
+                    </ul>
+                </article>
 
-        <!-- 1. Local Storage -->
-        <section class="gtd-doc-card">
-            <h2>
-                <span class="lang-tr">1. Veriler Yalnızca Cihazınızda Saklanır</span>
-                <span class="lang-en">1. All Data Stays Strictly on Your Device</span>
-            </h2>
-            <p class="lang-tr">
-                Uygulama içinde oluşturduğunuz tüm kayıtlar (alışkanlık sayaçları, takvim işaretlemeleri, görev geçmişi, odaklanma süreleri, kişisel notlar, tetikleyiciler, hatırlatıcı ayarları, engelli domain listesi ve isteğe bağlı 4 haneli PIN) yalnızca telefonunuzun yerel depolama alanında (SharedPreferences) tutulur. Hesap oluşturma, bulut senkronizasyonu, reklam SDK'sı veya analitik takip aracı bulunmaz.
-            </p>
-            <p class="lang-en">
-                Everything you create inside the app (habit counters, calendar logs, task streaks, focus minutes, personal notes, triggers, reminder schedules, custom blocklists, and optional 4-digit PIN) is stored exclusively in local storage on your device. There are no user accounts, no cloud sync, no advertising SDKs, and no analytics trackers.
-            </p>
-        </section>
+                <article class="gtd-policy-card">
+                    <h2>
+                        <span class="lang-tr">3. Yedekleme, Dışa Aktarma ve Silme</span>
+                        <span class="lang-en">3. Backup, Export &amp; Deletion</span>
+                    </h2>
+                    <p>
+                        <span class="lang-tr">
+                            Tüm verileriniz üzerinde tam kontrole sahipsiniz:
+                        </span>
+                        <span class="lang-en">
+                            You have full control over your data at all times:
+                        </span>
+                    </p>
+                    <ul>
+                        <li>
+                            <span class="lang-tr"><strong>JSON Dosya Yedeği:</strong> Ayarlar → Yedekleme (JSON) bölümünden verilerinizi <code>.json</code> dosyası olarak cihazınıza kaydedebilir veya panoya kopyalayabilirsiniz. Yedek dosyası seçtiğiniz konumda (ör. İndirilenler veya kendi bulut diskiniz) sizin sorumluluğunuzda saklanır.</span>
+                            <span class="lang-en"><strong>JSON File Backup:</strong> Export your data as a <code>.json</code> file or copy it to the clipboard under Settings → Backup (JSON). Exported files are stored wherever you choose under your own control.</span>
+                        </li>
+                        <li>
+                            <span class="lang-tr"><strong>Tam Silme:</strong> Uygulama verilerini Android ayarlarından temizlediğinizde veya uygulamayı kaldırdığınızda cihazdaki tüm kayıtlar kalıcı olarak silinir.</span>
+                            <span class="lang-en"><strong>Complete Deletion:</strong> Clearing app storage in Android settings or uninstalling the app permanently removes all local records.</span>
+                        </li>
+                    </ul>
+                </article>
 
-        <!-- 2. Local VPN -->
-        <section class="gtd-doc-card">
-            <h2>
-                <span class="lang-tr">2. Yerel VPN Site Engelleyici (VpnService)</span>
-                <span class="lang-en">2. Local VPN Site Blocker (Android VpnService)</span>
-            </h2>
-            <p class="lang-tr">
-                Yerel Site Engelleyici özelliğini kendi isteğinizle açtığınızda uygulama, Android'in yerleşik <code>VpnService</code> arayüzünü yalnızca cihaz içi DNS filtrelemesi yapmak için kullanır:
-            </p>
-            <p class="lang-en">
-                When you explicitly enable the Local Site Blocker, the app uses Android's built-in <code>VpnService</code> strictly for on-device DNS filtering:
-            </p>
-            <ul>
-                <li class="lang-tr">İnternet trafiğiniz hiçbir uzak VPN sunucusuna yönlendirilmez.</li>
-                <li class="lang-en">Your network traffic is never routed through any remote VPN server.</li>
-                <li class="lang-tr">Yalnızca engelleme listenizdeki alan adlarının DNS sorguları cihaz içinde durdurulur; ziyaret geçmişiniz kaydedilmez veya dışarı aktarılmaz.</li>
-                <li class="lang-en">Only DNS queries matching your blocklist are dropped locally; browsing history is never logged or transmitted.</li>
-            </ul>
-        </section>
+                <article class="gtd-policy-card">
+                    <h2>
+                        <span class="lang-tr">4. Üçüncü Taraf Hizmetler ve Çocukların Gizliliği</span>
+                        <span class="lang-en">4. Third-Party Services &amp; Children's Privacy</span>
+                    </h2>
+                    <p>
+                        <span class="lang-tr">
+                            Uygulama reklam, analitik veya çökme raporlama amaçlı hiçbir üçüncü taraf SDK kullanmaz. Veriler cihaz dışına aktarılmadığı için 13 yaş altı çocuklar dahil hiçbir kullanıcıdan kişisel veri toplanmaz.
+                        </span>
+                        <span class="lang-en">
+                            The app does not include any third-party advertising, analytics, or crash-reporting SDKs. Because no data leaves the device, no personal information is collected from any user, including children under 13.
+                        </span>
+                    </p>
+                </article>
 
-        <!-- 3. Accessibility & Device Admin -->
-        <section class="gtd-doc-card">
-            <h2>
-                <span class="lang-tr">3. Erişilebilirlik Servisi ve Cihaz Yöneticisi (Katı Mod)</span>
-                <span class="lang-en">3. Accessibility Service &amp; Device Admin (Strict Mode)</span>
-            </h2>
-            <p class="lang-tr">
-                Katı Mod ve Planlı Kilit tamamen isteğe bağlıdır. Bu izinleri yalnızca siz etkinleştirdiğinizde uygulama:
-            </p>
-            <p class="lang-en">
-                Strict Mode and Scheduled Lock are completely optional. Only when you explicitly grant these permissions does the app:
-            </p>
-            <ul>
-                <li class="lang-tr"><strong>Erişilebilirlik Servisi (AccessibilityService):</strong> Yalnızca ön plandaki uygulamanın paket adını kontrol ederek engellediğiniz uygulamalara veya kilit süresince korunan ayar ekranlarına erişimi engeller. Ekran içeriğini, mesajları, şifreleri veya klavye girişlerini kesinlikle okumaz ve kaydetmez.</li>
-                <li class="lang-en"><strong>AccessibilityService:</strong> Checks only the foreground package name to block apps you selected and protect lock settings while Strict Mode is active. It never reads, logs, or transmits screen text, messages, passwords, or keystrokes.</li>
-                <li class="lang-tr"><strong>Cihaz Yöneticisi (Device Admin):</strong> Yalnızca Katı Mod aktifken uygulamanın kilit süresi dolmadan yanlışlıkla veya dürtüsel olarak kaldırılmasını önlemek için kullanılır. Kilit kapalıyken uygulama içinden veya Android ayarlarından tek dokunuşla devre dışı bırakılabilir.</li>
-                <li class="lang-en"><strong>Device Administrator:</strong> Used solely to prevent impulsive uninstallation while Strict Mode is locked. You can disable it anytime from app settings or Android Device Admin settings once unlocked.</li>
-            </ul>
-        </section>
+                <article class="gtd-policy-card">
+                    <h2>
+                        <span class="lang-tr">5. Değişiklikler ve İletişim</span>
+                        <span class="lang-en">5. Policy Updates &amp; Contact</span>
+                    </h2>
+                    <p>
+                        <span class="lang-tr">
+                            Bu gizlilik politikası uygulama özelliklerine paralel olarak güncellenebilir; en güncel sürüm her zaman <code>haduva.tr/gtd/privacy</code> adresinde yayınlanır. Sorularınız için <strong>iletisim@haduva.tr</strong> adresinden bizimle iletişime geçebilirsiniz.
+                        </span>
+                        <span class="lang-en">
+                            This privacy policy may be updated alongside new app features; the latest version is always available at <code>haduva.tr/gtd/privacy</code>. For any questions, contact us at <strong>iletisim@haduva.tr</strong>.
+                        </span>
+                    </p>
+                </article>
 
-        <!-- 4. Notifications & Backup -->
-        <section class="gtd-doc-card">
-            <h2>
-                <span class="lang-tr">4. Bildirimler ve .json Dosya Yedekleme</span>
-                <span class="lang-en">4. Local Notifications &amp; .json Backup</span>
-            </h2>
-            <p class="lang-tr">
-                Hatırlatıcılar ve odak bitiş bildirimleri cihaz içi alarmlarla çalışır; uzak bildirim sunucusu kullanılmaz. <strong>Yedekleme (JSON)</strong> bölümünden verilerinizi Android sistem dosya seçicisi (Storage Access Framework) aracılığıyla yalnızca sizin seçtiğiniz klasöre <code>.json</code> dosyası olarak kaydedebilir veya geri yükleyebilirsiniz. Yedek dosyası şifrelenmemiş düz JSON formatındadır; PIN belirlediyseniz yedeğinizi güvenli bir konumda saklamanız önerilir.
-            </p>
-            <p class="lang-en">
-                Reminders and focus completion alerts are scheduled locally on-device without push servers. In <strong>Backup (JSON)</strong>, you may export or restore a <code>.json</code> file using Android's Storage Access Framework only to/from locations you choose. Exported backups are plain JSON; if you set an app PIN, store your backup file in a private location.
-            </p>
-        </section>
-
-        <!-- 5. Data Deletion & Children -->
-        <section class="gtd-doc-card">
-            <h2>
-                <span class="lang-tr">5. Veri Kontrolü, Silme ve Çocukların Gizliliği</span>
-                <span class="lang-en">5. Data Deletion &amp; Children's Privacy</span>
-            </h2>
-            <p class="lang-tr">
-                Sunucularımızda hiçbir veriniz bulunmadığından, uygulamanın önbelleğini/verilerini Android ayarlarından temizlediğinizde veya uygulamayı kaldırdığınızda tüm verileriniz kalıcı olarak silinir. Uygulama 13 yaş altındaki çocuklardan bilerek herhangi bir kişisel bilgi toplamaz.
-            </p>
-            <p class="lang-en">
-                Because no data is stored on external servers, clearing app storage in Android Settings or uninstalling the app permanently deletes all local data. The app does not knowingly collect any personal information from children under 13.
-            </p>
-        </section>
-
-        <!-- 6. Contact -->
-        <section class="gtd-doc-card">
-            <h2>
-                <span class="lang-tr">6. İletişim</span>
-                <span class="lang-en">6. Contact</span>
-            </h2>
-            <p class="lang-tr">
-                Bu gizlilik politikası veya Get The Discipline hakkında sorularınız için bizimle iletişime geçebilirsiniz:
-                <br />
-                <strong>Geliştirici:</strong> Haduva<br />
-                <strong>E-posta:</strong> <a href="mailto:iletisim@haduva.tr" style="color: var(--gtd-accent-bright);">iletisim@haduva.tr</a>
-            </p>
-            <p class="lang-en">
-                If you have questions about this privacy policy or Get The Discipline, please contact us:
-                <br />
-                <strong>Developer:</strong> Haduva<br />
-                <strong>Email:</strong> <a href="mailto:iletisim@haduva.tr" style="color: var(--gtd-accent-bright);">iletisim@haduva.tr</a>
-            </p>
-        </section>
-
-        <div style="margin-top: 24px;">
-            <a href="/gtd" class="gtd-btn gtd-btn-secondary">
-                <span class="lang-tr">← Get The Discipline Sayfasına Dön</span>
-                <span class="lang-en">← Back to Get The Discipline</span>
-            </a>
+                <div class="gtd-actions" style="margin-top: 8px;">
+                    <a href="/gtd" class="gtd-btn gtd-btn-primary">
+                        <span class="lang-tr">← GTD Uygulama Sayfasına Dön</span>
+                        <span class="lang-en">← Back to GTD App Page</span>
+                    </a>
+                    <a href="/" class="gtd-btn gtd-btn-secondary">
+                        <span>Haduva</span>
+                    </a>
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
 </GtdLayout>
