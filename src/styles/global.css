@@ -1,4 +1,4 @@
-/* --- DEĞİŞKENLER (HADUVA EMERALD SİBER TEMA) --- */
+/* --- DEGISKENLER (HADUVA EMERALD SIBER TEMA) --- */
 :root {
     --bg-dark: #030806;
     --bg-panel: rgba(6, 40, 30, 0.35);
@@ -11,7 +11,7 @@
     --accent-light: #6ee7b7;
     --accent-gold: #fbbf24;
 
-    /* Eski sınıflarla tam uyumluluk için eşlemeler */
+    /* Eski siniflarla tam uyumluluk icin eslemeler */
     --accent-cyan: #0af2ff;
     --accent-pink: #ff4181;
     --accent-yellow: #ffc300;
@@ -65,7 +65,11 @@ a {
     text-align: center;
 }
 
-/* --- SCROLL REVEAL ANİMASYONU --- */
+.mt-2 {
+    margin-top: 8px;
+}
+
+/* --- SCROLL REVEAL ANIMASYONU --- */
 .reveal {
     opacity: 0;
     transform: translateY(30px);
@@ -106,10 +110,9 @@ a {
 
 .cyan-bg { background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.25); color: var(--accent-emerald); }
 .pink-bg { background: rgba(52, 211, 153, 0.1); border: 1px solid rgba(52, 211, 153, 0.25); color: var(--accent-mint); }
-.yellow-bg { background: rgba(110, 231, 183, 0.1); border: 1px solid rgba(110, 231, 183, 0.25); color: var(--accent-light); }
+.yellow-bg { background: rgba(251, 191, 36, 0.12); border: 1px solid rgba(251, 191, 36, 0.3); color: var(--accent-gold); }
 
 .border-top { border-top: 1px solid var(--border-glass); }
-.mt-2 { margin-top: 8px; }
 
 .blink {
     animation: blinker 1s linear infinite;
@@ -242,13 +245,34 @@ a {
     box-shadow: 0 0 15px rgba(16, 185, 129, 0.25);
 }
 
+.amber-outline {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent-gold);
+    border: 1px solid rgba(251, 191, 36, 0.35);
+    padding: 10px 18px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background: rgba(251, 191, 36, 0.07);
+}
+
+.amber-outline:hover {
+    background: rgba(251, 191, 36, 0.16);
+    border-color: var(--accent-gold);
+    color: #fff;
+    box-shadow: 0 0 16px rgba(251, 191, 36, 0.25);
+}
+
 /* --- HERO SECTION --- */
 .hero {
     min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding-top: 80px;
+    padding-top: 100px;
+    padding-bottom: 60px;
     position: relative;
     overflow: hidden;
 }
@@ -256,7 +280,7 @@ a {
 .hero-actions {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 16px;
     flex-wrap: wrap;
 }
 
@@ -327,7 +351,7 @@ a {
 }
 
 .hero-title {
-    font-size: 4.5rem;
+    font-size: 4.2rem;
     font-weight: 700;
     line-height: 1.1;
     letter-spacing: -2px;
@@ -338,7 +362,7 @@ a {
     font-size: 1.15rem;
     color: var(--text-muted);
     margin-bottom: 40px;
-    max-width: 90%;
+    max-width: 92%;
 }
 
 /* Terminal Ekrani */
@@ -432,6 +456,8 @@ a {
     transition: all 0.4s ease;
     position: relative;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
 .project-card:hover {
@@ -467,6 +493,7 @@ a {
 }
 
 .status-badge.live { color: #34d399; border-color: rgba(52, 211, 153, 0.35); background: rgba(16, 185, 129, 0.1); }
+.status-badge.amber { color: #fbbf24; border-color: rgba(251, 191, 36, 0.4); background: rgba(251, 191, 36, 0.1); }
 .status-badge.dev { color: #6ee7b7; border-color: rgba(110, 231, 183, 0.3); background: rgba(52, 211, 153, 0.08); }
 .status-badge.plan { color: var(--text-muted); border-color: var(--border-glass); background: rgba(255, 255, 255, 0.02); }
 
@@ -480,7 +507,7 @@ a {
     color: var(--text-muted);
 }
 
-/* --- ÖZELLİKLER --- */
+/* --- OZELLIKLER --- */
 .features {
     padding: 60px 0 120px 0;
 }
@@ -488,7 +515,7 @@ a {
 .feature-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 40px;
+    gap: 32px;
     padding-top: 60px;
     border-top: 1px solid var(--border-glass);
 }
@@ -510,11 +537,11 @@ a {
     color: var(--text-muted);
 }
 
-/* --- MODÜLER NAVBAR VE LİNK TASARIMLARI --- */
+/* --- MODULER NAVBAR VE LINK TASARIMLARI --- */
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 28px;
+    gap: 26px;
 }
 
 .nav-item {
@@ -549,7 +576,7 @@ a {
     width: 100%;
 }
 
-/* --- FOOTER LİNKLERİ --- */
+/* --- FOOTER LINKLERI --- */
 .footer-link {
     font-size: 0.9rem;
     color: var(--text-muted);
@@ -561,7 +588,7 @@ a {
     text-shadow: 0 0 8px rgba(52, 211, 153, 0.4);
 }
 
-/* --- PREMIUM ANİMASYON EFEKTLERİ (HADUVA YEŞİLİ) --- */
+/* --- PREMIUM ANIMASYON EFEKTLERI (HADUVA YESILI) --- */
 .animated-gradient {
     background: linear-gradient(270deg, #ffffff, #6ee7b7, #10b981, #34d399, #ffffff);
     background-size: 300% 300%;
@@ -579,20 +606,19 @@ a {
     transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease, border-color 0.4s ease;
 }
 .magnetic-card:hover {
-    transform: translateY(-12px);
+    transform: translateY(-10px);
     border-color: rgba(52, 211, 153, 0.35);
-    box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 25px rgba(16, 185, 129, 0.12);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 25px rgba(16, 185, 129, 0.12);
 }
 
 .interactive-card {
     transition: all 0.4s ease;
     border-top: 2px solid transparent;
 }
-.card-border-cyan:hover { border-color: #10b981; box-shadow: 0 10px 30px rgba(16, 185, 129, 0.18); transform: translateY(-8px); }
-.card-border-pink:hover { border-color: #34d399; box-shadow: 0 10px 30px rgba(52, 211, 153, 0.18); transform: translateY(-8px); }
-.card-border-yellow:hover { border-color: #6ee7b7; box-shadow: 0 10px 30px rgba(110, 231, 183, 0.18); transform: translateY(-8px); }
-.card-border-green:hover { border-color: #059669; box-shadow: 0 10px 30px rgba(5, 150, 105, 0.22); transform: translateY(-8px); }
-.card-border-amber:hover { border-color: #fbbf24; box-shadow: 0 10px 30px rgba(251, 191, 36, 0.16); transform: translateY(-8px); }
+.card-border-cyan:hover { border-color: #10b981; box-shadow: 0 10px 30px rgba(16, 185, 129, 0.18); transform: translateY(-6px); }
+.card-border-pink:hover { border-color: #34d399; box-shadow: 0 10px 30px rgba(52, 211, 153, 0.18); transform: translateY(-6px); }
+.card-border-yellow:hover { border-color: #fbbf24; box-shadow: 0 10px 30px rgba(251, 191, 36, 0.18); transform: translateY(-6px); }
+.card-border-green:hover { border-color: #059669; box-shadow: 0 10px 30px rgba(5, 150, 105, 0.22); transform: translateY(-6px); }
 
 .terminal-line {
     opacity: 0;
@@ -605,7 +631,7 @@ a {
 }
 
 .hover-scale { transition: transform 0.3s ease; }
-.hover-scale:hover { transform: scale(1.05); }
+.hover-scale:hover { transform: scale(1.04); }
 
 .pulse-border { animation: pulseBorder 3s infinite; }
 @keyframes pulseBorder {
@@ -653,26 +679,21 @@ a {
 .hover-glow-yellow:hover { box-shadow: 0 0 10px #f59e0b; }
 .hover-glow-green:hover { box-shadow: 0 0 10px #10b981; }
 
-.tag-row {
+.tag-list {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
     margin-top: 18px;
 }
 
-.tech-tag {
+.tag-chip {
     font-family: var(--font-mono);
     font-size: 11px;
     padding: 4px 10px;
     border-radius: 8px;
     background: rgba(16, 185, 129, 0.08);
-    border: 1px solid rgba(52, 211, 153, 0.22);
+    border: 1px solid rgba(52, 211, 153, 0.2);
     color: var(--accent-light);
-}
-
-.page-hero {
-    padding: 150px 0 60px 0;
-    position: relative;
 }
 
 @media (max-width: 900px) {
@@ -685,18 +706,19 @@ a {
         margin-right: auto;
         justify-content: center;
     }
-    .hero-title { font-size: 3rem; }
-    .hero-desc { margin: 0 auto 40px auto; }
+    .hero-title { font-size: 2.9rem; }
+    .hero-desc { margin: 0 auto 36px auto; }
 }
 
 @media (max-width: 768px) {
-    .nav-links { gap: 15px; }
-    .nav-item { font-size: 11px; letter-spacing: 1px; }
-    .nav-btn { display: none; }
+    .navbar { padding: 14px 14px; }
+    .nav-container { padding: 0 16px; }
+    .nav-links { gap: 14px; }
+    .nav-item { font-size: 11px; letter-spacing: 0.8px; }
+    .nav-hide-mobile { display: none; }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 560px) {
     .brand-subtitle { display: none; }
-    .nav-links { gap: 12px; }
-    .nav-item { font-size: 10.5px; letter-spacing: 0.8px; }
+    .nav-links { gap: 10px; }
 }
