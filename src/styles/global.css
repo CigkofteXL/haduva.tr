@@ -277,6 +277,12 @@ a {
     overflow: hidden;
 }
 
+.page-hero {
+    position: relative;
+    padding: 148px 0 48px 0;
+    overflow: hidden;
+}
+
 .hero-actions {
     display: flex;
     align-items: center;
@@ -617,7 +623,8 @@ a {
 }
 .card-border-cyan:hover { border-color: #10b981; box-shadow: 0 10px 30px rgba(16, 185, 129, 0.18); transform: translateY(-6px); }
 .card-border-pink:hover { border-color: #34d399; box-shadow: 0 10px 30px rgba(52, 211, 153, 0.18); transform: translateY(-6px); }
-.card-border-yellow:hover { border-color: #fbbf24; box-shadow: 0 10px 30px rgba(251, 191, 36, 0.18); transform: translateY(-6px); }
+.card-border-yellow:hover,
+.card-border-amber:hover { border-color: #fbbf24; box-shadow: 0 10px 30px rgba(251, 191, 36, 0.18); transform: translateY(-6px); }
 .card-border-green:hover { border-color: #059669; box-shadow: 0 10px 30px rgba(5, 150, 105, 0.22); transform: translateY(-6px); }
 
 .terminal-line {
@@ -679,14 +686,16 @@ a {
 .hover-glow-yellow:hover { box-shadow: 0 0 10px #f59e0b; }
 .hover-glow-green:hover { box-shadow: 0 0 10px #10b981; }
 
-.tag-list {
+.tag-list,
+.tag-row {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
     margin-top: 18px;
 }
 
-.tag-chip {
+.tag-chip,
+.tech-tag {
     font-family: var(--font-mono);
     font-size: 11px;
     padding: 4px 10px;
@@ -716,6 +725,7 @@ a {
     .nav-links { gap: 14px; }
     .nav-item { font-size: 11px; letter-spacing: 0.8px; }
     .nav-hide-mobile { display: none; }
+    .page-hero { padding: 124px 0 36px 0; }
 }
 
 @media (max-width: 560px) {
